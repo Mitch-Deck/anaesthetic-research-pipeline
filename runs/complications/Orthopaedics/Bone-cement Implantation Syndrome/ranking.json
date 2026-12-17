@@ -1,0 +1,111 @@
+{
+ "run_id": "20260924T050939Z-complications-orthopaedics-bone-cement-implantation-syndrome",
+ "tier_a_note": "'bone cement implantation syndrome' has no MeSH heading, so all strands ran on the literal phrase with crisis anchors. The perioperative filter was kept for the first pass (8 records), then the run was re-issued without the filter (--no-periop-filter --append) and widened (--widen-years 25 --append), giving 23 records. Two genuine whole-complication overviews now anchor the ladder (Brokke 2025 BJA in the default window; Donaldson 2009 BJA from the widened pass). Olsen 2014 BJA (incidence, risk factors and outcome in cemented hemiarthroplasty, 230 citations) and White 2014 Anaesthesia (mode of anaesthesia and hip fracture outcome) are in the widened pass and therefore outside the focused window; they appear in the search log and are named in SUMMARY.md.",
+ "journals_nominated": [
+  {
+   "nlm": "Bone Joint J",
+   "why": "British orthopaedic journal for the cemented-versus-uncemented hemiarthroplasty trials and National Hip Fracture Database analyses."
+  },
+  {
+   "nlm": "Injury",
+   "why": "Trauma journal carrying hip-fracture fixation outcome studies."
+  },
+  {
+   "nlm": "J Arthroplasty",
+   "why": "The arthroplasty journal where the recent causation debate (Bradford-Hill review, modern cementless series) is published."
+  }
+ ],
+ "notes": {
+  "mesh_check": "No MeSH match; literal phrase used with anchors 'bone cement implantation syndrome', 'cement implantation syndrome', 'cemented hemiarthroplasty'.",
+  "term_substitutions": [
+   "Workbook item 'Bone-cement Implantation Syndrome' -> 'bone cement implantation syndrome' (unhyphenated, as indexed)."
+  ],
+  "society_guidance": [
+   "Association of Anaesthetists Quick Reference Handbook 2023 — now in Resources (Tier C row); note it has no dedicated BCIS card (BCIS is a differential on card 3-5).",
+   "ANZ Hip Fracture Registry guideline and ACSQHC Hip Fracture Care Clinical Care Standard — the local pathway documents that embed the cementing brief; consult directly.",
+   "No ANZCA professional document matched (Tier C returned none)."
+  ],
+  "see_also": "Procedures: hip fracture surgery (cemented hemiarthroplasty); hip arthroplasty (elective and revision). Conditions: frailty; pulmonary hypertension and right ventricular dysfunction (the highest-risk substrate). Complications: perioperative cardiac arrest; venous air embolism and fat embolism (sibling embolic mechanisms).",
+  "tierc_refreshed": "2026-09-24: Association of Anaesthetists collection added to Tier C; entries appended without re-ranking PubMed articles."
+ },
+ "entries": [
+  {
+   "pmid": "40634186",
+   "class": "overview",
+   "note": "Brokke 2025 BJA scoping review: definition and severity grading of bone cement implantation syndrome, incidence, mechanisms (embolic and mediator), risk factors, prevention and the intra-operative response; open access. Read first."
+  },
+  {
+   "pmid": "19059919",
+   "class": "overview",
+   "note": "Donaldson 2009 BJA (widened pass): the classic review — pathophysiology, the three-grade severity classification, high-risk patients and the anaesthetic and surgical measures that reduce risk; open access."
+  },
+  {
+   "pmid": "25866041",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "AAGBI / BOA / BGS (UK)",
+   "note": "2015 safety guideline: reducing the risk from cemented hemiarthroplasty for hip fracture — identification of high-risk patients, the surgeon–anaesthetist cementing brief, vasopressor readiness and the response to collapse; seed guideline; open access."
+  },
+  {
+   "pmid": "33289066",
+   "class": "guideline",
+   "scope": "general",
+   "region": "uk",
+   "issuing_body": "Association of Anaesthetists (UK)",
+   "note": "Association of Anaesthetists 2020 hip fracture guideline — carries the cement-safety recommendations within the whole hip-fracture pathway; seed guideline; open access."
+  },
+  {
+   "pmid": "39884480",
+   "class": "focused",
+   "group": "Incidence, causation and cemented versus uncemented fixation",
+   "note": "Barakat 2025 J Arthroplasty systematic review applying Bradford-Hill criteria: is bone cement implantation syndrome actually caused by cement?"
+  },
+  {
+   "pmid": "42134642",
+   "class": "focused",
+   "group": "Incidence, causation and cemented versus uncemented fixation",
+   "note": "Engh 2026 J Arthroplasty: in a modern arthroplasty series for femoral neck fracture the incidence of the syndrome was not associated with cement."
+  },
+  {
+   "pmid": "32943317",
+   "class": "focused",
+   "group": "Incidence, causation and cemented versus uncemented fixation",
+   "note": "Fenelon 2021 J Arthroplasty meta-analysis: perioperative mortality after cemented versus uncemented hemiarthroplasty for displaced femoral neck fractures."
+  },
+  {
+   "pmid": "31870579",
+   "class": "focused",
+   "group": "Incidence, causation and cemented versus uncemented fixation",
+   "note": "Tan 2020 J Arthroplasty: on-table and short-term mortality after cementing all hip arthroplasties for neck of femur fracture — a single-institution experience; open access."
+  },
+  {
+   "pmid": "42297121",
+   "class": "focused",
+   "group": "Incidence, causation and cemented versus uncemented fixation",
+   "note": "Chen 2026 J Arthroplasty: contemporary comparison of modern cementless and cemented femoral stems for femoral neck fracture."
+  },
+  {
+   "pmid": "31563398",
+   "class": "focused",
+   "group": "Incidence, causation and cemented versus uncemented fixation",
+   "note": "Fenelon 2020 J Arthroplasty: cemented proximal femoral replacement for non-neoplastic conditions — a versatile implant not without its risks."
+  },
+  {
+   "pmid": "37972480",
+   "class": "focused",
+   "group": "Peri-operative cardiac arrest context",
+   "note": "Armstrong 2024 Anaesthesia NAP7 registry: management and outcomes of perioperative cardiac arrest in the UK, in which cementation-related collapse is one of the recognised precipitants; open access."
+  },
+  {
+   "cid": "management-of-hip-fractures-2020-2021-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists 2020 hip fracture guideline (2021) — bone cement implantation syndrome section (p.7): risk assessment, the cemented-hemiarthroplasty risk-reduction bundle (surgeon–anaesthetist communication, lavage/venting, vigilance at cement insertion) and the UK consensus that cemented stems remain standard with mitigation, not avoidance."
+  },
+  {
+   "cid": "quick-reference-handbook-2023-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists Quick Reference Handbook 2023 — no dedicated BCIS card: bone cement implantation syndrome appears only in the differential list of card 3-5 Circulatory embolus (p.18), so in a crisis run 2-4 Hypotension and 3-5; cite accordingly."
+  }
+ ]
+}

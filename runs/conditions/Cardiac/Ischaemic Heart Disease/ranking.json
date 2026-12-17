@@ -1,0 +1,657 @@
+{
+ "run_id": "20260923T053644Z-conditions-cardiac-ischaemic-heart-disease",
+ "tier_a_note": "Default 10-year window held two unambiguous whole-condition overviews (Fellahi 2018 Anaesth Crit Care Pain Med; Smilowitz 2020 JAMA), so the ladder was applied once (--widen-years 25 --append; Tier A 711 hits, 200 fetched). The widened pass added no classic 'anaesthesia for the coronary patient' review — its yield is mechanistic cardioprotection work, older stent/antiplatelet reviews and VISION-era cohorts — so the ladder is topped up with near-overviews: Cohn 2025 (2024 ACC/AHA digest), Ruetzler 2020 and Bello 2023 (MINS across the perioperative arc) and Priebe 2005 BJA (perioperative MI aetiology and prevention), each labelled 'near' in its note.",
+ "journals_nominated": [
+  {
+   "nlm": "J Cardiothorac Vasc Anesth",
+   "why": "Cardiothoracic-anaesthesia subspecialty journal: perioperative reviews of ischaemia pathophysiology, DAPT/stent management, ultra-short beta-blockers, ACS guideline digests and the annual cardiac-anaesthesia highlights."
+  },
+  {
+   "nlm": "Can J Cardiol",
+   "why": "Home of the CCS perioperative cardiac-risk guideline (2017) and the CCS/CAIC antiplatelet focused update (2023), plus the VISION-group perioperative MI epidemiology."
+  },
+  {
+   "nlm": "JACC Cardiovasc Interv",
+   "why": "Interventional cardiology's view of surgery after PCI: the Surgery After Stenting consensus and stent-era outcome data that set the timing and bridging rules."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'Ischaemic Heart Disease' resolved to Myocardial Ischemia (D017202) and Coronary Artery Disease (D003324) — the parent descriptor plus the CAD child, exploding angina, MI and coronary disease as intended. Tier A (162), Tier B (102) and nominated (140) strands were fully captured with --max 200; the guideline strand is capped by config at 50 of 179 relevance-sorted hits.",
+  "term_substitutions": [
+   "none — the workbook item name was used verbatim; aliases 'Coronary Artery Disease', 'Stable Angina' and 'Coronary Stents on Antiplatelet Therapy' passed as aliases."
+  ],
+  "society_guidance": [
+   "ANZCA PG07(A) and its background paper (Tier C, ranked).",
+   "NHFA/CSANZ Australian clinical guidelines for the management of acute coronary syndromes 2016 (Heart Lung Circ) — not PubMed-anchored to the perioperative filter; consult directly for ANZ antiplatelet and revascularisation practice.",
+   "ESC 2024 chronic coronary syndromes guideline (Eur Heart J) — supersedes parts of the 2017 ESC DAPT focused update; not in this run because it lacks a perioperative anchor; consult for current DAPT durations.",
+   "ACC/AHA 2016 DAPT focused update (PMID 27026020, in this run) is superseded for chronic coronary disease by the 2023 ACC/AHA CCD guideline and for ACS by the 2025 guideline, so it is not ranked; consult those successors directly.",
+   "ACC/AHA 2023 chronic coronary disease and 2025 ACS guidelines — not in this run; the 2025 ACS guideline is summarised for anaesthetists by Kothari 2026 (ranked under Other).",
+   "Bodmer 2025 J Cardiothorac Vasc Anesth 'Updating optimal perioperative care for stable angina' (PMID 39613693) is already filed in the Resources folder from v1 but did not match this run's queries, so it cannot be ranked here."
+  ],
+  "see_also": "Procedures: coronary artery bypass grafting; coronary artery stenting; carotid endarterectomy. Conditions: acute coronary syndrome / recent MI; left heart failure. Complications: acute myocardial ischaemia (crisis); cardiac arrest / peri-arrest. The Complications sheet also carries a 'Coronary Artery Disease' row (alias Ischaemic Heart Disease) — a duplicate of this topic that the workbook owner may wish to reconcile."
+ },
+ "entries": [
+  {
+   "pmid": "29567130",
+   "class": "overview",
+   "note": "Fellahi 2018 (SFAR convention summary): the whole-arc piece — pre-, intra- and post-operative stakes for the coronary patient having non-cardiac surgery, heart-team and algorithm-guided care. Read first."
+  },
+  {
+   "pmid": "32692391",
+   "class": "overview",
+   "note": "Smilowitz & Berger 2020 JAMA review: evidence-based pre-operative cardiovascular risk assessment (RCRI, functional capacity, when testing changes management), revascularisation, aspirin, statins, beta-blockers — the consultant's one-stop summary of what does and does not work.",
+   "pin": "The only genuine whole-topic overview not already in the library; it was outscored by two Tier A near-overviews (Ruetzler 2020, Bello 2023) that are already filed, so without the pin this search would add no new overview."
+  },
+  {
+   "pmid": "40169218",
+   "class": "overview",
+   "note": "Cohn 2025: what changed in the 2024 ACC/AHA perioperative guideline — IHD risk assessment, medications, devices, anaesthesia and monitoring in digest form (near-overview: a guideline digest rather than a management review).",
+   "near": true
+  },
+  {
+   "pmid": "31880630",
+   "class": "overview",
+   "note": "Ruetzler 2020: MINS across the pre-, intra- and post-operative periods — screening, hypotension avoidance, surveillance (near-overview: complication-centred, but spans the whole perioperative arc for the coronary patient).",
+   "near": true
+  },
+  {
+   "pmid": "36931053",
+   "class": "overview",
+   "note": "Bello 2023 narrative review: modifiable drivers of MINS — haemodynamics, oxygen delivery, metabolic control, statins/antithrombotics/beta-blockers, anaesthetic choice — and current screening standards (near-overview: prevention of the complication rather than management of the condition).",
+   "near": true
+  },
+  {
+   "pmid": "15665072",
+   "class": "overview",
+   "note": "Priebe 2005 BJA (widened pass): classic account of perioperative MI aetiology (plaque rupture vs supply-demand) and the prevention strategies that follow from it (near-overview: aetiology and prevention, not full management).",
+   "near": true
+  },
+  {
+   "pmid": "39316661",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AHA/ACC (USA)",
+   "note": "AHA/ACC 2024 perioperative cardiovascular management for non-cardiac surgery — supersedes 2014; the Circulation copy is already filed in the folder; open-access twin in JACC.",
+   "twin_pmid": "39320289"
+  },
+  {
+   "pmid": "36017553",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "ESC (Europe)",
+   "note": "ESC 2022 guideline on cardiovascular assessment and management for non-cardiac surgery — supersedes the 2014 ESC/ESA edition; open access."
+  },
+  {
+   "pmid": "38104631",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "ca",
+   "issuing_body": "CCS/CAIC (Canada)",
+   "note": "CCS/CAIC 2023 focused update on antiplatelet therapy — DAPT duration after PCI, de-escalation, perioperative antiplatelet management; the newest of the Canadian antiplatelet family; open access."
+  },
+  {
+   "pmid": "28886622",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "ESC/EACTS (Europe)",
+   "note": "ESC/EACTS 2017 focused update on DAPT in coronary artery disease — the surgery-after-PCI timing and bridging recommendations most ANZ units quote; partly folded into the ESC 2024 chronic coronary syndromes guideline (not in this run)."
+  },
+  {
+   "pmid": "29519377",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "Italian multisociety consensus (SICI-GISE and partners, Italy)",
+   "note": "Surgery After Stenting 2 (2018): procedure-by-procedure antithrombotic regimens for stented patients matched to combined ischaemic risk and surgical bleeding risk; open access."
+  },
+  {
+   "pmid": "29309950",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "GIHP/GFHT with SFAR (France)",
+   "note": "French 2018 proposals on antiplatelet management for elective invasive procedures — last-dose intervals (aspirin 3, clopidogrel/ticagrelor 5, prasugrel 7 days), bleeding-risk tiers, neuraxial and peripheral blocks; open access."
+  },
+  {
+   "pmid": "27865641",
+   "class": "guideline",
+   "scope": "general",
+   "region": "ca",
+   "issuing_body": "CCS (Canada)",
+   "note": "CCS 2017 perioperative cardiac risk guideline — BNP/NT-proBNP-based stratification, routine post-operative troponin surveillance, against pre-operative stress imaging and against aspirin initiation; already filed."
+  },
+  {
+   "pmid": "34601955",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AHA (USA)",
+   "note": "AHA 2021 scientific statement on diagnosis and management of MINS — surveillance strategy and treatment approach; already filed."
+  },
+  {
+   "pmid": "36058586",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "SPAQI (USA)",
+   "note": "SPAQI 2022 consensus on pre-operative management of cardiovascular medications (21 drug classes, modified Delphi)."
+  },
+  {
+   "pmid": "30070222",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "METS study (Lancet 2018): subjective METs assessment does not predict outcome; DASI and NT-proBNP do — the evidence behind guideline shifts away from clinician-estimated functional capacity."
+  },
+  {
+   "pmid": "31864719",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "DASI threshold of 34 identifies patients at risk of 30-day death or myocardial injury (METS nested analysis)."
+  },
+  {
+   "pmid": "37012173",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Self-reported functional capacity is associated with MACE but adds no discrimination to a clinical risk model (15 406 patients)."
+  },
+  {
+   "pmid": "38958136",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Cochrane 2024: pre-operative coronary revascularisation before major vascular surgery does not prevent perioperative MI — the CARP/DECREASE-V evidence base."
+  },
+  {
+   "pmid": "37441833",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Pre-operative stress testing rarely changes the decision to proceed to angiography and does not improve MI or mortality prediction over RCRI/MICA."
+  },
+  {
+   "pmid": "37317868",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Rising US stress-test use has not reduced adverse cardiac events after non-cardiac surgery."
+  },
+  {
+   "pmid": "31256916",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "External validation with systematic troponin surveillance: RCRI and NSQIP-MICA both under-predict cardiac events in vascular surgery; the updated RCRI performs better."
+  },
+  {
+   "pmid": "37732454",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "ENCORES: coronary calcium on an existing non-gated chest CT stratifies perioperative death/MI risk beyond RCRI."
+  },
+  {
+   "pmid": "29337744",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Intrinsic cardiac risk of individual operations — a continuum from breast biopsy to aortobifemoral bypass, poorly captured by broad surgical categories."
+  },
+  {
+   "pmid": "40967934",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Deep-learning analysis of the pre-operative 12-lead ECG plus clinical variables outperforms RCRI for perioperative MI prediction."
+  },
+  {
+   "pmid": "34543408",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Pre-operative echocardiography before major abdominal surgery is frequently ordered outside guideline indications."
+  },
+  {
+   "pmid": "32380229",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "NSQIP: perioperative MI rises stepwise with hypertension, diabetes and smoking (0.1% with none, 1.1% with all three)."
+  },
+  {
+   "pmid": "36595271",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and testing",
+   "note": "Pre-transplant coronary testing in asymptomatic kidney transplant candidates is not associated with fewer deaths or MIs (instrumental-variable analysis)."
+  },
+  {
+   "pmid": "39217573",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "ASSURE-DES RCT (JACC 2024): stopping all antiplatelets vs continuing aspirin >1 year after DES for low-to-intermediate-risk surgery — very low event rates in both arms, more minor bleeding with aspirin; already filed."
+  },
+  {
+   "pmid": "29132159",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "POISE-2 prior-PCI subgroup: perioperative aspirin halved death/MI (ARR 5.5%) with uncertain bleeding effect — the basis for continuing aspirin in stented patients."
+  },
+  {
+   "pmid": "34620413",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "JACC review of intravenous bridging (cangrelor, GP IIb/IIIa inhibitors) when DAPT must be interrupted early after PCI; already filed."
+  },
+  {
+   "pmid": "30019463",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "Cochrane 2018: continuing vs stopping antiplatelet therapy for non-cardiac surgery — low-certainty evidence of no difference in bleeding or ischaemic events."
+  },
+  {
+   "pmid": "32925332",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "Comprehensive update on perioperative aspirin: stop for primary prevention, continue for established CAD and stents except closed-space surgery."
+  },
+  {
+   "pmid": "34134534",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "Anaesth Intensive Care narrative review of newer-generation DES: risk not increased beyond 3 months (1 month for polymer-free stents); interruption >7 days raises MACE; already filed."
+  },
+  {
+   "pmid": "29398381",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "DAPT guideline families translated into perioperative decisions; already filed."
+  },
+  {
+   "pmid": "28089600",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "Perioperative aspirin in cardiac and non-cardiac surgery — the POISE-2 era synthesis."
+  },
+  {
+   "pmid": "27871515",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "Institutional data: higher aspirin continuation in CAD patients having joint and spine surgery coincided with fewer myocardial injuries and less bleeding."
+  },
+  {
+   "pmid": "32022771",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "POISE-2 one-year results: neither aspirin nor clonidine improved one-year outcomes."
+  },
+  {
+   "pmid": "30019751",
+   "class": "focused",
+   "group": "Antiplatelet therapy and coronary stents",
+   "note": "POISE-2 vascular-surgery subgroup: no benefit from perioperative aspirin."
+  },
+  {
+   "pmid": "31556094",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Cochrane 2019 (non-cardiac surgery): perioperative beta-blockers reduce MI and AF but increase hypotension and bradycardia; mortality and stroke effects uncertain after POISE."
+  },
+  {
+   "pmid": "38627137",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "BASEL-PMI cohort: chronic pre-operative beta-blocker use not associated with fewer cardiac complications after major non-cardiac surgery."
+  },
+  {
+   "pmid": "41506973",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Multicentre cohort: pre-operative beta-blocker use and post-operative ischaemic stroke risk after non-cardiac surgery."
+  },
+  {
+   "pmid": "37216803",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Chronic beta-blocker users are not exposed to more intraoperative hypotension than matched non-users; outcomes comparable."
+  },
+  {
+   "pmid": "29509957",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Cochrane 2018: alpha-2 agonists do not reduce mortality or MI in non-cardiac surgery and cause hypotension and bradycardia (POISE-2 clonidine)."
+  },
+  {
+   "pmid": "32111371",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "The case for perioperative statin initiation using population cardiovascular-risk tools such as QRISK3."
+  },
+  {
+   "pmid": "37747427",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Guideline-concordant statin therapy associated with fewer short- and long-term cardiac complications after non-cardiac surgery."
+  },
+  {
+   "pmid": "39961218",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Pre-operative LDL-cholesterol and major cardiovascular and cerebrovascular events after non-cardiac surgery."
+  },
+  {
+   "pmid": "40199701",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Ivabradine pharmacology for the perioperative clinician (rate control without negative inotropy); already filed."
+  },
+  {
+   "pmid": "29398384",
+   "class": "focused",
+   "group": "Beta-blockers, statins and other chronic medications",
+   "note": "Esmolol and landiolol: ultra-short-acting beta-blockade for intraoperative ischaemia and tachyarrhythmia without the POISE-type hazards of long-acting agents."
+  },
+  {
+   "pmid": "30870165",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "VISION CTA substudy in patients with CAD: obstructive coronary disease and perioperative hypotension multiply risk (HR 7.3 when both present) — the mechanistic core for this condition."
+  },
+  {
+   "pmid": "34711333",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "Single-centre RCT: targeting MAP ≥75 vs ≥60 mmHg halved hypotensive time but did not reduce myocardial injury, MACE or AKI."
+  },
+  {
+   "pmid": "30916004",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "POQI consensus: MAP <60-70 mmHg and SBP <100 mmHg, even briefly, are associated with myocardial injury; no upper threshold defined for non-cardiac surgery."
+  },
+  {
+   "pmid": "29189290",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "POISE-2 substudy: hypotension in each perioperative period — intraoperative, day of surgery and post-operative days 1-4 — independently associated with MI and death."
+  },
+  {
+   "pmid": "29077608",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "VISION: intraoperative HR >100 and SBP <100 or >160 mmHg each associated with MINS; tachycardia also with mortality."
+  },
+  {
+   "pmid": "30236233",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "Systematic review of 42 studies: organ injury signal from MAP <80 mmHg for ≥10 min, rising steeply below 65-60 mmHg."
+  },
+  {
+   "pmid": "27792044",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "Cleveland cohort: absolute MAP <65 mmHg and relative falls >20% equally predict myocardial and kidney injury."
+  },
+  {
+   "pmid": "33177322",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "368 222 procedures: MAP ≤65 mmHg exposure associated with MACCE and myocardial injury across age groups."
+  },
+  {
+   "pmid": "32487822",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "Post-operative ward hypotension (MAP <65-75 mmHg for hours) independently associated with myocardial injury in older patients."
+  },
+  {
+   "pmid": "33555690",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "Nested case-control in high-risk patients: intraoperative hypotension precedes perioperative MI."
+  },
+  {
+   "pmid": "30507620",
+   "class": "focused",
+   "group": "Haemodynamic management: hypotension, heart rate and pressure targets",
+   "note": "Intraoperative tachycardia alone was not associated with myocardial injury or mortality in this retrospective cohort — contrast with VISION."
+  },
+  {
+   "pmid": "31685419",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Smit 2020: pathophysiology of stable angina vs ACS applied to the perioperative patient — why supply-demand (type 2) mechanisms dominate perioperative MI; already filed."
+  },
+  {
+   "pmid": "28444280",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "VISION hs-TnT: peak post-operative hs-TnT 20-65 ng/L with a rise ≥5 ng/L, or ≥65 ng/L, defines MINS and predicts 30-day mortality (21 842 patients)."
+  },
+  {
+   "pmid": "36705050",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "BASEL-PMI: one-year MACE and death by PMI aetiology — type 1 MI, tachyarrhythmia, heart failure and extra-cardiac causes all carry high risk."
+  },
+  {
+   "pmid": "33059838",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Aetiology of perioperative MI/injury with active surveillance: most are type 2, a minority type 1 — the case for cardiology work-up."
+  },
+  {
+   "pmid": "29481375",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Angiographic study of perioperative ACS: 73% demand ischaemia, 25% plaque rupture, 27% with no obstructive CAD."
+  },
+  {
+   "pmid": "29900874",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "MANAGE RCT: dabigatran 110 mg bd after MINS reduced major vascular complications without a significant rise in major bleeding."
+  },
+  {
+   "pmid": "41610880",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Cardiologist evaluation of patients with PMI associated with lower one-year MACE and death (more imaging, DAPT and statins)."
+  },
+  {
+   "pmid": "36287395",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Silent MINS treated with aspirin-statin and cardiology follow-up still carries 22% one-year mortality."
+  },
+  {
+   "pmid": "38262855",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Mechanisms of troponin release in non-cardiac surgery beyond ischaemia — inflammation, wall stress, renal clearance."
+  },
+  {
+   "pmid": "32147104",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Early hs-TnT rise predicts morbidity after elective non-cardiac surgery (prospective multicentre)."
+  },
+  {
+   "pmid": "32345437",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Swedish national cohort of MI after non-cardiac surgery: incidence, timing and mortality."
+  },
+  {
+   "pmid": "37909155",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Systematic hs-cTnT screening after major non-cardiac surgery is cost-effective versus usual care."
+  },
+  {
+   "pmid": "28719430",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "hs-cTnT improves diagnosis of perioperative MI versus conventional assays."
+  },
+  {
+   "pmid": "29576113",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Coronary thrombosis is less frequent in perioperative than non-operative MI (angiographic comparison)."
+  },
+  {
+   "pmid": "32349069",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "Failure to rescue after perioperative MI: patient and hospital factors."
+  },
+  {
+   "pmid": "31800003",
+   "class": "focused",
+   "group": "Myocardial injury after non-cardiac surgery: surveillance and management",
+   "note": "High mortality after post-operative MI following major vascular surgery despite evidence-based therapy."
+  },
+  {
+   "pmid": "33186162",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Perioperative cardioprotection — clinical implications: why bench conditioning strategies have failed in large trials and what still applies at the bedside."
+  },
+  {
+   "pmid": "33186163",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Mechanisms and pharmacology of conditioning: volatile agents, noble gases, opioids, propofol, dexmedetomidine."
+  },
+  {
+   "pmid": "31808661",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Minerva review of large cardioprotection trials in cardiac and non-cardiac surgery and novel targets."
+  },
+  {
+   "pmid": "40511609",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "PRINCE RCT (1213 patients): remote ischaemic preconditioning did not reduce myocardial injury after non-cardiac surgery; already filed."
+  },
+  {
+   "pmid": "42020240",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Two-session RIPC and myocardial injury after abdominal surgery — randomised trial."
+  },
+  {
+   "pmid": "36645250",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Cochrane 2023: RIPC does not reduce mortality or MI in major vascular surgery."
+  },
+  {
+   "pmid": "31801725",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "PIXIE phase II: RIPC and myocardial injury in emergency hip fracture surgery."
+  },
+  {
+   "pmid": "35120193",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "2x2 factorial RCT: FiO2 0.8 vs 0.3 and vitamin C/N-acetylcysteine — no effect on troponin release after major non-cardiac surgery."
+  },
+  {
+   "pmid": "35417425",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "International observational data: intraoperative FiO2 and myocardial injury, placed against the recent trials."
+  },
+  {
+   "pmid": "42099218",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Meta-analysis of perioperative oxygen therapy, oxidative stress and cardiac outcomes."
+  },
+  {
+   "pmid": "28625438",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Prophylactic intravenous GTN does not reduce intraoperative ischaemia and lowers MAP — meta-analysis with trial sequential analysis."
+  },
+  {
+   "pmid": "30676423",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Thoracic epidural sympathectomy: cardiac benefits in IHD unproven in outcome trials; right-ventricular effects may harm some patients."
+  },
+  {
+   "pmid": "29398379",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "History and contemporary place of volatile-anaesthetic preconditioning."
+  },
+  {
+   "pmid": "30300173",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Mild perioperative hypothermia associated with myocardial injury."
+  },
+  {
+   "pmid": "33051083",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "POISE-2 post hoc: lower post-operative haemoglobin associated with MI and death."
+  },
+  {
+   "pmid": "33039122",
+   "class": "focused",
+   "group": "Cardioprotection, oxygen and anaesthetic technique",
+   "note": "Post-operative haemoglobin and MINS — retrospective cohort."
+  },
+  {
+   "pmid": "33682102",
+   "class": "focused",
+   "group": "Other",
+   "note": "Heart disease in women: sex-specific presentation (SCAD, microvascular disease), perioperative and pregnancy risk assessment; already filed."
+  },
+  {
+   "pmid": "39227292",
+   "class": "focused",
+   "group": "Other",
+   "note": "Pregnancy-associated MI — aetiologies and obstetric anaesthetic conduct (neuraxial, afterload preservation); already filed."
+  },
+  {
+   "pmid": "35618587",
+   "class": "focused",
+   "group": "Other",
+   "note": "Spontaneous coronary artery dissection: perioperative implications of antiplatelet therapy and extracoronary vasculopathy."
+  },
+  {
+   "pmid": "35260322",
+   "class": "focused",
+   "group": "Other",
+   "note": "Kounis syndrome in theatre: allergic coronary vasospasm after antibiotics and neuromuscular blockers — recognition and management from 35 reports."
+  },
+  {
+   "pmid": "34400062",
+   "class": "focused",
+   "group": "Other",
+   "note": "2021 ACS update for the perioperative clinician: access, multivessel strategy, P2Y12 pharmacology."
+  },
+  {
+   "pmid": "41807238",
+   "class": "focused",
+   "group": "Other",
+   "note": "Perioperative implications of the 2025 ACC/AHA ACS guideline — antiplatelet approaches, shock and complications."
+  },
+  {
+   "pmid": "34493436",
+   "class": "focused",
+   "group": "Other",
+   "note": "Anaesthetic considerations for chronic total occlusion PCI; already filed."
+  },
+  {
+   "cid": "pg07bp-guideline-on-pre-anaesthesia-consultation-and-patient-preparation-backgro",
+   "class": "anzca",
+   "note": "ANZCA PG07(A)BP 2024 background paper: pre-anaesthesia consultation — the college's framing of cardiac risk assessment and investigation before anaesthesia."
+  },
+  {
+   "cid": "pbm-guidelines-module-2-perioperative",
+   "class": "anzca",
+   "note": "NBA Patient Blood Management Module 2 (perioperative): transfusion thresholds in patients with ischaemic heart disease and the evidence gap for restrictive strategies in ACS."
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "run_id": "20260923T071835Z-procedures-general-emergency-laparotomy",
+ "tier_a_note": "'emergency laparotomy' has no MeSH heading, so the strands ran on the literal term (Tier A 34, Tier B 8, nominated 36, guideline 5, all fully captured); the parent heading 'Laparotomy' would have flooded the run with elective abdominal surgery, so the literal anchor was kept. The default window held one genuine whole-procedure overview (Boyd-Carson 2020 Anaesthesia); the ladder was applied once (--widen-years 25 --append; Tier A 55 hits, all fetched) and added Stoneham 2014 Anaesthesia as a near-overview plus the UK Emergency Laparotomy Network and risk-tool papers that fall outside the focused window. Poulton 2019 and Foss 2020 (the pre- and post-operative halves of the same Anaesthesia series) are kept as labelled near-overviews.",
+ "journals_nominated": [
+  {
+   "nlm": "World J Surg",
+   "why": "ERAS Society journal: both parts of the emergency laparotomy ERAS guideline (2021, 2023) plus the pathway-compliance and anaemia studies."
+  },
+  {
+   "nlm": "J Trauma Acute Care Surg",
+   "why": "EAST journal for the Emergency Surgery Score validations and acute care surgery outcome work."
+  },
+  {
+   "nlm": "Perioper Med (Lond)",
+   "why": "Perioperative medicine journal where NELA-derived quality-improvement and older-patient emergency laparotomy studies appear."
+  }
+ ],
+ "notes": {
+  "mesh_check": "No MeSH match for 'emergency laparotomy' — literal term only, deliberately retained (see tier_a_note). No Tier C ANZCA document matched.",
+  "term_substitutions": [
+   "none — the workbook item 'Emergency Laparotomy' was used verbatim; it is also the NELA/ANZELA-QI audit term."
+  ],
+  "society_guidance": [
+   "ANZELA-QI (Australian and New Zealand Emergency Laparotomy Audit – Quality Improvement; ANZCA/RACS) reports — the local outcome and process standards; not PubMed-indexed; consult directly.",
+   "NELA (National Emergency Laparotomy Audit, RCoA/HQIP) annual reports and the NELA risk calculator — consult directly.",
+   "Royal College of Surgeons of England 2018 'The High-Risk General Surgical Patient: Raising the Standard' — consult directly.",
+   "Association of Anaesthetists / RCoA 'Guidelines for the provision of anaesthesia services for emergency surgery' — consult directly."
+  ],
+  "see_also": "Conditions: bowel obstruction; gastrointestinal haemorrhage; sepsis; frailty. Complications: perioperative sepsis and septic shock; postoperative pulmonary complications; acute kidney injury. Procedures: laparotomy for trauma (Paediatric Surgery row); colorectal resection; appendicectomy."
+ },
+ "entries": [
+  {
+   "pmid": "31903572",
+   "class": "overview",
+   "note": "Boyd-Carson 2020 Anaesthesia: a review of surgical and peri-operative factors in emergency laparotomy care — pathology-specific timing, source control, intra-operative conduct and post-operative destination. Read first."
+  },
+  {
+   "pmid": "30604422",
+   "class": "overview",
+   "note": "Poulton 2019 Anaesthesia: pre-optimisation of patients undergoing emergency laparotomy — resuscitation, sepsis, anticoagulation and risk scoring without delaying time-critical surgery (near-overview: pre-operative phase).",
+   "near": true
+  },
+  {
+   "pmid": "31903571",
+   "class": "overview",
+   "note": "Foss & Kehlet 2020 Anaesthesia: challenges in optimising recovery after emergency laparotomy — the emergency-ERAS problem, rescue pathways and post-operative care (near-overview: post-operative phase).",
+   "near": true
+  },
+  {
+   "pmid": "24303863",
+   "class": "overview",
+   "note": "Stoneham 2014 Anaesthesia 'Emergency surgery: the big three' (widened pass): shared principles of care for older patients having AAA repair, laparotomy or hip fracture surgery (near-overview: laparotomy is one of three topics); open access.",
+   "near": true
+  },
+  {
+   "pmid": "33677649",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "ERAS Society (international)",
+   "note": "ERAS Society 2021 guidelines for emergency laparotomy, Part 1 — pre-operative diagnosis, rapid assessment and optimisation; open access."
+  },
+  {
+   "pmid": "37277507",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "ERAS Society (international)",
+   "note": "ERAS Society 2023 guidelines for emergency laparotomy, Part 2 — intra- and post-operative care (anaesthesia, ventilation, fluids, analgesia, critical care); open access."
+  },
+  {
+   "pmid": "37445224",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "EUPEMEN (European perioperative network)",
+   "note": "EUPEMEN 2023 protocol for bowel obstruction — perioperative care recommendations for the commonest emergency laparotomy indication; open access."
+  },
+  {
+   "pmid": "36475889",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Tran 2023 Anaesth Intensive Care: utility of the NELA prognostic model in an Australian health system — local calibration."
+  },
+  {
+   "pmid": "41123212",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Punch 2026 Anaesth Intensive Care: NELA score and other variables to predict the need for ICU admission after emergency laparotomy (Australia)."
+  },
+  {
+   "pmid": "32366111",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Barazanchi 2020 Anaesth Intensive Care: New Zealand multidisciplinary survey (RACS, ANZCA, CICM) of current and future use of emergency laparotomy risk scores."
+  },
+  {
+   "pmid": "37772642",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Javanmard-Emamghissi 2023 Anaesthesia: outcomes of extreme-risk (>50% predicted mortality) NELA patients; open access."
+  },
+  {
+   "pmid": "35012739",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Spurling 2022 BJA: validation of days alive and out of hospital as an outcome after emergency laparotomy; open access."
+  },
+  {
+   "pmid": "30442263",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Oliver 2018 BJA multilevel analysis of 39 903 NELA patients: organisational factors and mortality; open access."
+  },
+  {
+   "pmid": "31860444",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Poulton 2020 BJA: socioeconomic deprivation and mortality after emergency laparotomy; open access."
+  },
+  {
+   "pmid": "32315080",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Boyd-Carson 2020 Anaesthesia: pre-operative anaemia and morbidity and mortality after emergency laparotomy (NELA); open access."
+  },
+  {
+   "pmid": "41840466",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "PEARL study 2026 World J Surg: management of perioperative anaemia in emergency laparotomy patients; open access."
+  },
+  {
+   "pmid": "37936276",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Tracy 2024 J Trauma Acute Care Surg: Surgical Apgar score predicts complications after emergency general surgery laparotomy."
+  },
+  {
+   "pmid": "32176177",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "Kaafarani 2020 J Trauma Acute Care Surg: prospective EAST multicentre validation of the Emergency Surgery Score."
+  },
+  {
+   "pmid": "33507026",
+   "class": "focused",
+   "group": "Risk assessment, the NELA model and outcome measures",
+   "note": "El Hechi 2021 J Trauma Acute Care Surg: the Emergency Surgery Score predicts post-discharge respiratory and renal support after emergent laparotomy."
+  },
+  {
+   "pmid": "30892581",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Aggarwal 2019 JAMA Surg (EPOCH-related collaborative): a 6-point evidence-based care bundle reduced mortality and length of stay across hospitals; open access."
+  },
+  {
+   "pmid": "28112798",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Tengberg 2017 Br J Surg: the AHA multidisciplinary perioperative protocol for acute high-risk abdominal surgery reduced 30-day mortality."
+  },
+  {
+   "pmid": "37071812",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Timan 2023 Br J Surg SMASH: standardised perioperative management in acute abdominal surgery in Sweden; open access."
+  },
+  {
+   "pmid": "27809332",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Tengberg 2017 Anaesthesia: complications after emergency laparotomy beyond the immediate post-operative period in 1139 patients."
+  },
+  {
+   "pmid": "27667290",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Eveleigh 2016 Anaesthesia: costs before, during and after the ELPQuIC bundle."
+  },
+  {
+   "pmid": "41533478",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Drevin 2026 World J Surg: morbidity and mortality after introducing an emergency laparotomy perioperative protocol."
+  },
+  {
+   "pmid": "41882802",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Ceresoli 2026 World J Surg multicentre: determinants of compliance with an enhanced recovery protocol after emergency laparotomy; open access."
+  },
+  {
+   "pmid": "40835479",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Messiha 2025 World J Surg: ERAS versus conventional care after urgent laparotomy — prospective cohort."
+  },
+  {
+   "pmid": "39134899",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Buhl 2024 World J Surg scoping review: enhanced recovery and intestinal obstruction; open access."
+  },
+  {
+   "pmid": "30620059",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "GlobalSurg 2019 Br J Surg: WHO Surgical Safety Checklist use and mortality after emergency laparotomy worldwide; open access."
+  },
+  {
+   "pmid": "33456855",
+   "class": "focused",
+   "group": "Care bundles, pathways and quality improvement",
+   "note": "Oliver 2019 BJA Education: what perioperative national clinical audits (NELA and others) tell us; open access."
+  },
+  {
+   "pmid": "30236253",
+   "class": "focused",
+   "group": "Intra-operative conduct: ventilation, analgesia and haemodynamics",
+   "note": "ALPINE 2018 BJA: adoption of lung-protective ventilation in emergency laparotomy — a prospective multicentre observational study; open access."
+  },
+  {
+   "pmid": "42383719",
+   "class": "focused",
+   "group": "Intra-operative conduct: ventilation, analgesia and haemodynamics",
+   "note": "Romanò 2026 Minerva Anestesiol meta-analysis with TSA: rectus sheath block for open abdominal surgery, midline laparotomy; open access."
+  },
+  {
+   "pmid": "37423620",
+   "class": "focused",
+   "group": "Intra-operative conduct: ventilation, analgesia and haemodynamics",
+   "note": "Brearley 2023 Anaesthesia: patients' experience of rectus sheath catheter versus thoracic epidural analgesia — nested qualitative study in an RCT; open access."
+  },
+  {
+   "pmid": "27638294",
+   "class": "focused",
+   "group": "Intra-operative conduct: ventilation, analgesia and haemodynamics",
+   "note": "Bakshi 2016 Can J Anaesth RESONS RCT: rectus sheath block after midline laparotomy; open access."
+  },
+  {
+   "pmid": "37194239",
+   "class": "focused",
+   "group": "Intra-operative conduct: ventilation, analgesia and haemodynamics",
+   "note": "Bugada 2023 Minerva Anestesiol RCT: prolonged continuous wound infusion with ropivacaine and methylprednisolone after major abdominal surgery; open access."
+  },
+  {
+   "pmid": "38556808",
+   "class": "focused",
+   "group": "Older patients, frailty and decision-making",
+   "note": "Moppett 2024 Anaesthesia NAP7: perioperative cardiac arrest in the older frail patient, in whom emergency laparotomy is over-represented; open access."
+  },
+  {
+   "pmid": "30456483",
+   "class": "focused",
+   "group": "Older patients, frailty and decision-making",
+   "note": "Hendra 2019 World J Surg: decision-making in the emergency laparotomy — a mixed-methods study."
+  },
+  {
+   "pmid": "36221004",
+   "class": "focused",
+   "group": "Older patients, frailty and decision-making",
+   "note": "Tolstrup 2023 World J Surg: intra-operative surgical strategy in abdominal emergency surgery — damage control versus definitive surgery."
+  }
+ ]
+}

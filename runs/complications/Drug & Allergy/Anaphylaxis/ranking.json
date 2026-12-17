@@ -1,0 +1,678 @@
+{
+ "run_id": "20260924T051007Z-complications-drug-allergy-anaphylaxis",
+ "tier_a_note": "Default window with the perioperative filter kept (setting-ambiguous crisis) and anchors 'perioperative anaphylaxis, anaphylaxis'. Tier A 150, nominated 55 and all seven seeds fully captured; guideline strand capped at 50 of 66. Four genuine whole-complication overviews (Ma 2025; Tacquard 2023; Gouel-Chéron 2021; Dewachter 2019) plus three labelled near-overviews, so the ladder was not widened. Superseded documents not ranked: ANZAAG/ANZCA 2017 management guideline (28267936), French 2011 and 2005 guidelines (21995177, 16047708), WAO 2011 (23268454), ICON 2014 (24920969), German S2 2014 (26120521). Case reports and letters unranked.",
+ "journals_nominated": [
+  {
+   "nlm": "J Allergy Clin Immunol Pract",
+   "why": "The allergist's practice journal: perioperative hypersensitivity evaluation, tryptase interpretation and the US multicentre reports."
+  },
+  {
+   "nlm": "Clin Exp Allergy",
+   "why": "BSACI journal: NAP6 allergy-clinic services, refractory-anaphylaxis guideline comparison and perioperative mortality review."
+  },
+  {
+   "nlm": "Allergy",
+   "why": "EAACI journal: the EAACI position paper on perioperative investigation, the pholcodine pharmacovigilance work and tryptase validation."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'anaphylaxis' resolved to Anaphylaxis (D000707) — exact. MeSH category 'Immune System Diseases' anchored the guideline strand.",
+  "term_substitutions": [
+   "none — workbook item used verbatim; alias 'Anaphylaxis (paediatric)' passed."
+  ],
+  "society_guidance": [
+   "[ANZCA/ANZAAG Perioperative Anaphylaxis Management Guideline 2022] and the six anaphylaxis cards (Tier C, ranked) — the theatre standard.",
+   "[ACSQHC Acute Anaphylaxis Clinical Care Standard 2022] (Tier C, ranked).",
+   "ANZCOR anaphylaxis flowchart and the Association of Anaesthetists Quick Reference Handbook anaphylaxis card — society documents, consult directly.",
+   "Resuscitation Council UK 2021 emergency treatment of anaphylaxis guideline (the Dodd 2024 anaesthetic adaptation is ranked).",
+   "ANZAAG website: current skin-test concentrations and the referral network; consult directly."
+  ],
+  "see_also": "Conditions: perioperative anaphylaxis susceptibility; NMBA allergy; latex allergy; asthma (severity risk factor). Complications: perioperative cardiac arrest; bronchospasm; Kounis syndrome. Procedures: none specific.",
+  "tierc_refreshed": "2026-09-24: Association of Anaesthetists collection added to Tier C; entries appended without re-ranking PubMed articles."
+ },
+ "entries": [
+  {
+   "pmid": "40244358",
+   "class": "overview",
+   "note": "Ma 2025 Can J Anaesth CPD module: perioperative anaphylaxis — pathophysiology, prompt diagnosis (the triad and its mimics), adrenaline-based management, tryptase and referral. Read first."
+  },
+  {
+   "pmid": "36413685",
+   "class": "overview",
+   "note": "Tacquard 2023 Anesthesiology clinical-concepts review 'Perioperative Anaphylaxis': recognition, immediate management, refractory reactions, investigation and future anaesthesia."
+  },
+  {
+   "pmid": "33973926",
+   "class": "overview",
+   "note": "Gouel-Chéron 2021 Eur J Anaesthesiol: clinical reasoning in anaphylactic shock — real-time differential diagnosis and management algorithms for the anaesthetist."
+  },
+  {
+   "pmid": "33456852",
+   "class": "overview",
+   "note": "Dewachter 2019 BJA Education: perioperative anaphylaxis — pathophysiology, clinical presentation and management; open access."
+  },
+  {
+   "pmid": "33742571",
+   "class": "overview",
+   "note": "van Cuilenborg 2021 Best Pract Res Clin Anaesthesiol: perioperative approach of allergic patients — recognition and handling of anaphylaxis plus pre-operative risk management (near-overview: broader allergy focus); open access.",
+   "near": true
+  },
+  {
+   "pmid": "36436761",
+   "class": "overview",
+   "note": "Volcheck 2023 J Allergy Clin Immunol Pract: perioperative hypersensitivity evaluation and management — the allergist's practical approach (near-overview: investigation-weighted).",
+   "near": true
+  },
+  {
+   "pmid": "33456964",
+   "class": "overview",
+   "note": "Savic 2020 BJA Education 'Allergy and anaesthesia: managing the risk' (near-overview: risk management rather than the crisis); open access.",
+   "near": true
+  },
+  {
+   "pmid": "38587791",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "anz",
+   "issuing_body": "ANZAAG / ANZCA (Australia and New Zealand)",
+   "note": "ANZAAG/ANZCA 2022 perioperative anaphylaxis management guideline (Anaesth Intensive Care 2024) — the Australasian standard behind the ANZCA anaphylaxis cards; supersedes the 2017 guideline (also in this run, not ranked); seed; open access."
+  },
+  {
+   "pmid": "28911283",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "anz",
+   "issuing_body": "ANZAAG (Australia and New Zealand)",
+   "note": "ANZAAG 2017 perioperative anaphylaxis investigation guidelines — skin testing, tryptase and the allergy-clinic pathway; seed; open access."
+  },
+  {
+   "pmid": "31130272",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "International consensus (Garvey et al., 26 experts)",
+   "note": "Garvey 2019 BJA international overview and consensus recommendations for management of suspected immediate perioperative allergic reactions; seed; open access."
+  },
+  {
+   "pmid": "42335666",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "SFAR / SFA (France)",
+   "note": "SFAR/SFA 2025 guidelines: diagnosis and management of perioperative immediate hypersensitivity reactions — supersedes the 2011 French guideline (in this run, not ranked); seed; open access."
+  },
+  {
+   "pmid": "38205901",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "Resuscitation Council UK (UK)",
+   "note": "Dodd 2024 Anaesthesia: the Resuscitation Council UK emergency treatment algorithm for perioperative anaphylaxis adapted for anaesthetists; open access."
+  },
+  {
+   "pmid": "31029409",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "International consensus (Hopkins et al.)",
+   "note": "Hopkins 2019 BJA consensus clinical scoring for suspected perioperative immediate hypersensitivity reactions — the likelihood score validated in Australia by Sadleir 2022; open access."
+  },
+  {
+   "pmid": "30964555",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "EAACI (Europe)",
+   "note": "EAACI 2019 position paper on the investigation of perioperative immediate hypersensitivity reactions; open access."
+  },
+  {
+   "pmid": "20205694",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "BSACI (UK)",
+   "note": "BSACI 2010 guidelines for the investigation of suspected anaphylaxis during general anaesthesia — timed tryptase and referral; open access."
+  },
+  {
+   "pmid": "29411702",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "Spanish consensus (Laguna et al.)",
+   "note": "Laguna 2018 practical guidelines for perioperative hypersensitivity reactions; open access."
+  },
+  {
+   "pmid": "34651257",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "other",
+   "issuing_body": "JSA-affiliated authors (Japan)",
+   "note": "Takazawa 2021 J Anesth practical guidelines for the response to perioperative anaphylaxis."
+  },
+  {
+   "pmid": "17567266",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "Scandinavian Society of Anaesthesiology and Intensive Care Medicine",
+   "note": "Kroigaard 2007 Scandinavian clinical practice guidelines on diagnosis, management and follow-up of anaphylaxis during anaesthesia; open access."
+  },
+  {
+   "pmid": "34343358",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "EAACI (Europe)",
+   "note": "EAACI 2021 anaphylaxis guideline update — diagnostic criteria, IM adrenaline first line, tryptase; seed; open access."
+  },
+  {
+   "pmid": "33204386",
+   "class": "guideline",
+   "scope": "general",
+   "region": "intl",
+   "issuing_body": "World Allergy Organization",
+   "note": "WAO 2020 anaphylaxis guidance — supersedes WAO 2011 (in this run, not ranked); seed; open access."
+  },
+  {
+   "pmid": "38108678",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AAAAI/ACAAI Joint Task Force (USA)",
+   "note": "JTFPP 2023 anaphylaxis practice parameter update — revised diagnostic criteria, tryptase, refractory anaphylaxis; seed."
+  },
+  {
+   "pmid": "41122889",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AHA (USA)",
+   "note": "AHA 2025 CPR and ECC guideline part 10 — special circumstances including anaphylaxis."
+  },
+  {
+   "pmid": "33773826",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "European Resuscitation Council",
+   "note": "ERC 2021 cardiac arrest in special circumstances — anaphylaxis section; open access."
+  },
+  {
+   "pmid": "33527068",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "DGAKI and partner societies (Germany, Austria, Switzerland)",
+   "note": "German-language S2k guideline 2021 on acute therapy and management of anaphylaxis (English version); open access."
+  },
+  {
+   "pmid": "29935567",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "NAP6 (Harper 2018 BJA): epidemiology and clinical features of perioperative anaphylaxis across the UK — antibiotics, NMBAs and chlorhexidine as leading triggers; open access."
+  },
+  {
+   "pmid": "29935569",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "NAP6 (Harper 2018 BJA): management and outcomes — timing of adrenaline, cardiac arrest and death; open access."
+  },
+  {
+   "pmid": "29935566",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "NAP6 allergen survey (Marinho 2018 BJA): perioperative drug and allergen exposure denominators; open access."
+  },
+  {
+   "pmid": "30916015",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Mertes 2019 BJA: comparative epidemiology of suspected perioperative hypersensitivity reactions across countries; open access."
+  },
+  {
+   "pmid": "38493055",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Tacquard 2024 BJA: 11th GERAP survey — French epidemiology 2017-2018; open access."
+  },
+  {
+   "pmid": "36990827",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "JESPA (Takazawa 2023 BJA): Japanese nationwide prospective study — allergen exposure and epidemiology; open access."
+  },
+  {
+   "pmid": "36967279",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "JESPA (Sugiyama 2023 BJA): clinical signs, severity and therapeutic agents; open access."
+  },
+  {
+   "pmid": "34742540",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Zhang 2022 BJA: multicentre epidemiology of life-threatening perioperative anaphylaxis in China; open access."
+  },
+  {
+   "pmid": "38580206",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Gonzalez-Estrada 2024 J Allergy Clin Immunol Pract: US multicentre report 2010-2021."
+  },
+  {
+   "pmid": "41208529",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Pedersen 2026 Anaesthesia: perioperative hypersensitivity to neuromuscular blocking drugs in New Zealand 2013-2019; open access."
+  },
+  {
+   "pmid": "33472385",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Toh 2021 Anaesth Intensive Care: five-year review of perioperative anaphylaxis in a tertiary paediatric hospital (ANZ)."
+  },
+  {
+   "pmid": "38965012",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Krase 2024 BJA: incidence and risk factors for paediatric perioperative anaphylaxis in the USA; open access."
+  },
+  {
+   "pmid": "34330411",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Gonzalez-Estrada 2021 BJA: near-fatal and fatal outcomes after perioperative anaphylaxis in the USA; open access."
+  },
+  {
+   "pmid": "38168878",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Pouessel 2024 Clin Exp Allergy: anaphylaxis mortality in the perioperative setting — elicitors, risk factors and gaps; open access."
+  },
+  {
+   "pmid": "42599270",
+   "class": "focused",
+   "group": "Epidemiology, triggers and outcomes",
+   "note": "Dewachter 2026 J Allergy Clin Immunol Pract: lessons learned from fatal and near-fatal perioperative IgE-mediated anaphylaxis."
+  },
+  {
+   "pmid": "36967281",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "ALPHO case-control (Mertes 2023 BJA): pholcodine exposure increases NMBA anaphylaxis risk — the basis of the European withdrawal; open access."
+  },
+  {
+   "pmid": "33454050",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "Sadleir 2021 BJA (Perth): NMBA anaphylaxis, obesity and pholcodine consumption — case-control; open access."
+  },
+  {
+   "pmid": "27859358",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "de Pater 2017 Allergy: six years without pholcodine in Norway — less IgE sensitisation and fewer NMBA reactions."
+  },
+  {
+   "pmid": "39757846",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "Sadleir 2025 Anaesth Intensive Care: culprit allergen prevalence reflects prescription trends — a tool for comparative NMBA risk; open access."
+  },
+  {
+   "pmid": "41027821",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "d'Heudières 2025 BJA: mortality, morbidity and impact on future anaesthesia after NMBA anaphylaxis — 11-year single-centre study; open access."
+  },
+  {
+   "pmid": "39406570",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "Crimmins 2025 BJA: sugammadex hypersensitivity in a large Australian multicentre cohort; open access."
+  },
+  {
+   "pmid": "31791621",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "Orihara 2020 BJA: incidence of anaphylaxis with sugammadex versus neostigmine — multicentre Japanese cohort; open access."
+  },
+  {
+   "pmid": "29064876",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "Miyazaki 2018 Anesth Analg: incidence of anaphylaxis associated with sugammadex."
+  },
+  {
+   "pmid": "36301083",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "Dejoux 2023 Eur J Anaesthesiol: NMBA-induced hypersensitivity exploration — an update."
+  },
+  {
+   "pmid": "30961915",
+   "class": "focused",
+   "group": "Neuromuscular blockers, pholcodine and sugammadex",
+   "note": "Li 2019 BJA: cross-reactivity to NMBAs assessed by skin and basophil activation tests; open access."
+  },
+  {
+   "pmid": "30955832",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Rose 2019 BJA narrative review: chlorhexidine allergy in the perioperative setting; open access."
+  },
+  {
+   "pmid": "36829103",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Pinnock 2023 Can J Anaesth: anaphylaxis to central venous and pulmonary artery catheters containing chlorhexidine, sulfadiazine or latex; open access."
+  },
+  {
+   "pmid": "30864478",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Baird 2019 Anaesth Intensive Care: anaphylaxis to chlorhexidine-impregnated central venous catheters in cardiac surgical patients; open access."
+  },
+  {
+   "pmid": "32709306",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Elst 2020 BJA: mast cell activation test in chlorhexidine allergy — proof of concept; open access."
+  },
+  {
+   "pmid": "29757781",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Vorobeichik 2018 Anesth Analg: misconceptions surrounding penicillin allergy — implications for anaesthesiologists."
+  },
+  {
+   "pmid": "30915983",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Savic 2019 BJA: penicillin allergy de-labelling ahead of elective surgery — feasibility and barriers; open access."
+  },
+  {
+   "pmid": "38241788",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Murphy 2024 J Clin Anesth: cefazolin use and perioperative anaphylaxis with and without a penicillin allergy label; open access."
+  },
+  {
+   "pmid": "31604573",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Li 2019 BJA: cross-reactivity to penicillins in cephalosporin anaphylaxis; open access."
+  },
+  {
+   "pmid": "28077533",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Sadleir 2016 BJA: cefalotin prophylaxis in patients with known cefazolin anaphylaxis; open access."
+  },
+  {
+   "pmid": "30520028",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Farooque 2019 Anaesthesia: anaphylaxis to intravenous gelatin-based solutions — case series; open access."
+  },
+  {
+   "pmid": "33456924",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Ahmed 2020 BJA Education: latex — a rare but important cause of perioperative allergic reactions; open access."
+  },
+  {
+   "pmid": "36682226",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Nourian 2023 J Clin Anesth: perioperative implications of alpha-gal syndrome; open access."
+  },
+  {
+   "pmid": "33016081",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Preuss 2020 Anaesth Intensive Care: excipient allergy (povidone in intravenous paracetamol) — case and narrative review."
+  },
+  {
+   "pmid": "32992044",
+   "class": "focused",
+   "group": "Other culprits: chlorhexidine, antibiotics, gelatin, latex, excipients",
+   "note": "Yu 2021 J Allergy Clin Immunol Pract: emerging drug causes of anaphylaxis from FAERS; open access."
+  },
+  {
+   "pmid": "35041738",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Erlich 2022 Anesthesiology: end-tidal CO2 to diagnose anaphylaxis in severe post-induction hypotension."
+  },
+  {
+   "pmid": "29040433",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Gouel-Chéron 2017 BJA multicentre: low end-tidal CO2 as a real-time severity marker; open access."
+  },
+  {
+   "pmid": "38866583",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Pouessel 2024 Clin Exp Allergy: management of refractory anaphylaxis — overview of current guidelines; open access."
+  },
+  {
+   "pmid": "38205586",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Cook 2024 Anaesthesia NAP7: perioperative cardiac arrest due to suspected anaphylaxis; open access."
+  },
+  {
+   "pmid": "37802486",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Bright 2023 Anaesth Intensive Care: 684 adult perioperative cardiac arrests reported to webAIRS (ANZ); open access."
+  },
+  {
+   "pmid": "29094752",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Sadleir 2018 Anaesthesia: consequences of proceeding with surgery after resuscitation from intra-operative anaphylaxis."
+  },
+  {
+   "pmid": "42772418",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Guarinos 2026 Anaesth Crit Care Pain Med: post-operative morbidity after grade III reactions with completed surgery; open access."
+  },
+  {
+   "pmid": "35172631",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Olesnicky 2022 Anaesth Intensive Care: sugammadex use in critical events — webAIRS review; open access."
+  },
+  {
+   "pmid": "30916025",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Kolawole 2019 BJA: simulation to improve management of perioperative anaphylaxis; open access."
+  },
+  {
+   "pmid": "32463487",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "McCall 2020 Anaesthesia: anaphylaxis in pregnancy — population-based multinational European study; open access."
+  },
+  {
+   "pmid": "42250901",
+   "class": "focused",
+   "group": "Acute recognition, resuscitation and refractory anaphylaxis",
+   "note": "Tanno 2026 J Allergy Clin Immunol Pract: anaphylaxis and adrenaline use in pregnancy."
+  },
+  {
+   "pmid": "30915999",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Takazawa 2019 BJA: in vitro diagnostic tests for perioperative hypersensitivity; open access."
+  },
+  {
+   "pmid": "31027914",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Garvey 2019 BJA: drug provocation testing in suspected perioperative allergic reactions; open access."
+  },
+  {
+   "pmid": "36085094",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Sadleir 2022 BJA: prospective validation of the clinical scoring system against allergic anaphylaxis (ANZ); open access."
+  },
+  {
+   "pmid": "33746087",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Vitte 2021 J Allergy Clin Immunol Pract: use and interpretation of acute and baseline tryptase."
+  },
+  {
+   "pmid": "30793322",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Vitte 2019 Allergy: paired acute-baseline tryptase in perioperative anaphylaxis."
+  },
+  {
+   "pmid": "28609557",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Baretto 2017 Allergy: validation of the international consensus tryptase equation — a perioperative perspective."
+  },
+  {
+   "pmid": "29793586",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Miller 2018 BJA: outcome of repeat anaesthesia after investigation for perioperative anaphylaxis; open access."
+  },
+  {
+   "pmid": "41680037",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Littlejohns 2026 BJA: diagnostic certainty after investigation of perioperative hypersensitivity."
+  },
+  {
+   "pmid": "33248280",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Banerji 2021 J Allergy Clin Immunol Pract: allergy assessment and subsequent anaesthesia."
+  },
+  {
+   "pmid": "38261931",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Vlaeminck 2024 BJA Open: paediatric perioperative hypersensitivity — the consensus tryptase formula in children; open access."
+  },
+  {
+   "pmid": "29477296",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Dewachter 2018 J Allergy Clin Immunol Pract: basophil activation test versus skin testing in NMBA allergy."
+  },
+  {
+   "pmid": "41388681",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Nel 2026 Clin Exp Allergy: low-dose intravenous challenge testing to NMBAs."
+  },
+  {
+   "pmid": "38916219",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Gouel-Chéron 2024 Eur J Anaesthesiol: NMBA drug challenge — literature review and protocol proposal."
+  },
+  {
+   "pmid": "29779231",
+   "class": "focused",
+   "group": "Investigation, tryptase and future anaesthesia",
+   "note": "Egner 2018 Clin Exp Allergy: specialist perioperative allergy clinic services in the UK (NAP6); open access."
+  },
+  {
+   "pmid": "30916022",
+   "class": "focused",
+   "group": "Mechanisms and risk factors",
+   "note": "Ebo 2019 BJA: molecular mechanisms and pathophysiology of perioperative hypersensitivity — IgE, MRGPRX2 and non-allergic pathways; open access."
+  },
+  {
+   "pmid": "38387242",
+   "class": "focused",
+   "group": "Mechanisms and risk factors",
+   "note": "Zhang 2024 J Clin Anesth meta-analysis: history of allergies or allergic disease and perioperative anaphylaxis; open access."
+  },
+  {
+   "pmid": "30916009",
+   "class": "focused",
+   "group": "Mechanisms and risk factors",
+   "note": "Dewachter 2019 BJA: anaesthetic management of patients with pre-existing allergic conditions; open access."
+  },
+  {
+   "pmid": "32711838",
+   "class": "focused",
+   "group": "Mechanisms and risk factors",
+   "note": "Patil 2020 Best Pract Res Clin Anaesthesiol: multiple drug allergies — perioperative recommendations."
+  },
+  {
+   "pmid": "38556047",
+   "class": "focused",
+   "group": "Mechanisms and risk factors",
+   "note": "Beyens 2024 J Allergy Clin Immunol Pract: drug-induced anaphylaxis is uncommon in mastocytosis; open access."
+  },
+  {
+   "cid": "anaphylaxis-guideline-2022",
+   "class": "anzca",
+   "note": "ANZCA/ANZAAG Perioperative Anaphylaxis Management Guideline 2022 — the college document; the crisis-management standard for Australian and New Zealand theatres."
+  },
+  {
+   "cid": "anaphylaxis-guideline-bp-2022",
+   "class": "anzca",
+   "note": "ANZCA/ANZAAG 2022 anaphylaxis guideline background paper — the evidence behind each card."
+  },
+  {
+   "cid": "acute-anaphylaxis-clinical-care-standard-2022",
+   "class": "anzca",
+   "note": "ACSQHC Acute Anaphylaxis Clinical Care Standard 2022 — national quality statements including adrenaline, observation and discharge."
+  },
+  {
+   "cid": "anaphylaxis-card-1-adult-immediate-management-2022",
+   "class": "anzca",
+   "note": "ANZCA Anaphylaxis Card 1: adult immediate management."
+  },
+  {
+   "cid": "anaphylaxis-card-2-paediatric-immediate-management-2022",
+   "class": "anzca",
+   "note": "ANZCA Anaphylaxis Card 2: paediatric immediate management."
+  },
+  {
+   "cid": "anaphylaxis-card-3-adult-refractory-management-2022",
+   "class": "anzca",
+   "note": "ANZCA Anaphylaxis Card 3: adult refractory management."
+  },
+  {
+   "cid": "anaphylaxis-card-5-differential-diagnosis-2022",
+   "class": "anzca",
+   "note": "ANZCA Anaphylaxis Card 5: differential diagnosis."
+  },
+  {
+   "cid": "anaphylaxis-card-6-post-crisis-management-2022",
+   "class": "anzca",
+   "note": "ANZCA Anaphylaxis Card 6: post-crisis management — tryptase timing and referral."
+  },
+  {
+   "cid": "quick-reference-handbook-2023-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists Quick Reference Handbook 2023, card 3-1 Anaphylaxis v.5 (p.14) — the UK crisis card (adrenaline dosing by route, refractory steps, tryptase timing); compare with the ANZAAG/ANZCA cards, which are the ANZ standard."
+  },
+  {
+   "cid": "anaphylaxis-card-4-paediatric-refractory-management-2022",
+   "class": "anzca",
+   "note": "ANZCA Anaphylaxis Card 4: paediatric refractory management — completes the card set (surfaced by the Tier C refresh, previously beyond the ranking cap)."
+  },
+  {
+   "cid": "pg69-perioperative-hypersensitivity-reactions-2025",
+   "class": "anzca",
+   "note": "ANZCA PG69 2025 guideline on perioperative hypersensitivity reactions and anaphylaxis — the college document on investigation, referral and documentation after an event; its background paper is already ranked for bronchospasm-type presentations."
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "run_id": "20260924T052224Z-complications-regional-neuraxial-local-anaesthetic-systemic-toxicity-last",
+ "tier_a_note": "'local anesthetic systemic toxicity' has no MeSH heading, so all strands ran on the literal phrase with anchors in both spellings and without the perioperative filter (intrinsically anaesthetic crisis). Tier A 114, nominated 15 and guideline 21 fully captured; seed (ASRA 2017 advisory) found. Two genuine whole-complication overviews (Macfarlane 2021; Gitman 2018) plus three labelled near-overviews, so the ladder was not widened. Superseded ASRA documents (2010 advisory, 2012 and 2017 checklists) and the ASRA neurologic-complications advisories are not ranked. Case reports and letters unranked.",
+ "journals_nominated": [
+  {
+   "nlm": "Clin Toxicol (Phila)",
+   "why": "Clinical toxicology journal: lipid emulsion mechanism debates, animal-model meta-analyses and the 10-year LAST outcome series."
+  },
+  {
+   "nlm": "Br J Clin Pharmacol",
+   "why": "Clinical pharmacology journal carrying the lipid-emulsion pro/con debate."
+  },
+  {
+   "nlm": "Paediatr Anaesth",
+   "why": "Paediatric regional-anaesthesia dosing, repeat caudal pharmacokinetics and airway topicalisation practice."
+  }
+ ],
+ "notes": {
+  "mesh_check": "No MeSH match for 'local anesthetic systemic toxicity'; literal term with anchors 'local anaesthetic systemic toxicity', 'local anesthetic systemic toxicity', 'local anesthetic toxicity'.",
+  "term_substitutions": [
+   "Workbook item 'Local Anaesthetic Systemic Toxicity (LAST)' -> 'local anesthetic systemic toxicity' (US spelling for PubMed indexing; both spellings anchored); alias 'Local Anaesthetic Toxicity' passed."
+  ],
+  "society_guidance": [
+   "Association of Anaesthetists (AAGBI) 2010 safety guideline 'Management of severe local anaesthetic toxicity' and the Quick Reference Handbook LAST card — society documents, consult directly (the workbook notes flag the AAGBI guideline).",
+   "[ANZCA PG03(A), 2014] major regional analgesia guideline (Tier C, ranked) — requires lipid emulsion availability and a local LAST protocol.",
+   "ASRA 2020 LAST checklist (ranked) — the cognitive aid to post in every block room.",
+   "AACT/lipid-emulsion working group evidence-based recommendations (Gosselin 2015 methodology, in this run outside the focused window) — consult directly for non-local-anaesthetic poisoning.",
+   "Association of Anaesthetists 2023 guideline 'Management of severe local anaesthetic toxicity' — journal-hosted only (no PDF on anaesthetists.org; see state/aoa_changes.md), consult via the society page / Anaesthesia; the QRH card 3-10 is in Resources as a Tier C row."
+  ],
+  "see_also": "No single condition pair (a regional-technique complication). Complications: perioperative cardiac arrest; total or high spinal (sibling regional crisis); drug error (intrathecal tranexamic acid). Procedures: fascial plane blocks and truncal catheters; local infiltration analgesia in arthroplasty; caudal and peripheral blocks in children.",
+  "tierc_refreshed": "2026-09-24: Association of Anaesthetists collection added to Tier C; entries appended without re-ranking PubMed articles."
+ },
+ "entries": [
+  {
+   "pmid": "33426662",
+   "class": "overview",
+   "note": "Macfarlane 2021 Anaesthesia narrative review: updates in local anaesthetic systemic toxicity — changing patterns of presentation (delayed, non-anaesthetist settings), risk factors, prevention, recognition and lipid-emulsion-based management; open access. Read first."
+  },
+  {
+   "pmid": "29303925",
+   "class": "overview",
+   "note": "Gitman 2018 Reg Anesth Pain Med: presenting features, management and outcomes of LAST from published cases and online registries — the evidence base for the ASRA advisory."
+  },
+  {
+   "pmid": "34099573",
+   "class": "overview",
+   "note": "Singaravelu Ramesh 2021 Reg Anesth Pain Med: LAST in children — recent case reports and literature (near-overview: paediatric).",
+   "near": true
+  },
+  {
+   "pmid": "40954415",
+   "class": "overview",
+   "note": "Bailey 2025 Can J Anaesth narrative review: local anaesthetic dosing for fascial plane blocks to avoid systemic toxicity (near-overview: prevention and dosing only).",
+   "near": true
+  },
+  {
+   "pmid": "37451826",
+   "class": "overview",
+   "note": "Bungart 2024 Reg Anesth Pain Med: local anaesthetic dosing and toxicity of adult truncal catheters — published practice (near-overview: catheters only); open access.",
+   "near": true
+  },
+  {
+   "pmid": "29356773",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "ASRA (USA)",
+   "note": "ASRA Third Practice Advisory on LAST, executive summary 2017 — prevention, diagnosis, treatment; seed guideline; open access."
+  },
+  {
+   "pmid": "33148630",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "ASRA (USA)",
+   "note": "ASRA LAST checklist 2020 version — the cognitive aid; supersedes the 2017 and 2012 checklists (both in this run, not ranked); open access."
+  },
+  {
+   "pmid": "35313269",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "ESRA / ASRA joint (Europe and USA)",
+   "note": "Ecoffey 2022 J Clin Anesth practice advisory on prevention and management of complications of paediatric regional anaesthesia, including local anaesthetic toxicity; open access."
+  },
+  {
+   "pmid": "30417244",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "other",
+   "issuing_body": "Japanese Society of Anesthesiologists",
+   "note": "JSA 2019 practical guide for the management of systemic toxicity caused by local anaesthetics."
+  },
+  {
+   "pmid": "41122889",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AHA (USA)",
+   "note": "AHA 2025 CPR and ECC guideline part 10 — special circumstances of resuscitation, including local anaesthetic toxicity and lipid emulsion."
+  },
+  {
+   "pmid": "40877109",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Fettiplace 2025 BJA: contemporary local anaesthetic-associated adverse events and mortality in a US pharmacovigilance system — lidocaine now prominent; open access."
+  },
+  {
+   "pmid": "40691088",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Fettiplace 2025 Reg Anesth Pain Med: impact of LAST advisories on reporting to the National Poison Data System; open access."
+  },
+  {
+   "pmid": "41117381",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Kaenphukhieo 2025 Clin Toxicol: clinical characteristics, treatment and outcomes of LAST — a 10-year retrospective study; open access."
+  },
+  {
+   "pmid": "29280923",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Rubin 2018 Reg Anesth Pain Med: LAST in total joint arthroplasty — incidence and risk factors in the US National Inpatient Sample; open access."
+  },
+  {
+   "pmid": "28079735",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Mörwald 2017 Reg Anesth Pain Med: incidence of LAST in orthopaedic patients receiving peripheral nerve blocks."
+  },
+  {
+   "pmid": "37620115",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Mitchell 2025 Reg Anesth Pain Med: LAST from local infiltration analgesia in total joint arthroplasty; open access."
+  },
+  {
+   "pmid": "30074928",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Walker 2018 Anesthesiology: complications in more than 100 000 paediatric blocks from the Pediatric Regional Anesthesia Network."
+  },
+  {
+   "pmid": "37786341",
+   "class": "focused",
+   "group": "Epidemiology, incidence and registries",
+   "note": "Mistry 2023 Anaesth Intensive Care: incidents relating to paediatric regional anaesthesia in the first 8000 webAIRS reports (ANZ); open access."
+  },
+  {
+   "pmid": "28403398",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Rahiri 2017 BJA systematic review: systemic local anaesthetic concentrations after TAP and rectus sheath blocks; open access."
+  },
+  {
+   "pmid": "40640046",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Araneda 2025 BJA: pharmacokinetic modelling of prolonged levobupivacaine infusion with or without epinephrine in TAP and ESP blocks."
+  },
+  {
+   "pmid": "37085287",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Schwenk 2023 Reg Anesth Pain Med: population pharmacokinetics and safety of ropivacaine for erector spinae plane blocks."
+  },
+  {
+   "pmid": "36787951",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Versyck 2023 Reg Anesth Pain Med: serum local anaesthetic concentrations after interpectoral-pectoserratus plane block."
+  },
+  {
+   "pmid": "34560315",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Yamazaki 2021 Anaesth Crit Care Pain Med RCT: plasma levobupivacaine with and without epinephrine for thoracic paravertebral block; open access."
+  },
+  {
+   "pmid": "33938678",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Zanfini 2021 Minerva Anestesiol: ropivacaine plasma concentration after posterior quadratus lumborum block at caesarean, with and without epinephrine; open access."
+  },
+  {
+   "pmid": "29369957",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Miller 2018 Reg Anesth Pain Med: plasma ropivacaine after local infiltration analgesia in knee arthroplasty."
+  },
+  {
+   "pmid": "29905628",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Bakker 2018 Reg Anesth Pain Med: pharmacokinetics of 400 mg locally infiltrated ropivacaine without tourniquet; open access."
+  },
+  {
+   "pmid": "38943851",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Douglas 2024 J Clin Anesth: combined periarticular injection and nerve block dosing in knee arthroplasty — was there evidence of toxicity?"
+  },
+  {
+   "pmid": "36002226",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Burjorjee 2022 Reg Anesth Pain Med: total and free bupivacaine during epidural infusion in liver resection patients."
+  },
+  {
+   "pmid": "29406181",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Suresh 2018 BJA: local anaesthetic dosage of peripheral nerve blocks in 40 121 children (PRAN); open access."
+  },
+  {
+   "pmid": "33004653",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Taenzer 2020 Reg Anesth Pain Med: variation in paediatric local anaesthetic dosing for peripheral nerve blocks."
+  },
+  {
+   "pmid": "31494594",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Taenzer 2019 Reg Anesth Pain Med: unwarranted variation in adult local anaesthetic dosing — International Registry of Regional Anesthesiology."
+  },
+  {
+   "pmid": "37429620",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Fettiplace 2024 Reg Anesth Pain Med: dosing and toxicity of paediatric truncal catheters; open access."
+  },
+  {
+   "pmid": "31094793",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Sola 2019 Anesth Analg RCT: TAP block in children — efficacy, safety and pharmacokinetic profile."
+  },
+  {
+   "pmid": "39307067",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Katz 2024 J Clin Anesth: simulated bupivacaine pharmacokinetics after labour epidural followed by liposomal bupivacaine TAP block; open access."
+  },
+  {
+   "pmid": "38508960",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Amian 2024 Int J Obstet Anesth: free maternal and fetal ropivacaine after epidural analgesia for intrapartum caesarean."
+  },
+  {
+   "pmid": "41363872",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Gasteiger 2026 Anesthesiology narrative review: local anaesthetic and adjuvant mixtures — practice, evidence and risks; open access."
+  },
+  {
+   "pmid": "28236300",
+   "class": "focused",
+   "group": "Dosing, pharmacokinetics and fascial plane blocks",
+   "note": "Walker 2017 Anaesthesia: accuracy of maximum local anaesthetic dose calculations by calculator, nomogram and pen and paper; open access."
+  },
+  {
+   "pmid": "36454165",
+   "class": "focused",
+   "group": "Treatment: lipid emulsion and resuscitation",
+   "note": "Fettiplace 2023 Br J Clin Pharmacol: lipid emulsion for xenobiotic overdose — the case for; open access."
+  },
+  {
+   "pmid": "33025830",
+   "class": "focused",
+   "group": "Treatment: lipid emulsion and resuscitation",
+   "note": "Fettiplace 2021 Clin Toxicol meta-analysis: heterogeneity and bias in animal models of lipid emulsion therapy."
+  },
+  {
+   "pmid": "35658706",
+   "class": "focused",
+   "group": "Treatment: lipid emulsion and resuscitation",
+   "note": "Zaballos 2022 Clin Toxicol: lipid emulsion reversal of pacing-induced ventricular arrhythmias in a ropivacaine toxicity model."
+  },
+  {
+   "pmid": "32252562",
+   "class": "focused",
+   "group": "Treatment: lipid emulsion and resuscitation",
+   "note": "Mullins 2020 Clin Toxicol: antidotal use of lipid emulsion — the pendulum swings."
+  },
+  {
+   "pmid": "29200065",
+   "class": "focused",
+   "group": "Treatment: lipid emulsion and resuscitation",
+   "note": "McEvoy 2018 Anesth Analg: cardiac arrest in the operating room part 2 — special situations including LAST."
+  },
+  {
+   "pmid": "29547406",
+   "class": "focused",
+   "group": "Treatment: lipid emulsion and resuscitation",
+   "note": "Flenner 2018 Anesthesiology: the negative inotropic effect of low-concentration bupivacaine relates to diminished calcium sensitivity — mechanism of cardiotoxicity."
+  },
+  {
+   "pmid": "41698222",
+   "class": "focused",
+   "group": "Cognitive aids, simulation and systems safety",
+   "note": "Armstrong 2026 Anesth Analg: latent safety threats identified during in-situ simulated LAST crises in the operating room."
+  },
+  {
+   "pmid": "33148629",
+   "class": "focused",
+   "group": "Cognitive aids, simulation and systems safety",
+   "note": "Hsiung 2021 Reg Anesth Pain Med simulation study: readability and effectiveness of the 2012 versus 2017 ASRA checklists."
+  },
+  {
+   "pmid": "33837138",
+   "class": "focused",
+   "group": "Cognitive aids, simulation and systems safety",
+   "note": "Joo 2021 Reg Anesth Pain Med pilot: eye-tracking and task completion with five LAST cognitive aids."
+  },
+  {
+   "pmid": "36877159",
+   "class": "focused",
+   "group": "Special populations and mimics",
+   "note": "Patel 2023 Eur J Anaesthesiol narrative review: tranexamic acid-associated intrathecal toxicity during spinal anaesthesia — the drug-error mimic of LAST."
+  },
+  {
+   "pmid": "37818989",
+   "class": "focused",
+   "group": "Special populations and mimics",
+   "note": "Iliff 2024 Paediatr Anaesth: international cross-sectional study of lidocaine airway topicalisation dosing in children; open access."
+  },
+  {
+   "pmid": "36106368",
+   "class": "focused",
+   "group": "Special populations and mimics",
+   "note": "Frawley 2022 Paediatr Anaesth: levobupivacaine plasma concentrations following repeat caudal anaesthetics."
+  },
+  {
+   "pmid": "30521078",
+   "class": "focused",
+   "group": "Special populations and mimics",
+   "note": "Cohen 2019 Paediatr Anaesth: adverse events with liposomal versus plain bupivacaine in paediatric surgical patients."
+  },
+  {
+   "pmid": "35451202",
+   "class": "focused",
+   "group": "Special populations and mimics",
+   "note": "Frawley 2022 Paediatr Anaesth: paediatric lower limb peripheral nerve blocks — effectiveness and adverse events."
+  },
+  {
+   "cid": "pg03-a-guideline-for-the-management-of-major-regional-analgesia-2014",
+   "class": "anzca",
+   "note": "ANZCA PG03(A) 2014 guideline for the management of major regional analgesia — requires local protocols for recognition and treatment of local anaesthetic toxicity and immediate availability of lipid emulsion."
+  },
+  {
+   "cid": "quick-reference-handbook-2023-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists Quick Reference Handbook 2023, card 3-10 Local anaesthetic toxicity v.2 (p.23) — the crisis card: stop injecting, call for help, airway/seizure control, lipid emulsion 1.5 mL/kg bolus then 15 mL/kg/h (max 12 mL/kg), prolonged CPR, avoid lidocaine and limit adrenaline; the society's 2023 full guideline is journal-hosted (see society guidance)."
+  }
+ ]
+}

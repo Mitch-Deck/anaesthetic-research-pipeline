@@ -1,0 +1,966 @@
+{
+ "run_id": "20260923T073057Z-procedures-obstetrics-caesarean-section-elective-and-emergency",
+ "tier_a_note": "Tier A was truncated at 200 of 756 on the first pass, so the run was re-issued with --max 800 --append and Tier A is now fully captured (754). The default window holds three genuine whole-procedure overviews (Watson 2022 and Lee 2024 Best Pract Res Clin Anaesthesiol; Landau 2026 Am J Obstet Gynecol) plus six labelled near-overviews, so the ladder was not widened. Two retracted articles were dropped by search. The Resources PONV consensus (Gan 2020) and the 2026 sterile-gown consensus appear as Tier C rows without catalogue ids and could not be ranked.",
+ "journals_nominated": [
+  {
+   "nlm": "Am J Obstet Gynecol",
+   "why": "Publishes the ERAS Society caesarean guidelines (2018/2019 and the 2025 update) and the 2026 caesarean-delivery expert series including Landau's neuraxial anaesthesia review."
+  },
+  {
+   "nlm": "BJOG",
+   "why": "RCOG journal: UKOSS obstetric surveillance, the CAPS cardiac-arrest-in-pregnancy study and surgical-technique evidence for caesarean."
+  },
+  {
+   "nlm": "Obstet Gynecol",
+   "why": "ACOG journal: placenta accreta spectrum management and enhanced-recovery implementation studies."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'caesarean section' resolved to Cesarean Section (D002585) — exact, exploding repeat and emergency caesarean. First pass truncated Tier A (200/756); re-run with --max 800 captured all 754; Tier B 30 and nominated 98 fully captured; guideline strand capped at 49 of 66 by config; all five explicit seeds found.",
+  "term_substitutions": [
+   "'Caesarean Section (elective and Emergency)' (workbook item) -> 'caesarean section' as the search term; the elective/emergency distinction is not a MeSH split and both are covered by the parent heading."
+  ],
+  "society_guidance": [
+   "ERAS Society 2018/2019 caesarean guidelines Parts 1-3 (in this run) — superseded by the 2025 update, which is ranked.",
+   "PROSPECT 2021 elective caesarean guideline (Roofthooft, Anaesthesia; in this run) — superseded by the 2026 update, which is ranked.",
+   "ANZCA PG? — the Joint RANZCOG/ANZCA position statement is ranked as a Tier C row; also consult the RANZCOG statement 'Categorisation of urgency for caesarean section' and the NICE NG192 caesarean birth guideline (2021) directly.",
+   "Association of Anaesthetists / OAA Quick Reference Handbook cards for failed intubation in obstetrics, maternal collapse and major obstetric haemorrhage — society documents, consult directly.",
+   "Fourth Consensus Guidelines for the Management of PONV 2020 (Gan, Anesth Analg) — present in Resources without a catalogue id; consult for the neuraxial-morphine PONV strategy."
+  ],
+  "see_also": "Conditions: Pre-Eclampsia And Eclampsia; obesity in pregnancy; cardiac disease in pregnancy (peripartum cardiomyopathy); placenta accreta spectrum. Complications: spinal-induced hypotension; pain during caesarean; difficult and failed obstetric intubation; postpartum haemorrhage; maternal collapse. Procedures: perimortem caesarean section; epidural analgesia for labour; management of postpartum haemorrhage."
+ },
+ "entries": [
+  {
+   "pmid": "35659960",
+   "class": "overview",
+   "note": "Watson 2022 Best Pract Res Clin Anaesthesiol 'Neuraxial and general anaesthesia for caesarean section': the whole-procedure review — technique selection by urgency, spinal/CSE/epidural top-up conduct, general anaesthesia and airway, and post-operative care. Read first."
+  },
+  {
+   "pmid": "39764809",
+   "class": "overview",
+   "note": "Lee 2024 Best Pract Res Clin Anaesthesiol 'Cesarean delivery: clinical updates': current evidence-based practice for neuraxial and general anaesthesia and the common anaesthetic challenges; open access."
+  },
+  {
+   "pmid": "40888444",
+   "class": "overview",
+   "note": "Landau 2026 Am J Obstet Gynecol: neuraxial anaesthesia and pain management for caesarean delivery — patient, obstetric, surgical and anaesthetic factors that shape intra- and post-operative pain; open access."
+  },
+  {
+   "pmid": "29561267",
+   "class": "overview",
+   "note": "Lim 2018 Anesthesiology review: the impact of obstetric anaesthesia on maternal and neonatal outcomes — caesarean anaesthesia, labour analgesia, resuscitation and safety (near-overview: spans all of obstetric anaesthesia); open access.",
+   "near": true
+  },
+  {
+   "pmid": "36089883",
+   "class": "overview",
+   "note": "Prior 2022 Anaesthesia narrative review of emergencies in obstetric anaesthesia — category-1 caesarean, difficult airway, massive haemorrhage, hypertensive crisis, neuraxial emergencies and maternal arrest (near-overview: the emergency subset).",
+   "near": true
+  },
+  {
+   "pmid": "33426655",
+   "class": "overview",
+   "note": "Sultan 2021 Anaesthesia narrative review: regional anaesthesia for labour, operative vaginal delivery and caesarean delivery (near-overview: neuraxial techniques only).",
+   "near": true
+  },
+  {
+   "pmid": "37321759",
+   "class": "overview",
+   "note": "Pirenne 2023 Best Pract Res Clin Anaesthesiol: spinal anaesthesia in obstetrics — technique, drugs, side effects and complications for caesarean delivery (near-overview: single-shot spinal only).",
+   "near": true
+  },
+  {
+   "pmid": "35659963",
+   "class": "overview",
+   "note": "O'Carroll 2022 Best Pract Res Clin Anaesthesiol: enhancing recovery after caesarean delivery — the ERAC elements and outcomes (near-overview: recovery pathway).",
+   "near": true
+  },
+  {
+   "pmid": "39764810",
+   "class": "overview",
+   "note": "Ciechanowicz 2024 Best Pract Res Clin Anaesthesiol: optimising recovery after caesarean delivery — ERAC protocols and maternal recovery metrics (near-overview: recovery pathway).",
+   "near": true
+  },
+  {
+   "pmid": "40335350",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "ERAS Society (international)",
+   "note": "ERAS Society 2025 update, Part 1: antenatal and pre-operative care in caesarean delivery (Am J Obstet Gynecol) — supersedes the 2018 Part 1 (also in this run, not ranked); open access."
+  },
+  {
+   "pmid": "40335352",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "ERAS Society (international)",
+   "note": "ERAS Society 2025 update, Part 2: intra-operative care in caesarean delivery — anaesthesia, hypotension prevention, uterotonics, normothermia; supersedes the 2018 Part 2."
+  },
+  {
+   "pmid": "40335351",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "ERAS Society (international)",
+   "note": "ERAS Society 2025 update, Part 3: post-operative care in caesarean delivery — multimodal analgesia, early feeding and mobilisation; supersedes the 2019 Part 3."
+  },
+  {
+   "pmid": "33177330",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "SOAP (USA)",
+   "note": "SOAP 2021 consensus statement and recommendations for Enhanced Recovery After Cesarean — the anaesthesia-society ERAC protocol."
+  },
+  {
+   "pmid": "41693258",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "PROSPECT Working Group / ESRA (international)",
+   "note": "PROSPECT 2026 updated recommendations for pain management after elective caesarean section under neuraxial anaesthesia (Anaesthesia) — supersedes the 2021 PROSPECT guideline (in this run, not ranked); open access."
+  },
+  {
+   "pmid": "29090733",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "International consensus (Kinsella, Carvalho, Dyer et al.)",
+   "note": "Kinsella 2018 international consensus statement on management of hypotension with vasopressors during caesarean section under spinal anaesthesia — phenylephrine-based prophylaxis, SBP ≥90% of baseline; seed guideline; open access."
+  },
+  {
+   "pmid": "35325933",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "OAA / Association of Anaesthetists (UK)",
+   "note": "Plaat 2022 prevention and management of intra-operative pain during caesarean section under neuraxial anaesthesia — technical and interpersonal approach; seed guideline; open access."
+  },
+  {
+   "pmid": "34400388",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "CARO / SFAR (France)",
+   "note": "Keita 2021 French practice bulletin: raising awareness to prevent, recognise and manage acute pain during caesarean delivery; seed guideline."
+  },
+  {
+   "pmid": "26449292",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "OAA / Difficult Airway Society (UK)",
+   "note": "Mushambi 2015 OAA/DAS guidelines for management of difficult and failed tracheal intubation in obstetrics — the four algorithms; seed guideline; open access."
+  },
+  {
+   "pmid": "31082964",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "SOAP (USA)",
+   "note": "SOAP 2019 consensus on monitoring for respiratory depression after neuraxial morphine for caesarean delivery analgesia."
+  },
+  {
+   "pmid": "30849356",
+   "class": "guideline",
+   "scope": "general",
+   "region": "intl",
+   "issuing_body": "International Society for Abnormally Invasive Placenta",
+   "note": "IS-AIP 2019 evidence-based guidelines for management of abnormally invasive placenta — the multidisciplinary pathway for the highest-risk caesarean; open access."
+  },
+  {
+   "pmid": "40074574",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "SOAP / SMFM / ASRA (USA)",
+   "note": "2025 consensus statement on pain management for pregnant patients with opioid use disorder."
+  },
+  {
+   "pmid": "29112543",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "ESA VTE Guidelines Task Force (Europe)",
+   "note": "ESA 2018 perioperative VTE prophylaxis guideline chapter: surgery during pregnancy and the immediate postpartum period."
+  },
+  {
+   "pmid": "31531852",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Fitzgerald 2020 Anaesthesia network meta-analysis: methods of preventing hypotension after spinal anaesthesia for caesarean section; open access."
+  },
+  {
+   "pmid": "31810562",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Singh 2020 BJA Bayesian NMA: vasopressor drugs for prevention and treatment of neuraxial hypotension — fetal and maternal outcomes; open access."
+  },
+  {
+   "pmid": "41854017",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Singh 2026 Anaesthesia NMA: vasopressor infusions and feto-maternal outcomes in normotensive patients; open access."
+  },
+  {
+   "pmid": "32012226",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Heesen 2020 Anaesthesia systematic review: phenylephrine versus noradrenaline for neuraxial hypotension; open access."
+  },
+  {
+   "pmid": "28678073",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Ngan Kee 2018 Anesth Analg: prophylactic norepinephrine infusion for preventing spinal hypotension — the trial that established norepinephrine in obstetrics."
+  },
+  {
+   "pmid": "28872480",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Ngan Kee 2017 Anesthesiology graded dose-response: norepinephrine versus phenylephrine potency for treating spinal hypotension."
+  },
+  {
+   "pmid": "32682556",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Ngan Kee 2020 BJA pragmatic non-inferiority RCT: norepinephrine or phenylephrine and neonatal outcome; open access."
+  },
+  {
+   "pmid": "41744137",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Chen 2026 Anaesthesia multicentre RCT: maternal blood pressure targets maintained with noradrenaline and neonatal outcomes."
+  },
+  {
+   "pmid": "39715512",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Garg 2024 Anesth Analg meta-analysis: phenylephrine bolus versus prophylactic infusion regimens."
+  },
+  {
+   "pmid": "30772119",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Chao 2019 Int J Obstet Anesth meta-analysis: metaraminol during spinal anaesthesia for caesarean section — the vasopressor used in Australian practice; open access."
+  },
+  {
+   "pmid": "30477997",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Heesen 2019 Int J Obstet Anesth: ephedrine versus phenylephrine in high-risk caesarean section — meta-regression and TSA."
+  },
+  {
+   "pmid": "33109924",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Rijs 2020 Eur J Anaesthesiol NMA: fluid loading strategies to prevent spinal hypotension; open access."
+  },
+  {
+   "pmid": "38485584",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Buddeberg 2024 Int J Obstet Anesth RCT: is crystalloid co-loading necessary with prophylactic vasopressor?; open access."
+  },
+  {
+   "pmid": "32619039",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Cochrane 2020 (Chooi): techniques for preventing hypotension during spinal anaesthesia for caesarean section."
+  },
+  {
+   "pmid": "40992207",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Khan 2025 Int J Obstet Anesth meta-analysis: closed-loop vasopressor systems and haemodynamic stability; open access."
+  },
+  {
+   "pmid": "41693355",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Shih 2026 Anaesthesia RCT: proactive haemodynamic management using the hypotension prediction index during caesarean section; open access."
+  },
+  {
+   "pmid": "34034957",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Yu 2021 Int J Obstet Anesth systematic review: predictors of spinal anaesthesia-induced hypotension; open access."
+  },
+  {
+   "pmid": "39383097",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Khatoon 2025 Anesth Analg up-down allocation: optimal norepinephrine infusion rate for prevention of spinal hypotension."
+  },
+  {
+   "pmid": "35659961",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "van Dyk 2022 Best Pract Res Clin Anaesthesiol: context-sensitive prevention and management of spinal hypotension — the low-resource perspective."
+  },
+  {
+   "pmid": "38481416",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Bhat 2024 BJA Education: neuraxial anaesthesia-induced hypotension during caesarean section; open access."
+  },
+  {
+   "pmid": "34231500",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Massoth 2022 Eur J Anaesthesiol: supine hypotensive syndrome of pregnancy — current knowledge."
+  },
+  {
+   "pmid": "28759487",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Lee 2017 Anesth Analg: aortocaval compression syndrome — time to revisit certain dogmas."
+  },
+  {
+   "pmid": "28598894",
+   "class": "focused",
+   "group": "Spinal hypotension: prevention, vasopressors and monitoring",
+   "note": "Lee 2017 Anesthesiology RCT: left lateral table tilt during spinal for elective caesarean has no effect on neonatal acid-base status."
+  },
+  {
+   "pmid": "40147822",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Ollosu 2026 Reg Anesth Pain Med NMA: efficacy and safety of intrathecal adjuvants for caesarean delivery."
+  },
+  {
+   "pmid": "30633056",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Uppal 2020 Anesth Analg meta-analysis with TSA: intrathecal fentanyl for caesarean delivery."
+  },
+  {
+   "pmid": "36448990",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "La Via 2023 Minerva Anestesiol meta-analysis: alpha-2 agonists versus fentanyl as spinal adjuvants for elective caesarean."
+  },
+  {
+   "pmid": "28823524",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Crespo 2017 Int J Obstet Anesth meta-analysis: intrathecal clonidine as a neuraxial adjuvant; open access."
+  },
+  {
+   "pmid": "29406172",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Allen 2018 BJA meta-analysis: neuraxial clonidine and post-operative analgesia and adverse effects; open access."
+  },
+  {
+   "pmid": "29044483",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Sng 2018 Anaesthesia Cochrane review: hyperbaric versus isobaric bupivacaine for spinal anaesthesia; open access."
+  },
+  {
+   "pmid": "38870069",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Zhao 2025 Anesth Analg RCT: injectate temperature and intrathecal bupivacaine dose requirement; open access."
+  },
+  {
+   "pmid": "29330854",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Klimek 2018 Anaesthesia meta-analysis with TSA: combined spinal-epidural versus spinal anaesthesia; open access."
+  },
+  {
+   "pmid": "37321766",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Roofthooft 2023 Best Pract Res Clin Anaesthesiol: current status of the combined spinal-epidural technique."
+  },
+  {
+   "pmid": "31867718",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Reschke 2020 Anaesthesia Bayesian NMA: choice of local anaesthetic for epidural top-up for caesarean section; open access."
+  },
+  {
+   "pmid": "33456912",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Desai 2020 BJA Education: conversion of labour epidural analgesia to surgical anaesthesia for emergency caesarean; open access."
+  },
+  {
+   "pmid": "27529316",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Mankowitz 2016 Anesth Analg focused review: failure to extend epidural labour analgesia for caesarean delivery."
+  },
+  {
+   "pmid": "33476424",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Orbach-Zinger 2021 Anaesthesia: intrathecal catheter use after accidental dural puncture — recommendations."
+  },
+  {
+   "pmid": "40421607",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Cochrane 2025 (Makino): ultrasound guidance versus landmarks for neuraxial anaesthesia; open access."
+  },
+  {
+   "pmid": "30234528",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Li 2019 Anesth Analg RCT: ultrasound-assisted versus landmark spinal anaesthesia in obese parturients."
+  },
+  {
+   "pmid": "33115718",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Walsh 2021 Reg Anesth Pain Med: pragmatic approach to neuraxial anaesthesia in parturients with vertebral, spinal cord and neuromuscular disorders."
+  },
+  {
+   "pmid": "28628578",
+   "class": "focused",
+   "group": "Neuraxial technique, dosing and adjuvants",
+   "note": "Leffert 2017 Anesth Analg systematic review: neuraxial anaesthesia with heparin thromboprophylaxis — spinal epidural haematoma."
+  },
+  {
+   "pmid": "35064923",
+   "class": "focused",
+   "group": "Intra-operative pain and inadequate neuraxial block",
+   "note": "Patel 2022 Anaesthesia systematic review: prevalence of inadequate neuraxial anaesthesia for elective caesarean section."
+  },
+  {
+   "pmid": "40184602",
+   "class": "focused",
+   "group": "Intra-operative pain and inadequate neuraxial block",
+   "note": "Charles 2025 Anesthesiology meta-analysis: incidence of patient-reported intra-operative pain during caesarean under neuraxial anaesthesia."
+  },
+  {
+   "pmid": "39897426",
+   "class": "focused",
+   "group": "Intra-operative pain and inadequate neuraxial block",
+   "note": "Orbach-Zinger 2025 BJA Education: prevention and management of intra-operative pain during caesarean section; open access."
+  },
+  {
+   "pmid": "29090735",
+   "class": "focused",
+   "group": "Intra-operative pain and inadequate neuraxial block",
+   "note": "McCombe 2018 Anaesthesia 'Learning from the law': 21 years of litigation for pain during caesarean section."
+  },
+  {
+   "pmid": "40819965",
+   "class": "focused",
+   "group": "Intra-operative pain and inadequate neuraxial block",
+   "note": "Somerstein 2026 Am J Obstet Gynecol: 'I feel pain, not pressure' — a patient's and methodologist's reflection on pain during caesarean; open access."
+  },
+  {
+   "pmid": "41987713",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Craig 2026 Anaesthesia umbrella review: pharmacological strategies for induction of general anaesthesia for caesarean delivery; open access."
+  },
+  {
+   "pmid": "29778972",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Houthoff Khemlani 2018 J Clin Anesth meta-analysis: hypnotic agents for induction of general anaesthesia for caesarean section."
+  },
+  {
+   "pmid": "31230994",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "White 2019 Int J Obstet Anesth meta-analysis: induction opioids for caesarean section under general anaesthesia and neonatal effects; open access."
+  },
+  {
+   "pmid": "29716484",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Aman 2018 Anaesth Intensive Care systematic review: neonatal effects of drugs used to attenuate the intubation response; open access."
+  },
+  {
+   "pmid": "32144770",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Mushambi 2020 Anaesthesia: anticipated difficult airway during obstetric general anaesthesia — management recommendations."
+  },
+  {
+   "pmid": "32959372",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Odor 2021 Anaesthesia (DREAMY): general anaesthetic and airway management practice for obstetric surgery in England; open access."
+  },
+  {
+   "pmid": "33434945",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Odor 2021 Anaesthesia (DREAMY): incidence of accidental awareness during obstetric general anaesthesia; open access."
+  },
+  {
+   "pmid": "30789362",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Guglielminotti 2019 Anesthesiology: adverse events and factors associated with potentially avoidable general anaesthesia for caesarean; open access."
+  },
+  {
+   "pmid": "38898775",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Sanganee 2024 Eur J Anaesthesiol scoping review with algorithm: supraglottic airway devices for caesarean section under general anaesthesia."
+  },
+  {
+   "pmid": "32925330",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "White 2020 Anesth Analg meta-analysis: supraglottic airway devices versus tracheal intubation in low-risk caesarean delivery; open access."
+  },
+  {
+   "pmid": "31843342",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Wong 2020 Int J Obstet Anesth: rescue supraglottic airway devices at caesarean delivery."
+  },
+  {
+   "pmid": "39592199",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Zhou 2025 Anaesthesia two-centre RCT: high-flow nasal oxygenation during induction in parturients living with obesity."
+  },
+  {
+   "pmid": "40528730",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Craig 2025 Anaesthesia systematic review: perioperative high-flow nasal oxygen in obstetric patients."
+  },
+  {
+   "pmid": "35490115",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Metodiev 2022 Int J Obstet Anesth: the role of total intravenous anaesthesia for caesarean delivery."
+  },
+  {
+   "pmid": "31283616",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Richardson 2020 Anesth Analg narrative review: sugammadex in pregnant women and women of reproductive potential."
+  },
+  {
+   "pmid": "41051355",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Langer 2026 Anesthesiology meta-analysis of RCTs: neonatal outcomes with regional versus general anaesthesia."
+  },
+  {
+   "pmid": "30415797",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Kim 2019 Int J Obstet Anesth NMA: general, spinal, epidural and CSE anaesthesia for caesarean delivery — maternal and fetal outcomes; open access."
+  },
+  {
+   "pmid": "40771157",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Xie 2026 Eur J Anaesthesiol meta-analysis: postpartum depression and anaesthetic method for caesarean."
+  },
+  {
+   "pmid": "41258806",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Desai 2026 Eur J Anaesthesiol: the pregnant and postpartum stomach — aspiration physiology; open access."
+  },
+  {
+   "pmid": "39443186",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Lawson 2025 BJA narrative review: gastric emptying in pregnancy and its clinical implications; open access."
+  },
+  {
+   "pmid": "37982593",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Harnett 2024 Eur J Anaesthesiol: the 'Sip Til Send' regimen before elective caesarean evaluated with gastric ultrasound."
+  },
+  {
+   "pmid": "30579409",
+   "class": "focused",
+   "group": "General anaesthesia, airway and aspiration risk",
+   "note": "Van de Putte 2019 BJA: term pregnant patients have similar gastric volume to non-pregnant women; open access."
+  },
+  {
+   "pmid": "28625307",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Carvalho 2017 Best Pract Res Clin Anaesthesiol: post-caesarean delivery analgesia — the multimodal framework."
+  },
+  {
+   "pmid": "34958680",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Singh 2022 Anaesthesia NMA: regional blocks and local anaesthetic infiltration ranked for analgesia after caesarean delivery."
+  },
+  {
+   "pmid": "32621529",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "El-Boghdadly 2021 Anaesthesia NMA: quadratus lumborum versus TAP block for caesarean delivery; open access."
+  },
+  {
+   "pmid": "33206131",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Hussain 2021 Anesthesiology meta-analysis: quadratus lumborum block with and without spinal morphine."
+  },
+  {
+   "pmid": "42425793",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Uppal 2026 BJA multicentre RCT: intrathecal morphine, lateral QL block or both — analgesia and quality of recovery; open access."
+  },
+  {
+   "pmid": "39237149",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Giral 2026 Reg Anesth Pain Med RCT: posterior QL block versus intrathecal morphine after scheduled caesarean."
+  },
+  {
+   "pmid": "34091477",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Grape 2022 Eur J Anaesthesiol meta-analysis with TSA: TAP block versus wound infiltration after caesarean."
+  },
+  {
+   "pmid": "29406174",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Ng 2018 BJA meta-analysis: high- versus low-dose local anaesthetic for TAP block; open access."
+  },
+  {
+   "pmid": "41218481",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Wang 2026 J Clin Anesth NMA: adjuvants in TAP blocks to prolong analgesia after caesarean; open access."
+  },
+  {
+   "pmid": "32739962",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Nedeljkovic 2020 Anesth Analg multicentre RCT: TAP block with liposomal bupivacaine; open access."
+  },
+  {
+   "pmid": "39307664",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Eksteen 2024 Int J Obstet Anesth RCT: erector spinae plane versus TAP block after caesarean under spinal with morphine; open access."
+  },
+  {
+   "pmid": "40719395",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Tutar 2025 Minerva Anestesiol meta-analysis: transversalis fascia plane block after caesarean."
+  },
+  {
+   "pmid": "37961945",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Baghirzada 2024 Anaesthesia RCT: transversalis fascia plane block with intrathecal morphine; open access."
+  },
+  {
+   "pmid": "27259092",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Adesope 2016 Eur J Anaesthesiol meta-analysis: local anaesthetic wound infiltration for post-caesarean analgesia."
+  },
+  {
+   "pmid": "39912531",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Bruillot 2025 Eur J Anaesthesiol non-inferiority RCT: continuous wound infiltration versus epidural morphine after unplanned caesarean."
+  },
+  {
+   "pmid": "31653797",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Mitchell 2019 Reg Anesth Pain Med review: peripheral nerve blocks for caesarean delivery analgesia; open access."
+  },
+  {
+   "pmid": "31262444",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Patel 2019 Int J Obstet Anesth: local anaesthetic techniques for post-caesarean analgesia."
+  },
+  {
+   "pmid": "40188595",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Hatter 2025 Int J Obstet Anesth PROBE RCT: low-dose intrathecal morphine within a scheduled multimodal regimen; open access."
+  },
+  {
+   "pmid": "32251031",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Sharpe 2020 Anesthesiology RCT: intrathecal morphine versus hydromorphone; open access."
+  },
+  {
+   "pmid": "30004934",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Sharawi 2018 Anesth Analg systematic review: neuraxial morphine and diamorphine-associated respiratory depression after caesarean."
+  },
+  {
+   "pmid": "35255006",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Singh 2022 Eur J Anaesthesiol meta-analysis with TSA: intravenous dexamethasone for post-caesarean pain."
+  },
+  {
+   "pmid": "27755486",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Zeng 2016 Reg Anesth Pain Med meta-analysis: NSAIDs for post-caesarean analgesia."
+  },
+  {
+   "pmid": "29210789",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Gamez 2018 Anesth Analg narrative review: predicting severity of acute pain after caesarean delivery."
+  },
+  {
+   "pmid": "31227220",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Carvalho 2019 Int J Obstet Anesth: personalised analgesic management for caesarean delivery."
+  },
+  {
+   "pmid": "31005380",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Landau 2019 Int J Obstet Anesth: post-caesarean pain in the opioid-dependent patient — before, during and after delivery."
+  },
+  {
+   "pmid": "31281032",
+   "class": "focused",
+   "group": "Post-caesarean analgesia: neuraxial opioids, blocks and multimodal regimens",
+   "note": "Sun 2019 Int J Obstet Anesth: persistent pain after caesarean delivery."
+  },
+  {
+   "pmid": "33456917",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Adshead 2020 BJA Education: enhanced recovery for elective caesarean section; open access."
+  },
+  {
+   "pmid": "31669738",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Teigen 2020 Am J Obstet Gynecol RCT: enhanced recovery at caesarean delivery reduced post-operative length of stay; open access."
+  },
+  {
+   "pmid": "33288123",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Tan 2020 Best Pract Res Clin Anaesthesiol: optimum management of nausea and vomiting during and after caesarean delivery."
+  },
+  {
+   "pmid": "34002866",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Cochrane 2021 (Griffiths): interventions for preventing nausea and vomiting during regional anaesthesia for caesarean section."
+  },
+  {
+   "pmid": "39475831",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Worravitudomsuk 2025 Anesth Analg RCT: palonosetron versus ondansetron for nausea, vomiting and pruritus with intrathecal morphine."
+  },
+  {
+   "pmid": "39608094",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Ferrea 2025 J Clin Anesth Bayesian NMA: intravenous treatments for perioperative shivering under neuraxial anaesthesia; open access."
+  },
+  {
+   "pmid": "30985539",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Jun 2019 Eur J Anaesthesiol RCT: forced-air warming and warmed intravenous fluid for hypothermia and shivering during caesarean under spinal."
+  },
+  {
+   "pmid": "42713957",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Chen 2026 Anaesth Intensive Care narrative review: shoulder tip pain during and after caesarean section."
+  },
+  {
+   "pmid": "35299027",
+   "class": "focused",
+   "group": "Recovery, PONV, shivering and temperature",
+   "note": "Bhat 2022 Int J Obstet Anesth equivalence meta-analysis with TSA: uterine externalisation versus in situ repair; open access."
+  },
+  {
+   "pmid": "37043652",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Pacheco 2023 NEJM RCT: tranexamic acid to prevent obstetric haemorrhage after caesarean delivery; open access."
+  },
+  {
+   "pmid": "29261655",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "SALVO pragmatic RCT (PLoS Med 2017): cell salvage and donor blood transfusion during caesarean section; seed; open access."
+  },
+  {
+   "pmid": "30912123",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Sullivan 2019 Anaesthesia: an established obstetric cell salvage service with 1170 re-infused cases."
+  },
+  {
+   "pmid": "39704317",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Cochrane 2024 (Dey): cell salvage for the management of postpartum haemorrhage; open access."
+  },
+  {
+   "pmid": "41485823",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Pacheco 2026 Am J Obstet Gynecol: haemostatic resuscitation — blood product replacement during caesarean delivery; open access."
+  },
+  {
+   "pmid": "28277324",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Butwick 2017 Anesth Analg case-control studies: risk factors for severe postpartum haemorrhage after caesarean; open access."
+  },
+  {
+   "pmid": "30325495",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Ferguson 2019 Anaesthesia: defining perioperative anaemia in pregnant women; open access."
+  },
+  {
+   "pmid": "33784573",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Einerson 2021 Int J Obstet Anesth: placenta accreta spectrum — anaesthetic and surgical management updates."
+  },
+  {
+   "pmid": "35035992",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Reale 2022 BJA Education: management of patients with suspected placenta accreta spectrum; open access."
+  },
+  {
+   "pmid": "40273454",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Gilner 2025 Obstet Gynecol: evidence-based perioperative management of placenta accreta spectrum."
+  },
+  {
+   "pmid": "29481427",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Markley 2018 Anesth Analg: neuraxial anaesthesia during caesarean for placenta praevia with suspected accreta; open access."
+  },
+  {
+   "pmid": "38954828",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Bonsen 2024 Obstet Gynecol NMA: prophylactic radiological interventions for haemorrhage control in placenta accreta spectrum; open access."
+  },
+  {
+   "pmid": "36480452",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Peska 2024 Anesth Analg dose-finding: oxytocin at elective caesarean in twin pregnancy."
+  },
+  {
+   "pmid": "39760981",
+   "class": "focused",
+   "group": "Haemorrhage, placenta accreta and blood management",
+   "note": "Turner 2025 Can J Anaesth non-inferiority RCT: oxytocin versus carbetocin at elective caesarean in class III obesity."
+  },
+  {
+   "pmid": "39342879",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Ragbourne 2025 Int J Obstet Anesth: anaesthetic considerations for impacted fetal head at caesarean delivery; open access."
+  },
+  {
+   "pmid": "29633251",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Palmer 2018 Anaesthesia: operating room-to-incision interval and neonatal outcome in emergency caesarean section."
+  },
+  {
+   "pmid": "39764815",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Dominguez 2024 Best Pract Res Clin Anaesthesiol: morbid obesity — optimising neuraxial analgesia and caesarean delivery outcomes."
+  },
+  {
+   "pmid": "30415799",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Arendt 2019 Int J Obstet Anesth: obstetric anaesthesia management of the patient with cardiac disease."
+  },
+  {
+   "pmid": "35659955",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Rex 2022 Best Pract Res Clin Anaesthesiol: cardiac disease in pregnancy."
+  },
+  {
+   "pmid": "29313912",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Maronge 2018 Anaesthesia: complications in obstetric anaesthesia."
+  },
+  {
+   "pmid": "35489716",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "McCombe 2022 Anaesthesia: 21 years of litigation for anaesthetic negligence resulting in peripartum hypoxic ischaemic encephalopathy."
+  },
+  {
+   "pmid": "32736825",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Bamber 2020 BJA: obstetric anaesthetic practice in the UK — National Obstetric Anaesthetic Database 2009-14; open access."
+  },
+  {
+   "pmid": "36239403",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Nedergaard 2022 Eur J Anaesthesiol scoping review: presence of the partner in the operating room during emergency caesarean; open access."
+  },
+  {
+   "pmid": "40050931",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Craig 2025 Anaesthesia meta-analysis: racial and ethnic disparity in obstetric anaesthesia."
+  },
+  {
+   "pmid": "39903673",
+   "class": "focused",
+   "group": "Special situations and system issues",
+   "note": "Dumitrascu 2025 Anesth Analg: anaesthetic management of parturients with achondroplasia."
+  },
+  {
+   "cid": "joint-ranzcog-anzca-position-statement-on-the-provision-of-obstetric-anaesthesia",
+   "class": "anzca",
+   "note": "Joint RANZCOG/ANZCA position statement on the provision of obstetric anaesthesia and analgesia — the Australasian service standard for caesarean anaesthesia cover and decision-to-delivery expectations."
+  },
+  {
+   "cid": "pbm-guidelines-module-5-obstetrics-and-maternity",
+   "class": "anzca",
+   "note": "NBA Patient Blood Management Module 5 (obstetrics and maternity): anaemia optimisation, cell salvage and transfusion in obstetric haemorrhage at caesarean delivery."
+  },
+  {
+   "cid": "pbm-guideline-critical-bleeding-adults-2025",
+   "class": "anzca",
+   "note": "NBA 2025 critical bleeding guideline for adults — massive transfusion principles applied to obstetric haemorrhage at caesarean."
+  }
+ ]
+}

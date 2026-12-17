@@ -1,0 +1,101 @@
+{
+ "run_id": "20260924T050910Z-complications-cardiovascular-venous-air-embolus",
+ "tier_a_note": "'venous air embolism' has no MeSH heading; the first pass (literal term) returned 11 records, so the run was re-issued with the exact heading 'Embolism, Air' (D004618) and appended (68 records), then widened (--widen-years 25 --append; 115 records). The guideline strand's yield is almost entirely generic perioperative cardiovascular guidelines pulled in by the MeSH-category anchor and is left unranked. No genuine whole-complication overview of venous air embolism exists in the Tier A journals within 25 years; the ladder holds two labelled near-overviews (Domaingue 2005 sitting-position neurosurgery; Mushambi 2002 hysteroscopy). The standard review (Mirski 2007, Anesthesiology, 'Diagnosis and treatment of vascular air embolism') did not match this run's anchored query and is named under society guidance. The perioperative filter was kept (setting-ambiguous crisis).",
+ "journals_nominated": [
+  {
+   "nlm": "J Neurosurg Anesthesiol",
+   "why": "Sitting-position and craniotomy venous air embolism detection and practice-pattern studies."
+  },
+  {
+   "nlm": "Resuscitation",
+   "why": "Resuscitation-science journal for embolic cardiac arrest."
+  },
+  {
+   "nlm": "Crit Care",
+   "why": "Critical-care journal for post-embolic organ support and hyperbaric referral."
+  }
+ ],
+ "notes": {
+  "mesh_check": "First pass: no MeSH match for 'venous air embolism'. Second pass: 'Embolism, Air' (D004618) — the correct parent heading; MeSH category 'Cardiovascular Diseases' broadened the guideline strand to generic cardiovascular guidelines (50 of 120 fetched), which were not ranked.",
+  "term_substitutions": [
+   "Workbook item 'Venous Air Embolus' -> 'venous air embolism' (literal) -> 'Embolism, Air' (exact MeSH heading) on the second pass."
+  ],
+  "society_guidance": [
+   "Mirski 2007 Anesthesiology 'Diagnosis and treatment of vascular air embolism' — the standard review; not captured by this run's anchored query; consult directly.",
+   "Association of Anaesthetists Quick Reference Handbook — air/gas embolism is handled under the circulatory-collapse cards; consult directly.",
+   "ANZCOR flowcharts for cardiac arrest; no ANZCA professional document matched (Tier C returned none).",
+   "The Obstetric row 'Air Embolism (obstetric)' is a separate workbook item and was not searched here."
+  ],
+  "see_also": "Complications: obstructive shock (umbrella, lists venous air embolism as a mechanism); pulmonary embolism (thrombotic sibling); perioperative cardiac arrest; bone cement implantation syndrome and fat embolism. Procedures: sitting-position craniotomy; hysteroscopy; laparoscopic liver resection; ERCP; central venous access. Conditions: patent foramen ovale (paradoxical embolism).",
+  "tierc_refreshed": "2026-09-24: Association of Anaesthetists collection added to Tier C; entries appended without re-ranking PubMed articles."
+ },
+ "entries": [
+  {
+   "pmid": "15973914",
+   "class": "overview",
+   "near": true,
+   "note": "Domaingue 2005 Anaesth Intensive Care (widened pass; ANZ): anaesthesia for neurosurgery in the sitting position — a practical approach to venous air embolism prevention, detection (precordial Doppler, ETCO2, TOE) and treatment (near-overview: sitting-position setting); open access."
+  },
+  {
+   "pmid": "12491542",
+   "class": "overview",
+   "near": true,
+   "note": "Mushambi 2002 Best Pract Res Clin Anaesthesiol (widened pass): anaesthetic considerations for hysteroscopic surgery, including gas embolism recognition and management (near-overview: one procedure)."
+  },
+  {
+   "pmid": "41122889",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AHA (USA)",
+   "note": "AHA 2025 CPR and ECC guideline part 10 — special circumstances of resuscitation, including cardiac arrest from gas embolism."
+  },
+  {
+   "pmid": "30096518",
+   "class": "focused",
+   "group": "Detection, monitoring and severity",
+   "note": "Kapurch 2018 J Clin Anesth: end-expired CO2 change correlates with the haemodynamic severity of venous air embolism in sitting neurosurgery."
+  },
+  {
+   "pmid": "40742202",
+   "class": "focused",
+   "group": "Detection, monitoring and severity",
+   "note": "White-Dzuro 2026 J Neurosurg Anesthesiol: precordial Doppler and TOE detection of venous air embolism in non-sitting craniotomy for tumour."
+  },
+  {
+   "pmid": "41566895",
+   "class": "focused",
+   "group": "Detection, monitoring and severity",
+   "note": "White-Dzuro 2026 J Neurosurg Anesthesiol: international survey of anaesthetic practice for detection and management of venous air embolism in neurosurgery."
+  },
+  {
+   "pmid": "29368313",
+   "class": "focused",
+   "group": "Detection, monitoring and severity",
+   "note": "Gai 2018 Can J Anaesth: point-of-care ultrasound diagnosis of patent foramen ovale before hip and knee arthroplasty — the paradoxical-embolism substrate."
+  },
+  {
+   "pmid": "29933275",
+   "class": "focused",
+   "group": "Procedure-specific risk and prevention",
+   "note": "Afreen 2018 Anesth Analg: incidence of venous air embolism during ERCP and the high-risk subgroups."
+  },
+  {
+   "pmid": "38456278",
+   "class": "focused",
+   "group": "Procedure-specific risk and prevention",
+   "note": "Luo 2024 Ann Surg RCT: low pneumoperitoneum pressure reduces gas embolism during laparoscopic liver resection; open access."
+  },
+  {
+   "pmid": "36441142",
+   "class": "focused",
+   "group": "Procedure-specific risk and prevention",
+   "note": "Oesterling 2023 Anesthesiology: coronary artery air embolism in the non-operating-room anaesthesia setting."
+  },
+  {
+   "cid": "quick-reference-handbook-2023-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists Quick Reference Handbook 2023, card 3-5 Circulatory embolus (p.18) — the crisis card: Box D air/gas embolism (stop the source, flood/occlude the field, left lateral head-down, 100% oxygen, aspirate via CVC if present, CPR to disperse emboli); the UK counterpart to the ANZ crisis algorithm."
+  }
+ ]
+}

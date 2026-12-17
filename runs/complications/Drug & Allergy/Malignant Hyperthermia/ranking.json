@@ -1,0 +1,503 @@
+{
+ "run_id": "20260924T052947Z-complications-drug-allergy-malignant-hyperthermia",
+ "tier_a_note": "Intrinsically anaesthetic crisis: run without the perioperative filter, anchor 'malignant hyperthermia'. MeSH resolved to Malignant Hyperthermia (D008305), exact; all four seed guidelines found. Tier A 146, nominated 36 and guideline 24 fully captured. The default window held two genuine whole-complication reviews (Riazi 2018 Anesthesiology; Pinyavat 2024 Crit Care Med) plus the BJA Educ susceptible-patient piece, so the ladder was applied once (--widen-years 25 --append, cap raised to 500 to avoid truncation), which added the Ali 2003 and Wappler 2001 classic reviews and the Hopkins 2011 triggering, Krause 2004 dantrolene and Kim 2011 workstation near-overviews. Guideline supersession applied: EMHG 2015 investigation guideline (Hopkins, 26188342) superseded by EMHG 2025; JSA 2016 crisis guideline superseded by JSA 2025; German S1 guideline (Wappler 2018) not ranked (German-language, EMHG guidance covers it). Widened-window Anesth Analg 2009 MH-and-coexisting-disorder reviews (Gurnaney, Benca, Klingler, Parness, Capacchione) and the Marshall 2013 cognitive-aids review appear only in the log. Editorials and comments (Bilmen 2019 charcoal filters, Belani 2026, Nathan 2018, Rosenberg 2025) not ranked.",
+ "journals_nominated": [
+  {
+   "nlm": "Neuromuscul Disord",
+   "why": "Neuromuscular journal: RYR1-related disorders, exertional rhabdomyolysis and MH susceptibility phenotypes."
+  },
+  {
+   "nlm": "Orphanet J Rare Dis",
+   "why": "Rare-disease journal: MH genetics cohorts and patient-facing guidance."
+  },
+  {
+   "nlm": "Paediatr Anaesth",
+   "why": "Paediatric anaesthesia journal: MH versus anaesthesia-induced rhabdomyolysis and paediatric crisis cognitive aids."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'malignant hyperthermia' -> Malignant Hyperthermia (D008305): exact.",
+  "term_substitutions": [
+   "none — workbook item used verbatim."
+  ],
+  "society_guidance": [
+   "Malignant Hyperthermia Australia and New Zealand (MHANZ) — crisis algorithm, dantrolene task cards and testing centres (Perth, Melbourne, Sydney, Palmerston North); [ANZCA/MHANZ MH Resource Kit, 2025] (Tier C, ranked).",
+   "Association of Anaesthetists Quick Reference Handbook — malignant hyperthermia card; consult directly.",
+   "MHAUS (USA) hotline and crisis protocol; EMHG website English versions of its guidelines including MH and pregnancy; consult directly.",
+   "[ANZCA PS55, 2021 / Apdx 2 2026] (Tier C, ranked) for dantrolene stocking."
+  ],
+  "see_also": "Complications: anaphylaxis; perioperative hyperthermia and heat stroke; rhabdomyolysis; hyperkalaemic cardiac arrest (suxamethonium in myopathies); serotonin syndrome / neuroleptic malignant syndrome (differentials). Conditions: myopathies and muscular dystrophies; neuromuscular disorders; central core disease. Procedures: day surgery in the MH-susceptible patient.",
+  "tierc_refreshed": "2026-09-24: Association of Anaesthetists collection added to Tier C; entries appended without re-ranking PubMed articles."
+ },
+ "entries": [
+  {
+   "pmid": "28902675",
+   "class": "overview",
+   "note": "Riazi 2018 Anesthesiology review: malignant hyperthermia in the post-genomics era — pathophysiology, clinical presentation, crisis management, diagnosis (contracture testing and genetics) and the limits of genetic testing. Read first; open access."
+  },
+  {
+   "pmid": "39171998",
+   "class": "overview",
+   "note": "Pinyavat 2024 Crit Care Med narrative expert review: epidemiology and management of the critically ill patient with malignant hyperthermia — recognition, dantrolene, supportive care and the post-crisis period."
+  },
+  {
+   "pmid": "14661655",
+   "class": "overview",
+   "note": "Ali 2003 Best Pract Res Clin Anaesthesiol 'Malignant hyperthermia' (widened pass): the classic whole-complication review — pathophysiology, presentation, treatment, testing and management of the susceptible patient."
+  },
+  {
+   "pmid": "11553240",
+   "class": "overview",
+   "note": "Wappler 2001 Eur J Anaesthesiol 'Malignant hyperthermia' (widened pass): whole-complication review of pathophysiology, clinical picture, therapy and diagnostics."
+  },
+  {
+   "pmid": "34026275",
+   "class": "overview",
+   "note": "Gupta 2021 BJA Educ: anaesthetic management of a known or suspected malignant hyperthermia-susceptible patient (near-overview: the susceptible patient rather than the crisis); open access.",
+   "near": true
+  },
+  {
+   "pmid": "28902673",
+   "class": "overview",
+   "note": "Litman 2018 Anesthesiology review: malignant hyperthermia susceptibility and related diseases — which myopathies and syndromes confer risk (near-overview).",
+   "near": true
+  },
+  {
+   "pmid": "21624965",
+   "class": "overview",
+   "note": "Hopkins 2011 BJA review (widened pass): malignant hyperthermia — pharmacology of triggering, which drugs trigger and which are safe (near-overview); open access.",
+   "near": true
+  },
+  {
+   "pmid": "15023108",
+   "class": "overview",
+   "note": "Krause 2004 Anaesthesia review (widened pass): dantrolene — pharmacology, therapeutic use and developments (near-overview: the drug); open access.",
+   "near": true
+  },
+  {
+   "pmid": "21169802",
+   "class": "overview",
+   "note": "Kim 2011 Anesthesiology review (widened pass): preparation of modern anaesthesia workstations for malignant hyperthermia-susceptible patients (near-overview: trigger-free preparation); open access.",
+   "near": true
+  },
+  {
+   "pmid": "33399225",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "Association of Anaesthetists (UK)",
+   "note": "Hopkins 2021 Anaesthesia: Malignant hyperthermia 2020 — Association of Anaesthetists guideline covering recognition, crisis management, follow-up and referral; open access; seed."
+  },
+  {
+   "pmid": "33131754",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "European Malignant Hyperthermia Group",
+   "note": "Rüffert 2021 BJA: EMHG consensus guidelines on perioperative management of MH-suspected or susceptible patients (trigger-free anaesthesia, workstation preparation, day surgery); open access; seed. German-language version in Anaesthesist.",
+   "twin_pmid": "33269407"
+  },
+  {
+   "pmid": "41478797",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "European Malignant Hyperthermia Group",
+   "note": "Rüffert 2026 BJA: EMHG 2025 guidelines for the investigation of MH susceptibility — supersedes the 2015 EMHG investigation guideline; open access; seed."
+  },
+  {
+   "pmid": "20837722",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "European Malignant Hyperthermia Group",
+   "note": "Glahn 2010 BJA: EMHG guideline on recognising and managing a malignant hyperthermia crisis — the crisis algorithm; open access."
+  },
+  {
+   "pmid": "32591088",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "European Malignant Hyperthermia Group",
+   "note": "Glahn 2020 BJA: EMHG guideline on availability of dantrolene for MH crises — stocking and access standards; open access."
+  },
+  {
+   "pmid": "42532738",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "European Malignant Hyperthermia Group",
+   "note": "Snoeck 2026 BJA: EMHG consensus guideline on perioperative management of patients with an inherited primary disorder of skeletal muscle — MH-like reactions in myopathies."
+  },
+  {
+   "pmid": "41504952",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "other",
+   "issuing_body": "Japanese Society of Anesthesiologists",
+   "note": "Tsutsumi 2026 J Anesth: JSA guideline for management of malignant hyperthermia 2025 — supersedes the JSA 2016 crisis guideline; open access."
+  },
+  {
+   "pmid": "31166228",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "SAMBA / ASA Ambulatory Surgical Care Committee (USA)",
+   "note": "Urman 2019 Anesth Analg: SAMBA/ASA position statement on the MH-susceptible adult in the ambulatory surgery centre."
+  },
+  {
+   "pmid": "30768455",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "Malignant Hyperthermia Association of the United States",
+   "note": "Litman 2019 Anesth Analg: MHAUS consensus statement on six unresolved clinical questions in MH management (dantrolene stocking, MH-susceptible day surgery, trigger-free technique)."
+  },
+  {
+   "pmid": "30499100",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "Clinical Pharmacogenetics Implementation Consortium",
+   "note": "Gonsalves 2019 Clin Pharmacol Ther: CPIC guideline on volatile anaesthetics and succinylcholine in RYR1 / CACNA1S genotype carriers; open access."
+  },
+  {
+   "pmid": "42120542",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "European Molecular Genetics Quality Network",
+   "note": "Robinson 2026 Eur J Hum Genet: EMQN best-practice guidelines for genetic testing and reporting in RYR1-related disorders; open access."
+  },
+  {
+   "pmid": "22052978",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "Malignant Hyperthermia Association of the United States",
+   "note": "Larach 2012 Anesth Analg: MHAUS guide for transfer of care of the MH patient from an ambulatory surgery centre to a receiving hospital."
+  },
+  {
+   "pmid": "34038975",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "European Malignant Hyperthermia Group",
+   "note": "Schuster 2021 Anasthesiol Intensivmed Notfallmed Schmerzther: EMHG guideline on malignant hyperthermia and pregnancy (German-language; the English text is on the EMHG website)."
+  },
+  {
+   "pmid": "27984222",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "Society for Ambulatory Anesthesia (USA)",
+   "note": "Joshi 2017 Anesth Analg: SAMBA position statement on succinylcholine for airway rescue in class B facilities that do not stock dantrolene."
+  },
+  {
+   "pmid": "35971866",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "European Neuromuscular Centre",
+   "note": "van den Bersselaar 2022 Eur J Neurol: ENMC consensus statement on anaesthesia in patients with neuromuscular disorders; open access."
+  },
+  {
+   "pmid": "33773826",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "European Resuscitation Council",
+   "note": "Lott 2021 Resuscitation: ERC 2021 guidelines on cardiac arrest in special circumstances, including hyperthermia and MH; open access."
+  },
+  {
+   "pmid": "38445365",
+   "class": "focused",
+   "group": "Crisis management: dantrolene, checklists and simulation",
+   "note": "Ng Kwet Shing 2024 Eur J Anaesthesiol phase 1 study: a novel rapid intravenous dantrolene formulation (NPJ5008) versus standard Dantrium; open access."
+  },
+  {
+   "pmid": "30550426",
+   "class": "focused",
+   "group": "Crisis management: dantrolene, checklists and simulation",
+   "note": "Larach 2019 Anesthesiology database analyses and systematic review: succinylcholine use and dantrolene availability — dantrolene should be stocked wherever triggers are used; open access."
+  },
+  {
+   "pmid": "28939466",
+   "class": "focused",
+   "group": "Crisis management: dantrolene, checklists and simulation",
+   "note": "Hardy 2018 Anaesth Crit Care Pain Med: a checklist improves technical and non-technical performance in simulated MH management."
+  },
+  {
+   "pmid": "29672336",
+   "class": "focused",
+   "group": "Crisis management: dantrolene, checklists and simulation",
+   "note": "Ho 2018 Anesthesiology cost-benefit analysis: full MH cart versus an initial dantrolene dose on maternity units; open access."
+  },
+  {
+   "pmid": "35549722",
+   "class": "focused",
+   "group": "Crisis management: dantrolene, checklists and simulation",
+   "note": "Noda 2022 Anaesth Intensive Care: effects of dantrolene with and without RYR1 variants in MH-predisposed individuals; open access."
+  },
+  {
+   "pmid": "29200065",
+   "class": "focused",
+   "group": "Crisis management: dantrolene, checklists and simulation",
+   "note": "McEvoy 2018 Anesth Analg review: cardiac arrest in the operating room part 2 — special situations including MH."
+  },
+  {
+   "pmid": "32271972",
+   "class": "focused",
+   "group": "Crisis management: dantrolene, checklists and simulation",
+   "note": "Clebone 2020 Paediatr Anaesth: timing of cognitive-aid access during simulated paediatric intraoperative critical events."
+  },
+  {
+   "pmid": "31580288",
+   "class": "focused",
+   "group": "Trigger-free anaesthesia and outcomes in susceptible patients",
+   "note": "Thoben 2019 Eur J Anaesthesiol laboratory study: preparing the anaesthesia workstation for trigger-free anaesthesia."
+  },
+  {
+   "pmid": "29847377",
+   "class": "focused",
+   "group": "Trigger-free anaesthesia and outcomes in susceptible patients",
+   "note": "Neira 2019 Anesth Analg: efficacy and cost of MHAUS-recommended preparation methods for Dräger Zeus workstations; open access."
+  },
+  {
+   "pmid": "29432380",
+   "class": "focused",
+   "group": "Trigger-free anaesthesia and outcomes in susceptible patients",
+   "note": "Heiderich 2018 Eur J Anaesthesiol: waste anaesthetic gas concentrations in the post-anaesthesia care unit — relevance to susceptible patients."
+  },
+  {
+   "pmid": "30421146",
+   "class": "focused",
+   "group": "Trigger-free anaesthesia and outcomes in susceptible patients",
+   "note": "Jones 2019 Can J Anaesth population study: postoperative outcomes in known or strongly suspected MH-susceptible patients; open access."
+  },
+  {
+   "pmid": "28911291",
+   "class": "focused",
+   "group": "Trigger-free anaesthesia and outcomes in susceptible patients",
+   "note": "Frei 2017 Anaesth Intensive Care (NZ): administration of triggering agents to patients tested MH-normal and their relatives; open access."
+  },
+  {
+   "pmid": "28952030",
+   "class": "focused",
+   "group": "Trigger-free anaesthesia and outcomes in susceptible patients",
+   "note": "Santos 2017 Can J Anaesth: idiopathic hyperCKaemia and MH susceptibility; open access."
+  },
+  {
+   "pmid": "41339169",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Schiemann 2026 BJA: functional analysis of RYR1 variants in Australian and New Zealand patients at risk of MH susceptibility; open access."
+  },
+  {
+   "pmid": "41805301",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Riazi 2026 Anesthesiology (co-published in Can J Anaesth): a proposed North American approach to genetic testing of individuals at risk of MH; open access."
+  },
+  {
+   "pmid": "32898259",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Biesecker 2020 Anesthesiology: genomic screening for MH susceptibility — what population screening would take; open access."
+  },
+  {
+   "pmid": "37787745",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Yu 2024 Anesthesiology: MH features in patients with pathogenic RYR1 variants disclosed by population genomic screening."
+  },
+  {
+   "pmid": "31206373",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Ibarra Moreno 2019 Anesthesiology multicentre study: penetrance and clinical expression of MH in carriers of diagnostic RYR1 mutations; open access."
+  },
+  {
+   "pmid": "30236257",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Miller 2018 BJA: genetic epidemiology of MH in the UK; open access."
+  },
+  {
+   "pmid": "35285867",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "van den Bersselaar 2022 Anesthesiology: referral indications for MH susceptibility diagnostics in patients without adverse anaesthetic events; open access."
+  },
+  {
+   "pmid": "36208971",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "White 2022 BJA: functional analysis of RYR1 variants in patients with confirmed MH susceptibility; open access."
+  },
+  {
+   "pmid": "41349013",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Singh 2026 Anesthesiology validation study: single muscle fibre calcium wave frequency assay as a less invasive MH diagnostic."
+  },
+  {
+   "pmid": "27832566",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Bjorksten 2016 Anaesth Intensive Care: sequencing of calcium-handling genes in the search for MH-associated genes; open access."
+  },
+  {
+   "pmid": "30579404",
+   "class": "focused",
+   "group": "Diagnosis: contracture testing and genetics",
+   "note": "Figueroa 2019 BJA: abnormal calcium signalling and the caffeine-halothane contracture test; open access."
+  },
+  {
+   "pmid": "34962895",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Otsuki 2022 Anesth Analg: age-specific clinical features of paediatric MH — 187 Japanese cases over 60 years."
+  },
+  {
+   "pmid": "42290216",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Pardessus 2026 Eur J Anaesthesiol: characteristics of 93 diagnosed MH patients at a French reference centre."
+  },
+  {
+   "pmid": "30864471",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Hudig 2019 Anaesth Intensive Care: masseter muscle rigidity and DNA analysis to confirm MH susceptibility; open access."
+  },
+  {
+   "pmid": "28326467",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Kraeva 2017 Can J Anaesth cohort and systematic review: MH susceptibility in patients with exertional rhabdomyolysis; open access."
+  },
+  {
+   "pmid": "39107166",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Ibarra Moreno 2024 BJA narrative review: myopathic manifestations across the adult lifespan of MH-susceptible patients; open access."
+  },
+  {
+   "pmid": "36201369",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Ibarra Moreno 2023 Anesth Analg 25-year cohort: oral dantrolene for myopathic symptoms in MH-susceptible patients; open access."
+  },
+  {
+   "pmid": "28063098",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Butala 2017 Can J Anaesth: muscular build and male sex independently associated with MH susceptibility; open access."
+  },
+  {
+   "pmid": "35738978",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Riazi 2022 Neuromuscul Disord: pre-operative exercise and pyrexia as modifying factors in MH; open access."
+  },
+  {
+   "pmid": "28306187",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Gray 2017 Paediatr Anaesth review: anaesthesia-induced rhabdomyolysis or MH — is defining the crisis important?"
+  },
+  {
+   "pmid": "28494877",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Lu 2017 J Clin Anesth: prevalence of MH diagnosis in hospital discharge records across four US states."
+  },
+  {
+   "pmid": "28099287",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Gleich 2017 Anesth Analg: anaesthetic outcomes in children with arthrogryposis — no evidence of hyperthermia."
+  },
+  {
+   "pmid": "31653394",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Baldo 2020 BJA review: opioids and serotonin toxicity — a hyperthermic differential of MH for the anaesthetist; open access."
+  },
+  {
+   "pmid": "33250373",
+   "class": "focused",
+   "group": "Clinical phenotype, differentials and related conditions",
+   "note": "Kruijt 2020 Neuromuscul Disord literature review: hyperCKaemia and rhabdomyolysis in neuroleptic malignant and serotonin syndromes; open access."
+  },
+  {
+   "pmid": "35322378",
+   "class": "focused",
+   "group": "Neuromuscular disorders and anaesthesia",
+   "note": "van den Bersselaar 2022 Can J Anaesth scoping review: anaesthetic management of adults with neuromuscular disorders; open access."
+  },
+  {
+   "pmid": "28719515",
+   "class": "focused",
+   "group": "Neuromuscular disorders and anaesthesia",
+   "note": "Schieren 2017 Eur J Anaesthesiol review: anaesthetic management of patients with myopathies."
+  },
+  {
+   "pmid": "33432795",
+   "class": "focused",
+   "group": "Neuromuscular disorders and anaesthesia",
+   "note": "Tesoro 2021 Minerva Anestesiol review: anaesthetic approach to the floppy child; open access."
+  },
+  {
+   "pmid": "32622512",
+   "class": "focused",
+   "group": "Neuromuscular disorders and anaesthesia",
+   "note": "Raja Rayan 2020 Neuromuscul Disord: managing pregnancy and anaesthesia in skeletal muscle channelopathies."
+  },
+  {
+   "pmid": "39304470",
+   "class": "focused",
+   "group": "Mechanism (bench)",
+   "note": "Joseph 2024 BJA: propofol binds and inhibits skeletal muscle RyR1; open access."
+  },
+  {
+   "pmid": "30236258",
+   "class": "focused",
+   "group": "Mechanism (bench)",
+   "note": "Lopez 2018 BJA: MH, environmental heat stress and calcium dysregulation in a RYR1 p.G2435R mouse; open access."
+  },
+  {
+   "pmid": "30916033",
+   "class": "focused",
+   "group": "Mechanism (bench)",
+   "note": "Chang 2019 BJA: mitochondrial deficiency in permeabilised muscle from MH-susceptible individuals; open access."
+  },
+  {
+   "pmid": "28682948",
+   "class": "focused",
+   "group": "Mechanism (bench)",
+   "note": "Thompson 2017 Anesth Analg: skeletal muscle metabolic dysfunction in MH-susceptible patients; open access."
+  },
+  {
+   "cid": "malignant-hyperthermia-resource-kit-2025",
+   "class": "anzca",
+   "note": "MHANZ / ANZCA Malignant Hyperthermia Resource Kit 2025 — the ANZ crisis algorithm, dantrolene task cards and post-crisis referral pathway; the local document to teach from."
+  },
+  {
+   "cid": "ps55-minimum-safe-facilities-2021-apdx-2-2026",
+   "class": "anzca",
+   "note": "ANZCA PS55 2021 (Appendix 2, 2026) minimum facilities for safe anaesthesia — dantrolene stocking and MH preparedness requirements."
+  },
+  {
+   "cid": "malignant-hyperthermia-2020-2021-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists 'Malignant hyperthermia 2020' guideline (Hopkins et al., Anaesthesia 2021) — the UK guideline: recognition, immediate management, dantrolene dosing, post-crisis investigation and referral; the natural comparator to the MHANZ resource kit."
+  },
+  {
+   "cid": "quick-reference-handbook-2023-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists Quick Reference Handbook 2023, card 3-8 Malignant hyperthermia crisis v.2 (p.21) — the one-page crisis card (stop triggers, dantrolene 2.5 mg/kg repeated, active cooling, treat hyperkalaemia/acidosis/arrhythmias); card 2-8 Peri-operative hyperthermia routes to it."
+  }
+ ]
+}

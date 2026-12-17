@@ -1,0 +1,425 @@
+{
+ "run_id": "20260923T072127Z-procedures-head-neck-ent-dental-thyroidectomy",
+ "tier_a_note": "Neither the default window nor the widened pass (--widen-years 25 --append; Tier A 93 hits, all fetched) contains a whole-procedure 'anaesthesia for thyroidectomy' review in a Tier A journal: the 25-year Tier A yield is single-intervention trials (cervical plexus blocks, gabapentin, smooth-emergence remifentanil, magnesium) and airway pieces. The ladder therefore holds three labelled near-overviews (Maniakas 2017 practice survey; Cook 2011 retrosternal-thyroid airway expert opinion; Sanabria 2023 analgesia scoping review). The SHANA 2026 consensus statement is the nearest whole-pathway anaesthetic document and is ranked as a guideline. One retracted article (PMID 27687375, cervical plexus block as sole anaesthesia) was dropped by search.",
+ "journals_nominated": [
+  {
+   "nlm": "Head Neck",
+   "why": "American Head and Neck Society journal: the AHNS pain consensus, the international perioperative-practice survey and the neuromonitoring and parathyroid-preservation trials."
+  },
+  {
+   "nlm": "Laryngoscope",
+   "why": "Home of the International Neural Monitoring Study Group guidelines and the neuromonitoring-tube and vocal-cord assessment literature."
+  },
+  {
+   "nlm": "Thyroid",
+   "why": "American Thyroid Association journal: the ATA hypoparathyroidism statement, the 2026 ambulatory thyroid surgery consensus and the Graves' disease perioperative outcome data."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'thyroidectomy' resolved to Thyroidectomy (D013965) — exact. Tier A 33, Tier B 33, nominated 139 fully captured; guideline strand capped at 49 of 67 by config. The alias 'Parathyroidectomy' was passed but parathyroid-specific surgery is a separate cross-link.",
+  "term_substitutions": [
+   "'Total thyroidectomy' (as requested) -> workbook item 'Thyroidectomy' (alias Parathyroidectomy); the operation noun anchors the MeSH tree that includes total and hemi-thyroidectomy."
+  ],
+  "society_guidance": [
+   "Malhotra & Sodhi 2007 'Anaesthesia for thyroid and parathyroid surgery' (Continuing Education in Anaesthesia, Critical Care & Pain) — the standard teaching review; its journal is not in the Tier A list so it is not in this run; consult directly.",
+   "Difficult Airway Society / BAETS 2022 haematoma guideline (ranked) — the local emergency drill should follow its 'SCOOP' steps.",
+   "ANZCA PG? — no ANZCA professional document is specific to thyroid surgery; the ANZ Audit of Surgical Mortality endocrine-surgery analysis (Chui 2022, ranked) is the local outcome reference.",
+   "American Thyroid Association 2016 hyperthyroidism guideline (Ross et al.) and the ATA thyroid-storm statements — in config/seeds.csv under the complications topic; consult for pre-operative preparation of the hyperthyroid patient."
+  ],
+  "see_also": "Conditions: thyroid disease; hyperthyroidism / thyrotoxicosis; hypothyroidism; hypercalcaemia (parathyroidectomy). Complications: post-thyroidectomy neck haematoma (airway crisis); thyroid storm; post-operative hypocalcaemia; recurrent laryngeal nerve palsy. Procedures: parathyroidectomy."
+ },
+ "entries": [
+  {
+   "pmid": "28493562",
+   "class": "overview",
+   "note": "Maniakas 2017 Head Neck international survey of perioperative practices in thyroid surgery — pre-operative laryngoscopy, neuromonitoring, drains, calcium management and discharge across countries (near-overview: a practice survey spanning the whole pathway rather than an anaesthetic review).",
+   "near": true
+  },
+  {
+   "pmid": "21486272",
+   "class": "overview",
+   "note": "Cook 2011 Anaesthesia 'Equal and opposite expert opinion' (widened pass): airway obstruction from a retrosternal thyroid mass — prospective international expert opinion on planning the anaesthetic for the difficult thyroid airway (near-overview: airway planning only).",
+   "near": true
+  },
+  {
+   "pmid": "37163465",
+   "class": "overview",
+   "note": "Sanabria 2023 Head Neck scoping review: locoregional strategies (cervical plexus blocks, wound infiltration, position) to reduce pain and neck discomfort after open thyroidectomy (near-overview: analgesia only); open access.",
+   "near": true
+  },
+  {
+   "pmid": "42268745",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "Society for Head and Neck Anesthesia (USA)",
+   "note": "SHANA 2026 expert consensus statement on perioperative management of adults undergoing high-risk thyroidectomy (Anesth Analg) — the first anaesthesia-society document for the procedure: airway, neuromonitoring tubes, extubation and haematoma planning."
+  },
+  {
+   "pmid": "34545943",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "DAS / BAETS / ENT-UK (UK)",
+   "note": "Iliff 2022 multidisciplinary consensus guidelines on management of haematoma after thyroid surgery — the recognition and airway-rescue standard; seed guideline; open access."
+  },
+  {
+   "pmid": "29848235",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "American Thyroid Association (USA)",
+   "note": "ATA 2018 statement on post-operative hypoparathyroidism — diagnosis, prevention and management in adults; seed guideline."
+  },
+  {
+   "pmid": "32079830",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "AAES (USA)",
+   "note": "AAES 2020 guidelines for the definitive surgical management of thyroid disease in adults — indications, extent, neuromonitoring, parathyroid preservation and discharge; executive summary in the same issue.",
+   "twin_pmid": "32079828"
+  },
+  {
+   "pmid": "42210493",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "American Thyroid Association (USA)",
+   "note": "ATA 2026 multidisciplinary consensus statement on ambulatory thyroid surgery — selection, monitoring and discharge criteria for day-case thyroidectomy."
+  },
+  {
+   "pmid": "34080732",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "American Head and Neck Society Endocrine Section (USA)",
+   "note": "AHNS 2021 consensus on perioperative pain management and opioid reduction in thyroid and parathyroid surgery."
+  },
+  {
+   "pmid": "30289983",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "International Neural Monitoring Study Group",
+   "note": "INMSG 2018 guideline Part I: staging bilateral thyroid surgery with monitoring loss of signal; open access."
+  },
+  {
+   "pmid": "30291765",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "International Neural Monitoring Study Group",
+   "note": "INMSG 2018 guideline Part II: optimal recurrent laryngeal nerve management for invasive thyroid cancer; open access."
+  },
+  {
+   "pmid": "31182347",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "SEORL-CCC / SEEN (Spain)",
+   "note": "Spanish 2019 consensus on post-thyroidectomy hypoparathyroidism (executive summary; published in two journals).",
+   "twin_pmid": "31387688"
+  },
+  {
+   "pmid": "36166515",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Kriege 2023 Anaesthesia RCT: videolaryngoscopy versus direct laryngoscopy and signal quality of the recurrent laryngeal nerve monitoring tube; open access."
+  },
+  {
+   "pmid": "40338875",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Wang 2025 Anesth Analg RCT: dexmedetomidine plus topical lidocaine to suppress cough at extubation after thyroidectomy."
+  },
+  {
+   "pmid": "31680502",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Elbeialy 2020 Minerva Anestesiol RCT: GlideScope versus Macintosh for assessing post-thyroidectomy vocal cord dysfunction."
+  },
+  {
+   "pmid": "30993537",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Kim 2019 Can J Anaesth RCT: benzydamine spray for post-operative sore throat after total thyroidectomy; open access."
+  },
+  {
+   "pmid": "38877778",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Yang 2024 Head Neck: an enhanced neuromuscular blockade recovery protocol with selective sugammadex for neuromonitored thyroid surgery."
+  },
+  {
+   "pmid": "30659577",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Cochrane 2019: intra-operative neuromonitoring versus visual nerve identification for preventing recurrent laryngeal nerve injury; open access."
+  },
+  {
+   "pmid": "35837957",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Memeh 2022 Ann Surg: neuromonitoring and recurrent laryngeal nerve injury risk — a doubly robust analysis."
+  },
+  {
+   "pmid": "33711146",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Abdelhamid 2021 Br J Surg: UK Registry of Endocrine and Thyroid Surgery — neuromonitoring and nerve injury."
+  },
+  {
+   "pmid": "27538052",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Bergenfelz 2016 Br J Surg Scandinavian quality register: recurrent laryngeal nerve palsy with and without neuromonitoring."
+  },
+  {
+   "pmid": "34342380",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Ku 2021 Head Neck meta-analysis: continuous nerve monitoring in thyroidectomy."
+  },
+  {
+   "pmid": "31333068",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Maher 2019 Thyroid: routine pre-operative laryngoscopy is not necessary without risk factors."
+  },
+  {
+   "pmid": "41178695",
+   "class": "focused",
+   "group": "Airway, neuromonitoring tube, extubation and neuromuscular block",
+   "note": "Maneeprasopchoke 2026 Laryngoscope RCT: neuromonitoring in resident-performed thyroidectomy; open access."
+  },
+  {
+   "pmid": "39037325",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Wang 2024 Anaesthesia multicentre RCT: opioid-free versus opioid-inclusive propofol anaesthesia for thyroid and parathyroid surgery — PONV and recovery; open access."
+  },
+  {
+   "pmid": "42268604",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Jegarl 2026 Anesthesiology RCT: bilateral superficial cervical plexus block within an enhanced-recovery pathway and quality of recovery."
+  },
+  {
+   "pmid": "29406173",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Mayhew 2018 BJA meta-analysis: analgesic efficacy of bilateral superficial cervical plexus block for thyroid surgery; open access."
+  },
+  {
+   "pmid": "40474685",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Beck 2025 Eur J Anaesthesiol RCT: hypnotic and antinociceptive contribution of magnesium during TIVA for total thyroidectomy; open access."
+  },
+  {
+   "pmid": "29324495",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Kim 2018 Anesth Analg RCT: intravenous lidocaine and magnesium and quality of recovery after thyroid surgery; open access."
+  },
+  {
+   "pmid": "32639389",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Wu 2021 Anesth Analg RCT: intra-operative dexmedetomidine bolus and remifentanil-induced post-infusion hyperalgesia."
+  },
+  {
+   "pmid": "27871557",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Long 2016 J Clin Anesth: adjunctive dexmedetomidine and post-operative opioid use in ambulatory thyroidectomy."
+  },
+  {
+   "pmid": "36029704",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Choi 2022 J Clin Anesth non-inferiority RCT in thyroidectomy patients: remimazolam-based versus propofol-based TIVA and quality of recovery; open access."
+  },
+  {
+   "pmid": "38652449",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Yin 2024 Minerva Anestesiol RCT: pectoserratus plane and intermediate cervical plexus blocks for transaxillary endoscopic thyroidectomy."
+  },
+  {
+   "pmid": "35232941",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Feng 2022 Eur J Anaesthesiol pilot RCT: intra-operative end-tidal CO2 and PONV after thyroidectomy."
+  },
+  {
+   "pmid": "41604189",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Zheng 2026 JAMA Surg RCT: transcutaneous electrical acupoint stimulation versus metoclopramide for moderate-to-severe PONV; open access."
+  },
+  {
+   "pmid": "34495283",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Zhu 2021 JAMA Surg RCT: patient-centred opt-in narcotic prescribing after outpatient thyroid and parathyroid surgery; open access."
+  },
+  {
+   "pmid": "31972644",
+   "class": "focused",
+   "group": "Analgesia, PONV and anaesthetic technique",
+   "note": "Kuo 2021 Ann Surg: new and persistent opioid use after endocrine surgery."
+  },
+  {
+   "pmid": "34389171",
+   "class": "focused",
+   "group": "Hyperthyroidism, thyroid storm and pre-operative preparation",
+   "note": "de Mul 2021 BJA systematic review: risk of perioperative thyroid storm by pre-operative treatment strategy; open access."
+  },
+  {
+   "pmid": "29966113",
+   "class": "focused",
+   "group": "Hyperthyroidism, thyroid storm and pre-operative preparation",
+   "note": "Short 2018 Anaesth Intensive Care (Australia): safety of anaesthetising biochemically hyperthyroid patients for thyroidectomy — retrospective cohort; open access."
+  },
+  {
+   "pmid": "37253173",
+   "class": "focused",
+   "group": "Hyperthyroidism, thyroid storm and pre-operative preparation",
+   "note": "Fazendin 2023 Thyroid: surgical treatment of hyperthyroidism can be performed safely before a euthyroid state is achieved."
+  },
+  {
+   "pmid": "39129619",
+   "class": "focused",
+   "group": "Hyperthyroidism, thyroid storm and pre-operative preparation",
+   "note": "Schiavone 2024 Br J Surg RCT: pre-operative Lugol solution before total thyroidectomy for Graves' disease; open access."
+  },
+  {
+   "pmid": "28457178",
+   "class": "focused",
+   "group": "Hyperthyroidism, thyroid storm and pre-operative preparation",
+   "note": "Rubio 2017 Thyroid: post-operative outcomes in Graves' disease patients (Nationwide Inpatient Sample)."
+  },
+  {
+   "pmid": "42126184",
+   "class": "focused",
+   "group": "Hyperthyroidism, thyroid storm and pre-operative preparation",
+   "note": "Sasaki 2026 Thyroid: markedly elevated pre-operative TSH and operative difficulty in Graves' disease; open access."
+  },
+  {
+   "pmid": "31693081",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "PARAFLUO multicentre RCT (JAMA Surg 2020): near-infrared autofluorescence parathyroid detection and post-operative hypocalcaemia; open access."
+  },
+  {
+   "pmid": "29405252",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "Vidal Fortuny 2018 Br J Surg RCT: intra-operative ICG angiography predicts parathyroid function and can replace routine calcium testing; open access."
+  },
+  {
+   "pmid": "42638312",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "Barczyński 2026 Ann Surg RCT: near-infrared autofluorescence probe versus visual identification for parathyroid preservation."
+  },
+  {
+   "pmid": "39109425",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "Muller 2024 Ann Surg: machine-learning algorithm for early prediction of hypocalcaemia after thyroidectomy; open access."
+  },
+  {
+   "pmid": "31617879",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "Llorente 2020 JAMA Surg: intra-operative PTH measurement versus ICG angiography for predicting early hypocalcaemia; open access."
+  },
+  {
+   "pmid": "33949716",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "Weng 2021 Head Neck meta-analysis: near-infrared autofluorescence imaging and hypocalcaemia risk reduction."
+  },
+  {
+   "pmid": "39811957",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "Kasmirski 2026 Ann Surg: does parathyroid autotransplantation prevent hypoparathyroidism?; open access."
+  },
+  {
+   "pmid": "30628752",
+   "class": "focused",
+   "group": "Hypocalcaemia and parathyroid preservation",
+   "note": "Brophy 2019 Head Neck: perioperative magnesium levels and hypocalcaemia after total thyroidectomy."
+  },
+  {
+   "pmid": "31389088",
+   "class": "focused",
+   "group": "Post-operative haematoma, outcomes and discharge",
+   "note": "Lee 2019 Head Neck: perioperative risk factors for post-thyroidectomy haematoma — pain and ketorolac use."
+  },
+  {
+   "pmid": "31508818",
+   "class": "focused",
+   "group": "Post-operative haematoma, outcomes and discharge",
+   "note": "Maroun 2020 Laryngoscope: drain placement lengthens stay without preventing haematoma."
+  },
+  {
+   "pmid": "33022081",
+   "class": "focused",
+   "group": "Post-operative haematoma, outcomes and discharge",
+   "note": "Soh 2021 Laryngoscope meta-analysis: complications of neck drains in thyroidectomy."
+  },
+  {
+   "pmid": "35927948",
+   "class": "focused",
+   "group": "Post-operative haematoma, outcomes and discharge",
+   "note": "Chui 2022 Br J Surg: unexpected deaths after endocrine surgery — lessons from the Australian and New Zealand Audit of Surgical Mortality; open access."
+  },
+  {
+   "pmid": "29188293",
+   "class": "focused",
+   "group": "Post-operative haematoma, outcomes and discharge",
+   "note": "Liu 2018 JAMA Surg: variation in thyroidectomy-specific outcomes (hypocalcaemia, nerve injury, haematoma) among hospitals; open access."
+  },
+  {
+   "pmid": "29587583",
+   "class": "focused",
+   "group": "Post-operative haematoma, outcomes and discharge",
+   "note": "Margolick 2018 Thyroid meta-analysis: unplanned reoperation, emergency visits and readmission after thyroidectomy."
+  },
+  {
+   "pmid": "37758484",
+   "class": "focused",
+   "group": "Other",
+   "note": "Weber 2023 Br J Surg: thyroid surgery in children and adolescents — German and Austrian registry outcomes; open access."
+  },
+  {
+   "pmid": "35261110",
+   "class": "focused",
+   "group": "Other",
+   "note": "Diercks 2022 Head Neck: paediatric intra-operative nerve monitoring — AHNS and INMSG review; open access."
+  },
+  {
+   "pmid": "40900567",
+   "class": "focused",
+   "group": "Other",
+   "note": "Kuo 2025 JAMA Surg: transoral endoscopic versus minimally invasive non-endoscopic thyroidectomy — safety, cost and pathology; open access."
+  },
+  {
+   "pmid": "36892037",
+   "class": "focused",
+   "group": "Other",
+   "note": "Kim 2023 Laryngoscope network meta-analysis: efficacy and safety of minimally invasive thyroid surgery approaches; open access."
+  },
+  {
+   "pmid": "31361327",
+   "class": "focused",
+   "group": "Other",
+   "note": "Haugen 2020 Laryngoscope: awake thyroidectomy under local anaesthesia and sedation."
+  }
+ ]
+}

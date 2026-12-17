@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "topics": {
+    "complications|airway and respiratory|laryngospasm": {
+      "category": "Airway & Respiratory",
+      "collected_at": "2026-09-24T06:02:34Z",
+      "domain": "complications",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Laryngospasm",
+      "run_id": "20260924T051856Z-complications-airway-respiratory-laryngospasm",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "complications|cardiovascular|venous air embolus": {
+      "category": "Cardiovascular",
+      "collected_at": "2026-09-24T06:02:34Z",
+      "domain": "complications",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Venous Air Embolus",
+      "run_id": "20260924T050910Z-complications-cardiovascular-venous-air-embolus",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "complications|drug and allergy|anaphylaxis": {
+      "category": "Drug & Allergy",
+      "collected_at": "2026-09-24T06:02:34Z",
+      "domain": "complications",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Anaphylaxis",
+      "run_id": "20260924T051007Z-complications-drug-allergy-anaphylaxis",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "complications|drug and allergy|malignant hyperthermia": {
+      "category": "Drug & Allergy",
+      "collected_at": "2026-09-24T06:02:34Z",
+      "domain": "complications",
+      "downloaded_at": "2026-09-24T09:22:27Z",
+      "item": "Malignant Hyperthermia",
+      "run_id": "20260924T052947Z-complications-drug-allergy-malignant-hyperthermia",
+      "status": "downloaded",
+      "updated_at": "2026-09-24T09:22:27Z"
+    },
+    "complications|orthopaedics|bone cement implantation syndrome": {
+      "category": "Orthopaedics",
+      "collected_at": "2026-09-24T06:02:34Z",
+      "domain": "complications",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Bone-cement Implantation Syndrome",
+      "run_id": "20260924T050943Z-complications-orthopaedics-bone-cement-implantation-syndrome",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "complications|paediatric|severe bronchospasm": {
+      "category": "Paediatric",
+      "collected_at": "2026-09-24T06:02:34Z",
+      "domain": "complications",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Severe Bronchospasm",
+      "run_id": "20260924T052740Z-complications-paediatric-severe-bronchospasm",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "complications|regional and neuraxial|local anaesthetic systemic toxicity": {
+      "category": "Regional & Neuraxial",
+      "collected_at": "2026-09-24T06:02:34Z",
+      "domain": "complications",
+      "downloaded_at": "2026-09-24T09:22:27Z",
+      "item": "Local Anaesthetic Systemic Toxicity (LAST)",
+      "run_id": "20260924T052224Z-complications-regional-neuraxial-local-anaesthetic-systemic-toxicity-last",
+      "status": "downloaded",
+      "updated_at": "2026-09-24T09:22:27Z"
+    },
+    "conditions|cardiac|aortic stenosis": {
+      "run_id": "20261023T001303Z-conditions-cardiac-aortic-stenosis",
+      "status": "searched",
+      "updated_at": "2026-10-23T00:53:17Z"
+    },
+    "conditions|cardiac|ischaemic heart disease": {
+      "category": "Cardiac",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "conditions",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Ischaemic Heart Disease",
+      "run_id": "20260923T053644Z-conditions-cardiac-ischaemic-heart-disease",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "conditions|cardiac|pulmonary hypertension": {
+      "category": "Cardiac",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "conditions",
+      "downloaded_at": "2026-09-24T09:22:27Z",
+      "item": "Pulmonary Hypertension",
+      "run_id": "20260923T034204Z-conditions-cardiac-pulmonary-hypertension",
+      "status": "downloaded",
+      "updated_at": "2026-09-24T09:22:27Z"
+    },
+    "conditions|metabolic and endocrine|type 2 diabetes": {
+      "category": "Metabolic & Endocrine",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "conditions",
+      "downloaded_at": "2026-09-24T09:22:27Z",
+      "item": "Type 2 Diabetes",
+      "run_id": "20260923T060840Z-conditions-metabolic-endocrine-type-2-diabetes",
+      "status": "downloaded",
+      "updated_at": "2026-09-24T09:22:27Z"
+    },
+    "conditions|obstetric|pre eclampsia and eclampsia": {
+      "category": "Obstetric",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "conditions",
+      "downloaded_at": "2026-09-24T09:22:27Z",
+      "item": "Pre-Eclampsia And Eclampsia",
+      "run_id": "20260923T061403Z-conditions-obstetric-pre-eclampsia-and-eclampsia",
+      "status": "downloaded",
+      "updated_at": "2026-09-24T09:22:27Z"
+    },
+    "conditions|renal|chronic kidney disease": {
+      "category": "Renal",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "conditions",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Chronic Kidney Disease",
+      "run_id": "20260923T060441Z-conditions-renal-chronic-kidney-disease",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "conditions|respiratory|asthma": {
+      "category": "Respiratory",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "conditions",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Asthma",
+      "run_id": "20260923T061245Z-conditions-respiratory-asthma",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "procedures|general|appendicectomy": {
+      "category": "General",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "procedures",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Appendicectomy",
+      "run_id": "20260923T074515Z-procedures-general-appendicectomy",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "procedures|general|biliary surgery": {
+      "category": "General",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "procedures",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Biliary Surgery",
+      "run_id": "20260923T065106Z-procedures-general-biliary-surgery",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "procedures|general|emergency laparotomy": {
+      "category": "General",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "procedures",
+      "downloaded_at": "2026-09-24T09:22:27Z",
+      "item": "Emergency Laparotomy",
+      "run_id": "20260923T071835Z-procedures-general-emergency-laparotomy",
+      "status": "downloaded",
+      "updated_at": "2026-09-24T09:22:27Z"
+    },
+    "procedures|head neck ent and dental|thyroidectomy": {
+      "category": "Head, Neck, ENT & Dental",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "procedures",
+      "downloaded_at": "2026-09-24T09:22:27Z",
+      "item": "Thyroidectomy",
+      "run_id": "20260923T072127Z-procedures-head-neck-ent-dental-thyroidectomy",
+      "status": "downloaded",
+      "updated_at": "2026-09-24T09:22:27Z"
+    },
+    "procedures|obstetrics|caesarean section": {
+      "category": "Obstetrics",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "procedures",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Caesarean Section (elective and Emergency)",
+      "run_id": "20260923T073057Z-procedures-obstetrics-caesarean-section-elective-and-emergency",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    },
+    "procedures|orthopaedics|hip fracture surgery": {
+      "category": "Orthopaedics",
+      "collected_at": "2026-09-24T04:19:36Z",
+      "domain": "procedures",
+      "downloaded_at": "2026-10-22T23:34:38Z",
+      "item": "Hip Fracture Surgery",
+      "run_id": "20260923T070410Z-procedures-orthopaedics-hip-fracture-surgery",
+      "status": "downloaded",
+      "updated_at": "2026-10-22T23:34:38Z"
+    }
+  }
+}

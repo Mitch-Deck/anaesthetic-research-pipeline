@@ -1,0 +1,47 @@
+{
+  "_comment": "Source tiers. `nlm` is the NLM ISO abbreviation exactly as PubMed indexes it (the match key, case-insensitive, trailing dot ignored). `abbrev` is the compact token used in PDF filenames (YEAR_Author_ABBREV_Title.pdf). Edit this file, not code, to change a tier.",
+  "tiers": {
+    "A": [
+      {"nlm": "Anaesthesia", "abbrev": "Anaesthesia"},
+      {"nlm": "Br J Anaesth", "abbrev": "BJA"},
+      {"nlm": "BJA Educ", "abbrev": "BJAEd"},
+      {"nlm": "Anesthesiology", "abbrev": "Anesthesiology"},
+      {"nlm": "Anesth Analg", "abbrev": "AnesthAnalg"},
+      {"nlm": "Anaesth Intensive Care", "abbrev": "AIC"},
+      {"nlm": "Can J Anaesth", "abbrev": "CJA"},
+      {"nlm": "Eur J Anaesthesiol", "abbrev": "EJA"},
+      {"nlm": "J Clin Anesth", "abbrev": "JCA"},
+      {"nlm": "Reg Anesth Pain Med", "abbrev": "RAPM"},
+      {"nlm": "Anaesth Crit Care Pain Med", "abbrev": "ACCPM"},
+      {"nlm": "Int J Obstet Anesth", "abbrev": "IJOA"},
+      {"nlm": "Minerva Anestesiol", "abbrev": "MinervaAnestesiol"},
+      {"nlm": "Best Pract Res Clin Anaesthesiol", "abbrev": "BPRCA"}
+    ],
+    "B": [
+      {"nlm": "N Engl J Med", "abbrev": "NEJM", "group": "general medicine"},
+      {"nlm": "Lancet", "abbrev": "Lancet", "group": "general medicine"},
+      {"nlm": "JAMA", "abbrev": "JAMA", "group": "general medicine"},
+      {"nlm": "BMJ", "abbrev": "BMJ", "group": "general medicine"},
+      {"nlm": "Ann Intern Med", "abbrev": "AnnInternMed", "group": "general medicine"},
+      {"nlm": "JAMA Intern Med", "abbrev": "JAMAIntMed", "group": "general medicine"},
+      {"nlm": "Cochrane Database Syst Rev", "abbrev": "Cochrane", "group": "evidence synthesis"},
+      {"nlm": "Ann Surg", "abbrev": "AnnSurg", "group": "surgery"},
+      {"nlm": "JAMA Surg", "abbrev": "JAMASurg", "group": "surgery"},
+      {"nlm": "Br J Surg", "abbrev": "BJS", "group": "surgery"},
+      {"nlm": "Intensive Care Med", "abbrev": "ICM", "group": "critical care"},
+      {"nlm": "Crit Care Med", "abbrev": "CCM", "group": "critical care"},
+      {"nlm": "Am J Respir Crit Care Med", "abbrev": "AJRCCM", "group": "critical care"},
+      {"nlm": "Circulation", "abbrev": "Circulation", "group": "cardiology"},
+      {"nlm": "Eur Heart J", "abbrev": "EurHeartJ", "group": "cardiology"},
+      {"nlm": "J Am Coll Cardiol", "abbrev": "JACC", "group": "cardiology"}
+    ]
+  },
+  "extra_abbreviations": {
+    "j clin endocrinol metab": "JCEM",
+    "world j surg": "WJS",
+    "j cardiothorac vasc anesth": "JCVA",
+    "paediatr anaesth": "PaediatrAnaesth",
+    "j neurosurg anesthesiol": "JNA",
+    "resuscitation": "Resuscitation"
+  }
+}

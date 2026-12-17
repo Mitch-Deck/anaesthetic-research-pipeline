@@ -1,0 +1,403 @@
+{
+ "run_id": "20260923T034204Z-conditions-cardiac-pulmonary-hypertension",
+ "tier_a_note": "Default 10-year window held only two unambiguous whole-condition overviews (Price 2021 BJA consensus/systematic review; Rajagopal 2023 AHA scientific statement), so the ladder was applied once (--widen-years 25 --append). The widened Tier A pass added the two classic overviews (Pilkington 2015 Anaesthesia; Teo 2010 Eur J Anaesthesiol) and Forrest 2009 Anaesth Intensive Care (RV-protection framework, ANZ). The remaining overview entries are setting-specific near-overviews (WSPH 2024 special-conditions task force; JCVA 'how would I treat' cardiac-surgery piece) and are labelled as such in their notes.",
+ "journals_nominated": [
+  {
+   "nlm": "J Cardiothorac Vasc Anesth",
+   "why": "The cardiothoracic-anaesthesia subspecialty journal: carries the perioperative PH reviews, the pulmonary-endarterectomy anaesthesia literature, the paediatric PH update and the obstetric PH case series."
+  },
+  {
+   "nlm": "Eur Respir J",
+   "why": "Co-publisher (with Eur Heart J) of the ESC/ERS PH guideline family and home of the World Symposium on Pulmonary Hypertension proceedings, including the 2024 special-conditions (perioperative care, pregnancy) task force."
+  },
+  {
+   "nlm": "Chest",
+   "why": "CHEST PAH guidelines and the respiratory-medicine perioperative PH literature (CTEPH before/after endarterectomy, portopulmonary hypertension, lung transplantation for PAH)."
+  }
+ ],
+ "notes": {
+  "mesh_check": "First run with the term 'pulmonary hypertension' resolved to two CHILD descriptors (Familial Primary Pulmonary Hypertension D065627; Persistent Fetal Circulation Syndrome D010547) and the guideline strand anchored on them (15 hits; MeSH category 'Congenital, Hereditary, and Neonatal Diseases'). Re-run with 'Hypertension, Pulmonary' resolved cleanly to the parent D006976 (explodes PAH, CTEPH and PPHN); guideline strand rose to 128 hits (40 fetched, guideline_max). Tier A strand was re-fetched with --max 60 so all 59 hits were captured (default cap of 30 had truncated it). Widened Tier A pass: 170 hits, 60 fetched. Because --append keeps the first run's header, the top-level mesh[] and settings{} in candidates.json still show the first (wrong) descriptors; the queries[] list records the corrected terms.",
+  "term_substitutions": [
+   "pulmonary hypertension -> Hypertension, Pulmonary (so the MeSH resolver returns the parent descriptor rather than child terms); the free-text clause and MeSH explosion cover PAH, CTEPH, PPHN and portopulmonary hypertension"
+  ],
+  "society_guidance": [
+   "ESC/ERS 2022 Guidelines for the diagnosis and treatment of pulmonary hypertension (Humbert et al.; Eur Heart J / Eur Respir J) - the parent disease-management guideline; not captured by this run's perioperative filter, so it is named here to consult directly and is not cited as retrieved",
+   "7th World Symposium on Pulmonary Hypertension (2024) proceedings - the special-conditions task force paper (Preston 2024, PMID 39209477) is in this run; the definition/classification task-force papers are not"
+  ],
+  "see_also": "No row for pulmonary hypertension in index/cross_pipeline_index.md. Natural pairs to add when those items are issued: procedures - pulmonary endarterectomy, lung/heart/liver transplantation, caesarean section; complication - acute right ventricular failure / pulmonary hypertensive crisis. Related conditions already in the library index: congenital heart disease (Eisenmenger physiology), portal hypertension/cirrhosis (portopulmonary hypertension), obstructive sleep apnoea and COPD (group 3 PH).",
+  "tier_c": "Tier C returned 0 ANZCA documents for this term; no anzca entries."
+ },
+ "entries": [
+  {
+   "pmid": "33612249",
+   "class": "overview",
+   "note": "Systematic review + expert consensus on perioperative management of PH for non-cardiothoracic, non-obstetric surgery: 30-day mortality 2-18% elective, 15-50% emergency; risk factors, pre-optimisation, sedation for endoscopy, RV-failure avoidance. Read first.",
+   "preselect": true
+  },
+  {
+   "pmid": "36924225",
+   "class": "overview",
+   "note": "AHA scientific statement (US) 2023: five-step framework - PH group classification, pre-operative risk assessment, optimisation, intra-operative RV protection/cardiac output, post-operative care; flags the thin evidence base.",
+   "preselect": true
+  },
+  {
+   "pmid": "39209477",
+   "class": "overview",
+   "note": "7th WSPH (2024) special-conditions task force: perioperative care and pregnancy chapters give the current world-symposium position; near-overview (perioperative care is one of five topics).",
+   "preselect": true
+  },
+  {
+   "pmid": "25267493",
+   "class": "overview",
+   "note": "Widened window. Classic Anaesthesia review: definition, classification, pathophysiology, peri-operative management and treatment of pulmonary hypertensive crisis in the non-cardiac setting.",
+   "preselect": false
+  },
+  {
+   "pmid": "20010107",
+   "class": "overview",
+   "note": "Widened window. Framework for pre-operative assessment/optimisation, targeted-therapy drug classes (CCB, prostanoids, ERA, PDE5i) and intra-operative strategy incl. inhaled milrinone/prostacyclin for acute decompensation.",
+   "preselect": false
+  },
+  {
+   "pmid": "19499856",
+   "class": "overview",
+   "note": "Widened window; ANZ (Anaesth Intensive Care). 'RV protection' framework - prevention, detection, treatment of perioperative RV failure: minimise PVR, maintain aortic root pressure, iloprost/milrinone + sildenafil, levosimendan, vasopressin, mechanical support. Near-overview (RV failure rather than PH per se).",
+   "preselect": false
+  },
+  {
+   "pmid": "34649806",
+   "class": "overview",
+   "note": "JCVA 'how we would treat our own PH for cardiac surgery': comprehensive cardiac-surgery-specific review with an index case through CPB. Setting-specific near-overview.",
+   "preselect": false
+  },
+  {
+   "pmid": "36123001",
+   "class": "guideline",
+   "note": "ISHLT (international, US-based) 2022 consensus statement - the first perioperative guideline specific to PH and right heart failure: risk assessment, planning, intra- and post-operative monitoring/management, special populations and procedures.",
+   "preselect": true,
+   "scope": "topic"
+  },
+  {
+   "pmid": "39316661",
+   "class": "guideline",
+   "note": "AHA/ACC 2024 (US) perioperative cardiovascular management for non-cardiac surgery; supersedes the 2014 ACC/AHA guideline (PMIDs 25091544/25085962 not listed). Carries a pulmonary hypertension section. Same document also in JACC as PMID 39320289 (open access).",
+   "preselect": false,
+   "scope": "general"
+  },
+  {
+   "pmid": "36058586",
+   "class": "guideline",
+   "note": "SPAQI (US) 2022 consensus on pre-operative management of cardiovascular medications - includes endothelin-receptor antagonists and PDE5 inhibitors, i.e. what to do with PAH-targeted therapy before surgery.",
+   "preselect": false,
+   "scope": "general"
+  },
+  {
+   "pmid": "36017553",
+   "class": "guideline",
+   "note": "ESC 2022 (EU) cardiovascular assessment and management for non-cardiac surgery; supersedes 2014 ESC/ESA (PMID 25086026 not listed). Pulmonary hypertension section. Open access.",
+   "preselect": false,
+   "scope": "general"
+  },
+  {
+   "pmid": "31791851",
+   "class": "focused",
+   "group": "Risk assessment & outcomes after non-cardiac surgery",
+   "note": "Mayo cohort, 196 precapillary PH patients: 27% complications, 3% 30-day death; NT-proBNP >=300 pg/mL, functional class III/IV and moderate/high-risk surgery predict complications.",
+   "preselect": false
+  },
+  {
+   "pmid": "37818753",
+   "class": "focused",
+   "group": "Risk assessment & outcomes after non-cardiac surgery",
+   "note": "ANZ webAIRS incident review: unrecognised hypercarbia during HFNO/TIVA precipitated cardiac arrest via acute exacerbation of pre-existing PH - a local-practice caution for non-theatre sedation.",
+   "preselect": false
+  },
+  {
+   "pmid": "36155546",
+   "class": "focused",
+   "group": "Risk assessment & outcomes after non-cardiac surgery",
+   "note": "Cleveland Clinic, 41,238 cardiac surgical patients: moderate/severe PH independently predicts pre-incision cardiac arrest after induction (OR 3.4).",
+   "preselect": false
+  },
+  {
+   "pmid": "37380903",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "Systematic review/meta-analysis (13 RCTs, 734 patients): inhaled prostacyclins lower MPAP versus placebo and IV vasodilators, with small systemic spill-over; no effect on mortality. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "36121254",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "Montreal cohort (n=128): combined inhaled epoprostenol + milrinone before CPB - 77% responders; higher baseline SPAP predicts response, EuroSCORE II >6.5% predicts non-response; responders separate from CPB more easily.",
+   "preselect": false
+  },
+  {
+   "pmid": "30756339",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "ILOCARD phase III RCT (n=253): prophylactic inhaled iloprost around CPB weaning lowers RV afterload but does not shorten ventilation or change 90-day mortality.",
+   "preselect": false
+  },
+  {
+   "pmid": "27470232",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "Multicentre RCT (n=124): inhaled milrinone before CPB in high-risk PH patients improves haemodynamics without reducing difficult separation or RV failure; RV failure carries 22% mortality.",
+   "preselect": false
+  },
+  {
+   "pmid": "29880427",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "RCT (n=40, severe PH for MVR): milrinone reduces MPAP/PCWP more than dobutamine + GTN post-CPB.",
+   "preselect": false
+  },
+  {
+   "pmid": "32276758",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "Review of challenging CPB separation with practice of 17 international centres; PH/RV dysfunction as a predictable cause, pharmacological and mechanical rescue.",
+   "preselect": false
+  },
+  {
+   "pmid": "32037274",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "RV pressure-waveform monitoring via PAC pacing port: abnormal RV diastolic gradient is common and associated with PH, but RVEDP (not the gradient) independently predicts difficult separation from bypass.",
+   "preselect": false
+  },
+  {
+   "pmid": "31227379",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "3D TOE pressure-volume study: postcapillary PH from left-heart disease shows higher RV stroke work and lower ventriculo-arterial coupling at similar cardiac index - inefficient RV performance.",
+   "preselect": false
+  },
+  {
+   "pmid": "30322463",
+   "class": "focused",
+   "group": "Cardiac surgery: pulmonary vasodilators & RV protection",
+   "note": "Review of pulmonary vasodilator agents (available and in development) and the evidence for their perioperative use.",
+   "preselect": false
+  },
+  {
+   "pmid": "36601027",
+   "class": "focused",
+   "group": "Obstetric pulmonary hypertension",
+   "note": "BJA Education review of PAH in pregnancy (no abstract indexed); open access teaching piece for the Fellow.",
+   "preselect": false
+  },
+  {
+   "pmid": "32736999",
+   "class": "focused",
+   "group": "Obstetric pulmonary hypertension",
+   "note": "JCVA review: updated PH classification, perioperative and anaesthetic considerations for the parturient, and the 'pregnancy heart team'.",
+   "preselect": false
+  },
+  {
+   "pmid": "41432376",
+   "class": "focused",
+   "group": "Obstetric pulmonary hypertension",
+   "note": "MPOG cohort, 778,102 deliveries: peripartum peri-anaesthetic cardiac arrest 11.2/100,000; pulmonary hypertension among the clinical factors most strongly associated.",
+   "preselect": false
+  },
+  {
+   "pmid": "40876243",
+   "class": "focused",
+   "group": "Obstetric pulmonary hypertension",
+   "note": "65 pregnancies with PH (1996-2025): ICU admission and prolonged stay track pulmonary artery pressure rather than the OB-CMI; most caesareans under epidural. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "31743181",
+   "class": "focused",
+   "group": "Obstetric pulmonary hypertension",
+   "note": "17 parturients with severe PAH: rapid postpartum up-titration of IV treprostinil (to ~15 ng/kg/min over ~34 h) with oral sildenafil; maternal mortality 11.7%. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "29525197",
+   "class": "focused",
+   "group": "Obstetric pulmonary hypertension",
+   "note": "Beijing series of 17 idiopathic-PAH pregnancies: epidural for nearly all, three intra-operative PH crises, ECMO rescue, maternal mortality 17.6%; avoid oxytocin, deliver early.",
+   "preselect": false
+  },
+  {
+   "pmid": "30415799",
+   "class": "focused",
+   "group": "Obstetric pulmonary hypertension",
+   "note": "IJOA review of obstetric anaesthesia for cardiac disease; PH singled out as a lesion with major mortality risk - context for delivery planning at a high-resource centre.",
+   "preselect": false
+  },
+  {
+   "pmid": "41485700",
+   "class": "focused",
+   "group": "CTEPH & pulmonary endarterectomy",
+   "note": "Chest 2026 review: CTEPH management before and after PTE - operability, ICU care (reperfusion lung injury, airway haemorrhage), anticoagulation, residual PH. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "37716891",
+   "class": "focused",
+   "group": "CTEPH & pulmonary endarterectomy",
+   "note": "JCVA 'how would I treat my own CTEPH': PEA under DHCA, <2.5% mortality in expert centres, RV maladaptation/airway bleeding/reperfusion injury and the role of ECMO.",
+   "preselect": false
+  },
+  {
+   "pmid": "30686656",
+   "class": "focused",
+   "group": "CTEPH & pulmonary endarterectomy",
+   "note": "UK NHS (Papworth) perspective on perioperative management of pulmonary endarterectomy (no abstract indexed).",
+   "preselect": false
+  },
+  {
+   "pmid": "30145074",
+   "class": "focused",
+   "group": "CTEPH & pulmonary endarterectomy",
+   "note": "150 PEA patients: 9.3% needed perioperative ECMO (VV for hypoxaemia more often than VA), 43% survived; severe pre-operative RV dysfunction clustered in non-survivors.",
+   "preselect": false
+  },
+  {
+   "pmid": "29310938",
+   "class": "focused",
+   "group": "CTEPH & pulmonary endarterectomy",
+   "note": "UK prospective study (n=50): TAPSE falls after pericardiotomy/CPB and is unreliable perioperatively; cardiac index and RVFAC preserved; post-PEA PVR correlates with 6-month walk distance.",
+   "preselect": false
+  },
+  {
+   "pmid": "30385197",
+   "class": "focused",
+   "group": "CTEPH & pulmonary endarterectomy",
+   "note": "3D TOE RV volumes fall after PTE but do not track PVR - echo indices are not a surrogate for surgical success in theatre.",
+   "preselect": false
+  },
+  {
+   "pmid": "40634146",
+   "class": "focused",
+   "group": "CTEPH & pulmonary endarterectomy",
+   "note": "RV-PA coupling (RV free-wall strain / PASP) does not improve immediately after PTE in most patients despite successful haemodynamic result.",
+   "preselect": false
+  },
+  {
+   "pmid": "30545979",
+   "class": "focused",
+   "group": "Transplantation & portopulmonary hypertension",
+   "note": "ERJ review of intensive care of PH with right-sided heart failure: fluid management, afterload reduction, ECMO as bridge to transplant/recovery, peri-operative ECMO for lung transplantation. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "36649754",
+   "class": "focused",
+   "group": "Transplantation & portopulmonary hypertension",
+   "note": "Chest review of portopulmonary hypertension: perioperative risk at liver transplant stratified by MPAP and PVR; PAH therapy to enable safe transplant; POPH resolves in half after LT.",
+   "preselect": false
+  },
+  {
+   "pmid": "37150504",
+   "class": "focused",
+   "group": "Transplantation & portopulmonary hypertension",
+   "note": "Chest review of lung transplantation for PAH: referral/listing criteria, higher perioperative risk and allocation inequities.",
+   "preselect": false
+  },
+  {
+   "pmid": "39152050",
+   "class": "focused",
+   "group": "Transplantation & portopulmonary hypertension",
+   "note": "Eur Heart J review of cardiovascular assessment before liver transplantation, PH among the treatable conditions requiring a multidisciplinary approach. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "31753746",
+   "class": "focused",
+   "group": "Transplantation & portopulmonary hypertension",
+   "note": "JCVA review of intra- and early post-operative heart-transplant anaesthesia: weaning from CPB centred on preventing RV failure and high PVR.",
+   "preselect": false
+  },
+  {
+   "pmid": "33414071",
+   "class": "focused",
+   "group": "Transplantation & portopulmonary hypertension",
+   "note": "184 heart transplants: pre-operative relative PH (MAP/MPAP), CVP/PCWP ratio >=0.86 and post-operative RV dysfunction predict stage 3 AKI.",
+   "preselect": false
+  },
+  {
+   "pmid": "29229262",
+   "class": "focused",
+   "group": "Transplantation & portopulmonary hypertension",
+   "note": "126 heart transplants: relative PH (MAP/MPAP <=3), CPB duration and post-operative RV failure - not recipient age - drive midterm mortality.",
+   "preselect": false
+  },
+  {
+   "pmid": "33781669",
+   "class": "focused",
+   "group": "Paediatric & congenital heart disease",
+   "note": "JCVA update on perioperative paediatric PH: definition (MPAP >20 mmHg after 3 months), aetiologies, and a multidisciplinary approach to anaesthesia.",
+   "preselect": false
+  },
+  {
+   "pmid": "35181233",
+   "class": "focused",
+   "group": "Paediatric & congenital heart disease",
+   "note": "249 children with PH, 862 anaesthetics: serious adverse events in 26%, cardiac arrest 8/1000; younger age, catheter-lab location and longer procedures predict events; anaesthetic technique does not.",
+   "preselect": false
+  },
+  {
+   "pmid": "27529321",
+   "class": "focused",
+   "group": "Paediatric & congenital heart disease",
+   "note": "NSQIP-Pediatric risk score for children with major/severe CHD (documented PH included) having non-cardiac surgery; validated 0-10 score.",
+   "preselect": false
+  },
+  {
+   "pmid": "40311847",
+   "class": "focused",
+   "group": "Paediatric & congenital heart disease",
+   "note": "SFAR (France) 2025 guideline for anaesthesia of adults with congenital heart disease for non-cardiac surgery - relevant for Eisenmenger/PH-CHD physiology. Open access. (The companion ACCPM paper was withdrawn and is excluded.)",
+   "preselect": false
+  },
+  {
+   "pmid": "39443212",
+   "class": "focused",
+   "group": "Paediatric & congenital heart disease",
+   "note": "99 d-TGA neonates: PPHN present in 31% did not worsen perioperative morbidity or mortality after arterial switch. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "31094755",
+   "class": "focused",
+   "group": "Other",
+   "note": "Anesthesiology review of the inflammatory basis of PAH with perioperative and critical-care implications. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "27645688",
+   "class": "focused",
+   "group": "Other",
+   "note": "Chest review of hypoxic pulmonary vasoconstriction from mechanism to medicine - one-lung ventilation, altitude, and how impaired HPV worsens hypoxaemia. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "30676423",
+   "class": "focused",
+   "group": "Other",
+   "note": "Anesthesiology review: high-thoracic epidural sympathectomy reduces RV function and its capacity to cope with raised afterload - a caution in established or pending PH. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "27630133",
+   "class": "focused",
+   "group": "Other",
+   "note": "Pressure-conductance study (n=10): thoracic epidural impairs RV contractility but preserves the RV's positive inotropic response to acute afterload; coupling unchanged. Open access.",
+   "preselect": false
+  },
+  {
+   "pmid": "34344595",
+   "class": "focused",
+   "group": "Other",
+   "note": "JCVA two-part series, Part I: 6th WSPH haemodynamic definition (MPAP >20 mmHg), classification, pathophysiology and presentation (Part II not in this run).",
+   "preselect": false
+  }
+ ]
+}

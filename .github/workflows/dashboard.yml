@@ -1,0 +1,49 @@
+# Publishes dashboard/ to GitHub Pages: https://mitch-deck.github.io/AnaesthetiC-Research-Assistant/
+#
+# Only the static shell under dashboard/ is uploaded. The page reads runs/, reviews/ and
+# state/ at runtime through the GitHub API with the user's own token, so nothing
+# clinical is ever part of the published artifact. Same artifact-based pattern as the
+# RemiRecall demo (private repo, public Pages — a GitHub Pro feature).
+
+name: Deploy dashboard to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dashboard/**'
+      - '.github/workflows/dashboard.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Guard — the artifact must contain no pipeline data
+        run: |
+          set -e
+          test ! -e dashboard/reviews && test ! -e dashboard/runs && test ! -e dashboard/state
+          ! grep -rIl --include='*.html' --include='*.js' --include='*.css' --include='*.md' -E 'pmid=[0-9]{5,}' dashboard/js dashboard/index.html dashboard/app.css || (echo "review content found in dashboard/" && exit 1)
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dashboard
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

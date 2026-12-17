@@ -1,0 +1,17 @@
+{
+  "_comment": "Public ANZCA web pages that list professional documents, endorsed guidelines and other college documents. `anzca refresh` fetches these, extracts PDF links and document codes, and diffs against the previous run and the Resources catalogue. Verified 2026-09-23; ANZCA reorganises its site occasionally, so re-check with `anzca refresh --dry-run` if a page fails.",
+  "index_pages": [
+    {"name": "Professional documents", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/professional-documents"},
+    {"name": "Endorsed guidelines and joint statements", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/endorsed-guidelines-and-joint-statements"},
+    {"name": "Other college documents", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/other-college-documents"},
+    {"name": "Standards for anaesthesia", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/standards-for-anaesthesia"},
+    {"name": "Standards for perioperative medicine", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/standards-for-perioperative-medicine"},
+    {"name": "Perioperative anaphylaxis management guidelines", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/perioperative-anaphylaxis-management-guidelines"},
+    {"name": "Perioperative care framework", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/our-perioperative-care-framework"},
+    {"name": "GLP-1 clinical practice recommendations", "url": "https://www.anzca.edu.au/safety-and-advocacy/standards-of-practice/clinical-practice-recommendations-regarding-patients-taking-glp-1"}
+  ],
+  "sitemap": "https://www.anzca.edu.au/sitemap.xml",
+  "doc_code_regex": "\\b(?:PS|PG|CP|PP)\\d{2}[A-Z()]*(?:BP)?",
+  "request_spacing_seconds": 0.75,
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+}

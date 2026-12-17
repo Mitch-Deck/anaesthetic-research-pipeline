@@ -1,0 +1,17 @@
+# The ONLY thing kept out of git is downloaded article PDFs — copyrighted papers.
+*.pdf
+*.PDF
+
+# Generated Python bytecode
+__pycache__/
+*.pyc
+
+# Per-machine state
+state/downloads_seen.json
+.DS_Store
+
+# Secrets
+.env
+
+# Claude Code harness lock (per session, never content)
+.claude/scheduled_tasks.lock

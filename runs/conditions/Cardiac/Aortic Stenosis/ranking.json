@@ -1,0 +1,275 @@
+{
+ "run_id": "20261023T001303Z-conditions-cardiac-aortic-stenosis",
+ "tier_a_note": "No Tier A whole-condition overview of aortic stenosis for non-cardiac surgery exists in the 10-year window or the 25-year widened Tier A pass; the best such overview is in the nominated J Cardiothorac Vasc Anesth (2020). The ladder is completed with TAVI-anaesthesia reviews (JCVA 2017, Anesth Analg 2014) and topped up with two near-overviews.",
+ "journals_nominated": [
+  {
+   "nlm": "J Cardiothorac Vasc Anesth",
+   "why": "the cardiac-anaesthesia journal where the perioperative AS evidence (TAVI anaesthesia, intra-operative echo grading, neuraxial safety) is published"
+  },
+  {
+   "nlm": "JACC Cardiovasc Interv",
+   "why": "the interventional record for TAVI anaesthesia strategy, access routes and the timing of non-cardiac surgery after TAVI"
+  }
+ ],
+ "notes": {
+  "mesh_check": "Aortic Stenosis → Aortic Valve Stenosis (D001024), correct. Tier A 29/29, Tier B 20/20; nominated strand truncated at 50/110 on the first run, complete at 110/110 after --max 130; the guideline strand remains capped at 50 of 127 hits (guideline_max is not raised by --max). Widened Tier A pass (25 years, --append) added 90 records.",
+  "term_substitutions": [],
+  "society_guidance": [
+   "ESC/EACTS valvular heart disease guidelines (2021, and the 2025 update) and the ACC/AHA 2020 valvular heart disease guideline are not in this run's candidates (guideline strand capped at 50 of 127 hits) — consult directly for intervention thresholds and the severe-AS-before-non-cardiac-surgery recommendations",
+   "ASE 2017 recommendations on the echocardiographic assessment of aortic stenosis (JCVA review PMID 29735221 is ranked in its place)",
+   "No ANZCA or Association of Anaesthetists document in Resources bears on aortic stenosis specifically (Tier C: 0 rows)"
+  ],
+  "see_also": "procedures: Aortic valve replacement · TAVI (Cardiac Surgery); conditions: Aortic Regurgitation, Prosthetic Heart Valves, Hypertrophic Cardiomyopathy (dynamic outflow obstruction, a recurrent confounder in this search); procedures: Hip Fracture Surgery (undiagnosed AS in the elderly)"
+ },
+ "entries": [
+  {
+   "pmid": "31791856",
+   "class": "overview",
+   "note": "JCVA 2020 review: aortic stenosis presenting for non-cardiac surgery in the TAVI era — risk, work-up, haemodynamic goals, when to refer for valve intervention first; the piece to hand a Fellow first"
+  },
+  {
+   "pmid": "28676187",
+   "class": "overview",
+   "note": "JCVA 2017 review of anaesthetic technique for TAVI and the anaesthetist's evolving role — pre-assessment, GA vs sedation, monitoring, complications"
+  },
+  {
+   "pmid": "25232691",
+   "class": "overview",
+   "note": "Anesth Analg 2014 review: controversies and complications in the perioperative management of TAVI (widened Tier A pass)"
+  },
+  {
+   "pmid": "29426651",
+   "class": "overview",
+   "note": "JCVA 2018: advances in the anaesthetic management of TAVI — update piece, no abstract on PubMed",
+   "near": true
+  },
+  {
+   "pmid": "19372319",
+   "class": "overview",
+   "note": "Anesth Analg 2009 review: TAVI anaesthetic considerations — the original account; widened pass, dated but heavily cited",
+   "near": true,
+   "exclude": "2009 account of first-generation TAVI practice, superseded by the 2014 Anesth Analg and 2017 JCVA reviews; keep in the log, not as a download pick"
+  },
+  {
+   "pmid": "41483996",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "Italian interdisciplinary expert panel (anaesthesia, cardiology, cardiac surgery)",
+   "note": "BJA 2026 consensus statement (Italy, EU): anaesthesia for transfemoral TAVI — RAND/UCLA appropriateness across 1032 scenarios; default local anaesthesia/sedation with escalation criteria; open access"
+  },
+  {
+   "pmid": "42813718",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AHA/ACC",
+   "note": "AHA/ACC 2026 (USA) perioperative cardiovascular management for non-cardiac surgery — covers valvular disease incl. severe AS; re-issued edition of the 2024 guideline (same committee and search window); 2024 JACC copy PMID 39320289 is open access if this one cannot be obtained",
+   "twin_pmid": "42804570"
+  },
+  {
+   "pmid": "36017553",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "ESC",
+   "note": "ESC 2022 (EU) cardiovascular assessment and management for non-cardiac surgery — valvular heart disease section; open access; supersedes 2014 ESC/ESA"
+  },
+  {
+   "pmid": "27865641",
+   "class": "guideline",
+   "scope": "general",
+   "region": "ca",
+   "issuing_body": "Canadian Cardiovascular Society",
+   "note": "CCS 2017 (Canada) perioperative cardiac risk assessment for non-cardiac surgery — BNP-led, GRADE"
+  },
+  {
+   "pmid": "41388337",
+   "class": "focused",
+   "group": "Risk of non-cardiac surgery with aortic stenosis",
+   "note": "Anaesthesia 2026 systematic review and meta-analysis quantifying mortality and MACE for non-cardiac surgery with AS; open access"
+  },
+  {
+   "pmid": "29519225",
+   "class": "focused",
+   "group": "Risk of non-cardiac surgery with aortic stenosis",
+   "note": "Anaesth Intensive Care 2018: five-centre New Zealand prospective cohort — severe AS carried 16% 30-day mortality vs 4% for moderate"
+  },
+  {
+   "pmid": "38904608",
+   "class": "focused",
+   "group": "Risk of non-cardiac surgery with aortic stenosis",
+   "note": "JACC Cardiovasc Interv 2024 national analysis of the timing of non-cardiac surgery after TAVI; open access"
+  },
+  {
+   "pmid": "37880038",
+   "class": "focused",
+   "group": "Neuraxial and regional anaesthesia in aortic stenosis",
+   "note": "JCVA 2024 systematic review: neuraxial anaesthesia in AS — the traditional contraindication rests on expert opinion, not published harm"
+  },
+  {
+   "pmid": "38267077",
+   "class": "focused",
+   "group": "Neuraxial and regional anaesthesia in aortic stenosis",
+   "note": "Reg Anesth Pain Med 2025 research report on spinal anaesthesia in patients with AS"
+  },
+  {
+   "pmid": "31917074",
+   "class": "focused",
+   "group": "Neuraxial and regional anaesthesia in aortic stenosis",
+   "note": "JCVA 2020: spinal anaesthesia for TAVI"
+  },
+  {
+   "pmid": "40878766",
+   "class": "focused",
+   "group": "TAVI: general anaesthesia versus sedation",
+   "note": "Circulation 2025 DOUBLE-CHOICE multicentre randomised non-inferiority trial of a minimalist (local anaesthesia/sedation) approach; open access"
+  },
+  {
+   "pmid": "32819145",
+   "class": "focused",
+   "group": "TAVI: general anaesthesia versus sedation",
+   "note": "Circulation 2020 SOLVE-TAVI: the randomised comparison of conscious sedation vs general anaesthesia (447 patients) — primary report",
+   "pin": "the only dedicated randomised trial of sedation vs GA for TAVI; its primary report belongs in the library beside the 5-year follow-up"
+  },
+  {
+   "pmid": "39503651",
+   "class": "focused",
+   "group": "TAVI: general anaesthesia versus sedation",
+   "note": "JACC 2025: SOLVE-TAVI 5-year outcomes by anaesthesia strategy and valve type; open access"
+  },
+  {
+   "pmid": "37120319",
+   "class": "focused",
+   "group": "TAVI: general anaesthesia versus sedation",
+   "note": "JCVA 2023 updated meta-analysis of general vs local anaesthesia for TAVI"
+  },
+  {
+   "pmid": "42475789",
+   "class": "focused",
+   "group": "TAVI: general anaesthesia versus sedation",
+   "note": "J Clin Anesth 2026 target-trial emulation (TriNetX) of GA vs non-GA for TAVI to one year; open access"
+  },
+  {
+   "pmid": "28864443",
+   "class": "focused",
+   "group": "TAVI: general anaesthesia versus sedation",
+   "note": "Circulation 2017 STS/ACC TVT registry: conscious sedation vs GA across US practice"
+  },
+  {
+   "pmid": "40397427",
+   "class": "focused",
+   "group": "Induction and sedation agents in aortic stenosis",
+   "note": "JAMA Surg 2025 RCT: cipepofol vs propofol post-induction haemodynamics in severe AS; open access"
+  },
+  {
+   "pmid": "39715979",
+   "class": "focused",
+   "group": "Induction and sedation agents in aortic stenosis",
+   "note": "Can J Anaesth 2025 RCT: remimazolam/flumazenil vs sevoflurane for GA during TAVI; open access"
+  },
+  {
+   "pmid": "29464420",
+   "class": "focused",
+   "group": "Induction and sedation agents in aortic stenosis",
+   "note": "Can J Anaesth 2018: dexmedetomidine vs propofol-opioid sedation for TAVI — gas exchange and vasopressor needs; open access"
+  },
+  {
+   "pmid": "33004269",
+   "class": "focused",
+   "group": "Induction and sedation agents in aortic stenosis",
+   "note": "JCVA 2021: dexmedetomidine an equal-cost alternative to propofol for TAVI under MAC; open access"
+  },
+  {
+   "pmid": "29735221",
+   "class": "focused",
+   "group": "Intra-operative echocardiographic grading of aortic stenosis",
+   "note": "JCVA 2018 review of the 2017 ASE recommendations for AS evaluation, read for the perioperative echocardiographer",
+   "pin": "the one entry that teaches the grading framework the other echo papers test; a review without citations would otherwise be scored out"
+  },
+  {
+   "pmid": "28510739",
+   "class": "focused",
+   "group": "Intra-operative echocardiographic grading of aortic stenosis",
+   "note": "BJA 2017: pre-operative TTE vs intra-operative TOE grading of AS severity under anaesthesia; open access"
+  },
+  {
+   "pmid": "33720064",
+   "class": "focused",
+   "group": "Intra-operative echocardiographic grading of aortic stenosis",
+   "note": "Eur J Anaesthesiol 2021: biplane TOE of the LVOT — the circular assumption misgrades aortic valve area"
+  },
+  {
+   "pmid": "33250431",
+   "class": "focused",
+   "group": "Intra-operative echocardiographic grading of aortic stenosis",
+   "note": "JCVA 2021 (St Vincent's Melbourne): aortic acceleration time as an intra-operative TOE measure of AS severity"
+  },
+  {
+   "pmid": "31097337",
+   "class": "focused",
+   "group": "Intra-operative echocardiographic grading of aortic stenosis",
+   "note": "JCVA 2019: dimensionless index matches pre-operative grading better than gradient or area on pre-bypass TOE; open access"
+  },
+  {
+   "pmid": "34903454",
+   "class": "focused",
+   "group": "TAVI complications and recovery",
+   "note": "JCVA 2022 review: stroke, silent infarcts, delirium and cerebral embolic protection in TAVI"
+  },
+  {
+   "pmid": "41765733",
+   "class": "focused",
+   "group": "TAVI complications and recovery",
+   "note": "JCVA 2026 prospective cohort: delirium after TAVI — incidence, predictors and one-year cognitive and functional outcome"
+  },
+  {
+   "pmid": "32507460",
+   "class": "focused",
+   "group": "TAVI complications and recovery",
+   "note": "JCVA 2020: supraglottic airway vs tracheal tube for GA in transfemoral TAVI; open access"
+  },
+  {
+   "pmid": "38554125",
+   "class": "focused",
+   "group": "TAVI complications and recovery",
+   "note": "Eur Heart J 2024 BENCHMARK: a streamlined TAVI pathway across 28 European sites; open access"
+  },
+  {
+   "pmid": "33980041",
+   "class": "focused",
+   "group": "Comorbidity and special populations",
+   "note": "Circulation 2021 AHA scientific statement: evaluation and management of AS in chronic kidney disease"
+  },
+  {
+   "pmid": "33132021",
+   "class": "focused",
+   "group": "Comorbidity and special populations",
+   "note": "JCVA 2021 review: Heyde syndrome — acquired von Willebrand loss and GI bleeding in calcific AS, perioperative implications"
+  },
+  {
+   "pmid": "29126673",
+   "class": "focused",
+   "group": "Comorbidity and special populations",
+   "note": "JCVA 2018 review: pulmonary hypertension in patients for surgical and transcatheter AVR"
+  },
+  {
+   "pmid": "32127269",
+   "class": "focused",
+   "group": "Comorbidity and special populations",
+   "note": "JCVA 2021 review: anaesthesia for Williams syndrome — supravalvar AS and sudden death risk"
+  },
+  {
+   "pmid": "29200066",
+   "class": "focused",
+   "group": "Other",
+   "note": "Anesth Analg 2018: reduced LV global longitudinal strain predicts prolonged hospitalisation after AVR for AS; open access"
+  },
+  {
+   "pmid": "30416026",
+   "class": "focused",
+   "group": "Other",
+   "note": "JCVA 2019 RCT: prophylactic amiodarone against reperfusion VF after cross-clamp release in AVR with LV hypertrophy"
+  }
+ ]
+}

@@ -1,0 +1,1540 @@
+{
+  "schema": 2,
+  "run_id": "20260924T050943Z-complications-orthopaedics-bone-cement-implantation-syndrome",
+  "created_at": "2026-09-24T05:10:07Z",
+  "topic": {
+    "domain": "complications",
+    "category": "Orthopaedics",
+    "item": "Bone-cement Implantation Syndrome",
+    "aliases": [],
+    "search_term": "bone cement implantation syndrome",
+    "noun": "complication",
+    "folder": "Medical Research/Complications/Orthopaedics/Bone-cement Implantation Syndrome",
+    "term_substitutions": [],
+    "society_guidance": []
+  },
+  "mesh": [],
+  "settings": {
+    "years": 10,
+    "guideline_years": 25,
+    "max_per_strand": 200,
+    "periop_filter": false,
+    "crisis_anchors": [
+      "bone cement implantation syndrome",
+      "cement implantation syndrome",
+      "cemented hemiarthroplasty"
+    ],
+    "nominated_journals": [
+      "Bone Joint J",
+      "Injury",
+      "J Arthroplasty"
+    ],
+    "tier_a_journals": [
+      "Anaesthesia",
+      "Br J Anaesth",
+      "BJA Educ",
+      "Anesthesiology",
+      "Anesth Analg",
+      "Anaesth Intensive Care",
+      "Can J Anaesth",
+      "Eur J Anaesthesiol",
+      "J Clin Anesth",
+      "Reg Anesth Pain Med",
+      "Anaesth Crit Care Pain Med",
+      "Int J Obstet Anesth",
+      "Minerva Anestesiol",
+      "Best Pract Res Clin Anaesthesiol"
+    ],
+    "tier_b_journals": [
+      "N Engl J Med",
+      "Lancet",
+      "JAMA",
+      "BMJ",
+      "Ann Intern Med",
+      "JAMA Intern Med",
+      "Cochrane Database Syst Rev",
+      "Ann Surg",
+      "JAMA Surg",
+      "Br J Surg",
+      "Intensive Care Med",
+      "Crit Care Med",
+      "Am J Respir Crit Care Med",
+      "Circulation",
+      "Eur Heart J",
+      "J Am Coll Cardiol"
+    ]
+  },
+  "queries": [
+    {
+      "strand": "tierA",
+      "term": "(bone cement implantation syndrome) AND (\"perioperative\"[Title/Abstract] OR \"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"perioperative management\"[All Fields]) AND (\"Anaesthesia\"[Journal] OR \"Br J Anaesth\"[Journal] OR \"BJA Educ\"[Journal] OR \"Anesthesiology\"[Journal] OR \"Anesth Analg\"[Journal] OR \"Anaesth Intensive Care\"[Journal] OR \"Can J Anaesth\"[Journal] OR \"Eur J Anaesthesiol\"[Journal] OR \"J Clin Anesth\"[Journal] OR \"Reg Anesth Pain Med\"[Journal] OR \"Anaesth Crit Care Pain Med\"[Journal] OR \"Int J Obstet Anesth\"[Journal] OR \"Minerva Anestesiol\"[Journal] OR \"Best Pract Res Clin Anaesthesiol\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "Anaesthesia",
+        "Br J Anaesth",
+        "BJA Educ",
+        "Anesthesiology",
+        "Anesth Analg",
+        "Anaesth Intensive Care",
+        "Can J Anaesth",
+        "Eur J Anaesthesiol",
+        "J Clin Anesth",
+        "Reg Anesth Pain Med",
+        "Anaesth Crit Care Pain Med",
+        "Int J Obstet Anesth",
+        "Minerva Anestesiol",
+        "Best Pract Res Clin Anaesthesiol"
+      ],
+      "started_at": "2026-09-24T05:09:44Z",
+      "hits": 2,
+      "total_hits": 2
+    },
+    {
+      "strand": "tierB",
+      "term": "(bone cement implantation syndrome) AND (\"perioperative\"[Title/Abstract] OR \"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"perioperative management\"[All Fields]) AND (\"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"Ann Intern Med\"[Journal] OR \"JAMA Intern Med\"[Journal] OR \"Cochrane Database Syst Rev\"[Journal] OR \"Ann Surg\"[Journal] OR \"JAMA Surg\"[Journal] OR \"Br J Surg\"[Journal] OR \"Intensive Care Med\"[Journal] OR \"Crit Care Med\"[Journal] OR \"Am J Respir Crit Care Med\"[Journal] OR \"Circulation\"[Journal] OR \"Eur Heart J\"[Journal] OR \"J Am Coll Cardiol\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "N Engl J Med",
+        "Lancet",
+        "JAMA",
+        "BMJ",
+        "Ann Intern Med",
+        "JAMA Intern Med",
+        "Cochrane Database Syst Rev",
+        "Ann Surg",
+        "JAMA Surg",
+        "Br J Surg",
+        "Intensive Care Med",
+        "Crit Care Med",
+        "Am J Respir Crit Care Med",
+        "Circulation",
+        "Eur Heart J",
+        "J Am Coll Cardiol"
+      ],
+      "started_at": "2026-09-24T05:09:46Z",
+      "hits": 0,
+      "total_hits": 0
+    },
+    {
+      "strand": "nominated",
+      "term": "(bone cement implantation syndrome) AND (\"perioperative\"[Title/Abstract] OR \"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"perioperative management\"[All Fields]) AND (\"Bone Joint J\"[Journal] OR \"Injury\"[Journal] OR \"J Arthroplasty\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "Bone Joint J",
+        "Injury",
+        "J Arthroplasty"
+      ],
+      "started_at": "2026-09-24T05:09:47Z",
+      "hits": 5,
+      "total_hits": 5
+    },
+    {
+      "strand": "guideline",
+      "term": "(((((bone cement implantation syndrome)) AND (\"Perioperative Care\"[MeSH Terms] OR \"perioperative\"[Title/Abstract] OR \"peri-operative\"[Title/Abstract] OR \"noncardiac surgery\"[Title/Abstract] OR \"non-cardiac surgery\"[Title/Abstract]) AND (\"Practice Guideline\"[Publication Type] OR \"Guideline\"[Publication Type] OR \"Consensus Development Conference\"[Publication Type]))) OR (((\"noncardiac surgery\"[Title] OR \"non-cardiac surgery\"[Title] OR \"perioperative\"[Title] OR \"peri-operative\"[Title]) AND (\"guideline\"[Title] OR \"guidelines\"[Title] OR \"consensus\"[Title] OR \"recommendations\"[Title]) AND ((bone cement implantation syndrome)))) OR ((((\"Practice Guideline\"[Publication Type] OR \"Guideline\"[Publication Type] OR \"Consensus Development Conference\"[Publication Type]) OR (\"guideline\"[Title] OR \"guidelines\"[Title] OR \"consensus\"[Title] OR \"recommendations\"[Title] OR \"practice advisory\"[Title] OR \"practice parameter\"[Title])) AND (\"bone cement implantation syndrome\"[Title/Abstract] OR \"cement implantation syndrome\"[Title/Abstract] OR \"cemented hemiarthroplasty\"[Title/Abstract]) AND (\"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"anaesthesiology\"[Title/Abstract] OR \"anesthesiology\"[Title/Abstract] OR \"perioperative\"[Title/Abstract] OR \"peri-operative\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"resuscitation\"[Title/Abstract] OR \"crisis\"[Title/Abstract])))) AND (\"last 25 years\"[PDat])",
+      "max": 50,
+      "journals": [],
+      "started_at": "2026-09-24T05:09:50Z",
+      "hits": 2,
+      "total_hits": 2
+    },
+    {
+      "strand": "tierA",
+      "term": "(bone cement implantation syndrome) AND (\"Anaesthesia\"[Journal] OR \"Br J Anaesth\"[Journal] OR \"BJA Educ\"[Journal] OR \"Anesthesiology\"[Journal] OR \"Anesth Analg\"[Journal] OR \"Anaesth Intensive Care\"[Journal] OR \"Can J Anaesth\"[Journal] OR \"Eur J Anaesthesiol\"[Journal] OR \"J Clin Anesth\"[Journal] OR \"Reg Anesth Pain Med\"[Journal] OR \"Anaesth Crit Care Pain Med\"[Journal] OR \"Int J Obstet Anesth\"[Journal] OR \"Minerva Anestesiol\"[Journal] OR \"Best Pract Res Clin Anaesthesiol\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "Anaesthesia",
+        "Br J Anaesth",
+        "BJA Educ",
+        "Anesthesiology",
+        "Anesth Analg",
+        "Anaesth Intensive Care",
+        "Can J Anaesth",
+        "Eur J Anaesthesiol",
+        "J Clin Anesth",
+        "Reg Anesth Pain Med",
+        "Anaesth Crit Care Pain Med",
+        "Int J Obstet Anesth",
+        "Minerva Anestesiol",
+        "Best Pract Res Clin Anaesthesiol"
+      ],
+      "started_at": "2026-09-24T05:12:23Z",
+      "hits": 3,
+      "total_hits": 3
+    },
+    {
+      "strand": "tierB",
+      "term": "(bone cement implantation syndrome) AND (\"perioperative\"[Title/Abstract] OR \"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"perioperative management\"[All Fields]) AND (\"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"Ann Intern Med\"[Journal] OR \"JAMA Intern Med\"[Journal] OR \"Cochrane Database Syst Rev\"[Journal] OR \"Ann Surg\"[Journal] OR \"JAMA Surg\"[Journal] OR \"Br J Surg\"[Journal] OR \"Intensive Care Med\"[Journal] OR \"Crit Care Med\"[Journal] OR \"Am J Respir Crit Care Med\"[Journal] OR \"Circulation\"[Journal] OR \"Eur Heart J\"[Journal] OR \"J Am Coll Cardiol\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "N Engl J Med",
+        "Lancet",
+        "JAMA",
+        "BMJ",
+        "Ann Intern Med",
+        "JAMA Intern Med",
+        "Cochrane Database Syst Rev",
+        "Ann Surg",
+        "JAMA Surg",
+        "Br J Surg",
+        "Intensive Care Med",
+        "Crit Care Med",
+        "Am J Respir Crit Care Med",
+        "Circulation",
+        "Eur Heart J",
+        "J Am Coll Cardiol"
+      ],
+      "started_at": "2026-09-24T05:12:26Z",
+      "hits": 0,
+      "total_hits": 0
+    },
+    {
+      "strand": "nominated",
+      "term": "(bone cement implantation syndrome) AND (\"Bone Joint J\"[Journal] OR \"Injury\"[Journal] OR \"J Arthroplasty\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "Bone Joint J",
+        "Injury",
+        "J Arthroplasty"
+      ],
+      "started_at": "2026-09-24T05:12:27Z",
+      "hits": 7,
+      "total_hits": 7
+    },
+    {
+      "strand": "guideline",
+      "term": "(((((bone cement implantation syndrome)) AND (\"Perioperative Care\"[MeSH Terms] OR \"perioperative\"[Title/Abstract] OR \"peri-operative\"[Title/Abstract] OR \"noncardiac surgery\"[Title/Abstract] OR \"non-cardiac surgery\"[Title/Abstract]) AND (\"Practice Guideline\"[Publication Type] OR \"Guideline\"[Publication Type] OR \"Consensus Development Conference\"[Publication Type]))) OR (((\"noncardiac surgery\"[Title] OR \"non-cardiac surgery\"[Title] OR \"perioperative\"[Title] OR \"peri-operative\"[Title]) AND (\"guideline\"[Title] OR \"guidelines\"[Title] OR \"consensus\"[Title] OR \"recommendations\"[Title]) AND ((bone cement implantation syndrome)))) OR ((((\"Practice Guideline\"[Publication Type] OR \"Guideline\"[Publication Type] OR \"Consensus Development Conference\"[Publication Type]) OR (\"guideline\"[Title] OR \"guidelines\"[Title] OR \"consensus\"[Title] OR \"recommendations\"[Title] OR \"practice advisory\"[Title] OR \"practice parameter\"[Title])) AND (\"bone cement implantation syndrome\"[Title/Abstract] OR \"cement implantation syndrome\"[Title/Abstract] OR \"cemented hemiarthroplasty\"[Title/Abstract]) AND (\"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"anaesthesiology\"[Title/Abstract] OR \"anesthesiology\"[Title/Abstract] OR \"perioperative\"[Title/Abstract] OR \"peri-operative\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"resuscitation\"[Title/Abstract] OR \"crisis\"[Title/Abstract])))) AND (\"last 25 years\"[PDat])",
+      "max": 50,
+      "journals": [],
+      "started_at": "2026-09-24T05:12:29Z",
+      "hits": 2,
+      "total_hits": 2
+    },
+    {
+      "strand": "tierA-wide",
+      "term": "(bone cement implantation syndrome) AND (\"Anaesthesia\"[Journal] OR \"Br J Anaesth\"[Journal] OR \"BJA Educ\"[Journal] OR \"Anesthesiology\"[Journal] OR \"Anesth Analg\"[Journal] OR \"Anaesth Intensive Care\"[Journal] OR \"Can J Anaesth\"[Journal] OR \"Eur J Anaesthesiol\"[Journal] OR \"J Clin Anesth\"[Journal] OR \"Reg Anesth Pain Med\"[Journal] OR \"Anaesth Crit Care Pain Med\"[Journal] OR \"Int J Obstet Anesth\"[Journal] OR \"Minerva Anestesiol\"[Journal] OR \"Best Pract Res Clin Anaesthesiol\"[Journal]) AND (\"last 25 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "Anaesthesia",
+        "Br J Anaesth",
+        "BJA Educ",
+        "Anesthesiology",
+        "Anesth Analg",
+        "Anaesth Intensive Care",
+        "Can J Anaesth",
+        "Eur J Anaesthesiol",
+        "J Clin Anesth",
+        "Reg Anesth Pain Med",
+        "Anaesth Crit Care Pain Med",
+        "Int J Obstet Anesth",
+        "Minerva Anestesiol",
+        "Best Pract Res Clin Anaesthesiol"
+      ],
+      "started_at": "2026-09-24T05:12:37Z",
+      "hits": 15,
+      "total_hits": 15
+    }
+  ],
+  "seed_pmids": [
+    "25866041",
+    "33289066"
+  ],
+  "results": [
+    {
+      "pmid": "33289066",
+      "title": "Guideline for the management of hip fractures 2020: Guideline by the Association of Anaesthetists.",
+      "journal": "Anaesthesia",
+      "year": "2021",
+      "first_author": "Griffiths R",
+      "doi": "10.1111/anae.15291",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Practice Guideline"
+      ],
+      "mesh_terms": [
+        "Anesthesia",
+        "COVID-19",
+        "Case Management",
+        "Hip Fractures",
+        "Humans",
+        "Pandemics",
+        "Quality Improvement"
+      ],
+      "abstract": "We convened a multidisciplinary Working Party on behalf of the Association of Anaesthetists to update the 2011 guidance on the peri-operative management of people with hip fracture. Importantly, these guidelines describe the core aims and principles of peri-operative management, recommending greater standardisation of anaesthetic practice as a component of multidisciplinary care. Although much of the 2011 guidance remains applicable to contemporary practice, new evidence and consensus inform the additional recommendations made in this document. Specific changes to the 2011 guidance relate to analgesia, medicolegal practice, risk assessment, bone cement implantation syndrome and regional review networks. Areas of controversy remain, and we discuss these in further detail, relating to the mode of anaesthesia, surgical delay, blood management and transfusion thresholds, echocardiography, anticoagulant and antiplatelet management and postoperative discharge destination. Finally, these guidelines provide links to supplemental online material that can be used at readers' institutions, key references and UK national guidance about the peri-operative care of people with hip and periprosthetic fractures during the COVID-19 pandemic.",
+      "abstract_snippet": "We convened a multidisciplinary Working Party on behalf of the Association of Anaesthetists to update the 2011 guidance on the peri-operative management of people with hip fracture. Importantly, these guidelines describe the core aims and principles of peri-operative management, recommending greater standardisation of anaesthetic practice as a component of multidisciplinary care. Although much of …",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33289066/",
+      "doi_url": "https://doi.org/10.1111/anae.15291",
+      "strands": [
+        "tierA",
+        "guideline",
+        "seed",
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:46Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 323,
+      "openalex_id": "https://openalex.org/W3108803350",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/anae.15291",
+        "landing_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/anae.15291",
+        "license": "cc-by-nc-nd",
+        "checked_at": "2026-09-24T05:09:54Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "37972480",
+      "title": "Peri-operative cardiac arrest: management and outcomes of patients analysed in the 7th National Audit Project of the Royal College of Anaesthetists.",
+      "journal": "Anaesthesia",
+      "year": "2024",
+      "first_author": "Armstrong RA",
+      "doi": "10.1111/anae.16157",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Infant, Newborn",
+        "Humans",
+        "Cardiopulmonary Resuscitation",
+        "Heart Arrest",
+        "Registries",
+        "Anesthetists",
+        "Pulmonary Embolism"
+      ],
+      "abstract": "The 7th National Audit Project of the Royal College of Anaesthetists studied peri-operative cardiac arrest in the UK, a topic of importance to patients, anaesthetists and surgeons. We report the results of the 12-month registry phase, from 16 June 2021 to 15 June 2022, focusing on management and outcomes. Among 881 cases of peri-operative cardiac arrest, the initial rhythm was non-shockable in 723 (82%) cases, most commonly pulseless electrical activity. There were 665 (75%) patients who survived the initial event and 384 (52%) who survived to hospital discharge. A favourable functional outcome (based on modified Rankin Scale score) was reported for 249 (88%) survivors. Outcomes varied according to arrest rhythm. The highest rates of survival were seen for bradycardic cardiac arrests with 111 (86%) patients surviving the initial event and 77 (60%) patients surviving the hospital episode. The lowest survival rates were seen for patients with pulseless electrical activity, with 312 (68%) surviving the initial episode and 156 (34%) surviving to hospital discharge. Survival to hospital discharge was worse in patients at the extremes of age with 76 (40%) patients aged > 75 y and 9 (45%) neonates surviving. Hospital survival was also associated with surgical priority, with 175 (88%) elective patients and 176 (37%) non-elective patients surviving to discharge. Outcomes varied with the cause of cardiac arrest, with lower initial survival rates for pulmonary embolism (5, 31%) and bone cement implantation syndrome (9, 45%), and hospital survival of < 25% for pulmonary embolism (0), septic shock (13, 24%) and significant hyperkalaemia (1, 20%). Overall care was rated good in 464 (53%) cases, and 18 (2%) cases had overall care rated as poor. Poor care elements were present in a further 245 (28%) cases. Care before cardiac arrest was the phase most frequently rated as poor (92, 11%) with elements of poor care identified in another 186 (21%) cases. These results describe the management and outcomes of peri-operative cardiac arrest in UK practice for the first time.",
+      "abstract_snippet": "The 7th National Audit Project of the Royal College of Anaesthetists studied peri-operative cardiac arrest in the UK, a topic of importance to patients, anaesthetists and surgeons. We report the results of the 12-month registry phase, from 16 June 2021 to 15 June 2022, focusing on management and outcomes. Among 881 cases of peri-operative cardiac arrest, the initial rhythm was non-shockable in 723…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37972480/",
+      "doi_url": "https://doi.org/10.1111/anae.16157",
+      "strands": [
+        "tierA",
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:46Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 46,
+      "openalex_id": "https://openalex.org/W4388768892",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/anae.16157",
+        "landing_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/anae.16157",
+        "license": "cc-by-nc-nd",
+        "checked_at": "2026-09-24T05:09:56Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "33249907",
+      "title": "Factors associated with delirium and cognitive decline following hip fracture surgery.",
+      "journal": "Bone Joint J",
+      "year": "2020",
+      "first_author": "Uzoigwe CE",
+      "doi": "10.1302/0301-620X.102B12.BJJ-2019-1537.R3",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Aged",
+        "Aged, 80 and over",
+        "Arthroplasty, Replacement, Hip",
+        "Cognitive Dysfunction",
+        "Delirium",
+        "Female",
+        "Fracture Fixation, Internal",
+        "Hip Fractures",
+        "Humans",
+        "Male",
+        "Middle Aged",
+        "Risk Assessment",
+        "Risk Factors"
+      ],
+      "abstract": "AIMS: Postoperative delirium (POD) and postoperative cognitive decline (POCD) are common surgical complications. In the UK, the Best Practice Tariff incentivizes the screening of delirium in patients with hip fracture. Further, a National Hip Fracture Database (NHFD) performance indicator is the reduction in the incidence of POD. To aid in its recognition, we sought to determine factors associated with POD and POCD in patients with hip fractures. METHODS: We interrogated the NHFD data on patients presenting with hip fractures to our institution from 2016 to 2018. POD was determined using the 4AT score, as recommended by the NHFD and UK Department of Health. POCD was defined as a decline in Abbreviated Mental Test Score (AMTS) of two or greater. Using logistic regression, we adjusted for covariates to identify factors associated with POD and POCD. RESULTS: Of the 1,224 patients presenting in the study period, 1,023 had complete datasets for final analysis. POD was observed in 242 patients (25%). On multivariate analysis only preoperative AMTS and American Society of Anesthesiologists grade (ASA) were independent predictors of POD. Every point increase in AMTS was associated with a fall in the odds of POD by a factor of 0.60 (95% confidence interval (CI) 0.56 to 0.63, p < 0.001). Every grade increase in ASA led to a 1.7-fold increase in the odds of POD (95% CI 1.13 to 2.50, p = 0.009). A preoperative AMTS of less than 8 was strongly predictive of POD with area under the receiver operating characteristic of 0.86 (95% CI 0.84 to 0.89). Only ASA was predictive of POCD-every grade increase in ASA led to a 2.6-fold increase in the odds of POCD (95% CI 1.7 to 4.0, p < 0.001). CONCLUSION: POD and POCD are common in the hip fracture patients. Preoperative AMTS and ASA are strong predictors of POD, and ASA predictive of POCD. This may aid in the earlier identification of those most at risk and suited for the patient consent and decision-making process. Cite this article: Bone Joint J 2020;102-B(12):1675-1681.",
+      "abstract_snippet": "AIMS: Postoperative delirium (POD) and postoperative cognitive decline (POCD) are common surgical complications. In the UK, the Best Practice Tariff incentivizes the screening of delirium in patients with hip fracture. Further, a National Hip Fracture Database (NHFD) performance indicator is the reduction in the incidence of POD. To aid in its recognition, we sought to determine factors associated…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33249907/",
+      "doi_url": "https://doi.org/10.1302/0301-620X.102B12.BJJ-2019-1537.R3",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:50Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 47,
+      "openalex_id": "https://openalex.org/W3110288967",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:09:57Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "British Editorial Society of Bone & Joint Surgery",
+        "doi_prefix": "10.1302",
+        "source": "crossref-cache"
+      }
+    },
+    {
+      "pmid": "32943317",
+      "title": "Perioperative Mortality After Cemented or Uncemented Hemiarthroplasty for Displaced Femoral Neck Fractures-A Systematic Review and Meta-analysis.",
+      "journal": "J Arthroplasty",
+      "year": "2021",
+      "first_author": "Fenelon C",
+      "doi": "10.1016/j.arth.2020.08.042",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "mesh_terms": [
+        "Arthroplasty, Replacement, Hip",
+        "Bone Cements",
+        "Femoral Neck Fractures",
+        "Hemiarthroplasty",
+        "Humans",
+        "Reoperation",
+        "Treatment Outcome"
+      ],
+      "abstract": "BACKGROUND: Debate surrounds the use of cemented or uncemented prostheses for the treatment of displaced femoral neck fractures (FNF). Many guidelines recommend the use of the cemented hemiarthroplasty (CHA). Proponents of CHA point out the increased re-operation rate while proponents of uncemented hemiarthroplasty (HA) highlight the increased mortality rate in the perioperative period. The aim of this study was to systematically review the literature to evaluate perioperative mortality after HA for displaced FNFs. METHODS: A systematic review and meta-analysis was performed of MEDLINE, Cochrane Library, and Embase databases evaluating perioperative mortality after HA for displaced FNFs. Randomized control trials and observational studies were included comparing current-generation stem designs. A meta-analysis was performed on studies that directly compared the different modes of fixation. RESULTS: Twenty-two studies were included (seven randomized control trials and 15 observational studies), with a total of 183,167 HAs for treatment of a displaced FNF. Fourteen studies were included in the meta-analysis. There was a higher cumulative odds of death within the first 48 hours in those with CHA compared with uncemented HA (OR: 1.64; 95% CI: 1.35, 2.00; P ≤ .01). No difference was found in mortality at 7 days, 30 days, and one year. CONCLUSION: CHA is associated with an increased mortality rate within the first two days of surgery with no difference at 7 days, 30 days, and one year. Surgeons should consider tailoring their stem choice based on the physiological status of the patient when planning HA for FNFs. Techniques to reduce the risk of bone cement implantation syndrome should be used.",
+      "abstract_snippet": "BACKGROUND: Debate surrounds the use of cemented or uncemented prostheses for the treatment of displaced femoral neck fractures (FNF). Many guidelines recommend the use of the cemented hemiarthroplasty (CHA). Proponents of CHA point out the increased re-operation rate while proponents of uncemented hemiarthroplasty (HA) highlight the increased mortality rate in the perioperative period. The aim of…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32943317/",
+      "doi_url": "https://doi.org/10.1016/j.arth.2020.08.042",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:50Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 42,
+      "openalex_id": "https://openalex.org/W3081176872",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:09:59Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "42134642",
+      "title": "Incidence of Bone Cement Implantation Syndrome Is Not Associated With Cement in a Modern Series of Patients Treated With Arthroplasty for Femoral Neck Fracture.",
+      "journal": "J Arthroplasty",
+      "year": "2026",
+      "first_author": "Engh CA",
+      "doi": "10.1016/j.arth.2026.05.009",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Femoral Neck Fractures",
+        "Bone Cements",
+        "Female",
+        "Arthroplasty, Replacement, Hip",
+        "Retrospective Studies",
+        "Aged",
+        "Male",
+        "Incidence",
+        "Middle Aged",
+        "Aged, 80 and over",
+        "Hypotension",
+        "Hemiarthroplasty",
+        "Syndrome",
+        "Cementation",
+        "Proximal Femoral Fractures"
+      ],
+      "abstract": "BACKGROUND: Bone cement implantation syndrome (BCIS) has been characterized by hypotension and/or hypoxia during cementation of a prosthesis; however, the casual link between cement and the pathophysiology of BCIS is unclear. This study aimed to determine if there is an association between cement and the incidence of BCIS by comparing cemented versus noncemented hip arthroplasties in a modern series of patients who had a femoral neck fracture. METHODS: A single-institution multisurgeon retrospective review of 428 patients who underwent either hemiarthroplasty (HA) or total hip arthroplasty (THA) for acute femoral neck fracture between May 2017 and December 2024 was performed. Data including American Society of Anesthesiologists classification, comorbidities, type of anesthesia, operative time, and use of cement for fixation were recorded. Intraoperative anesthesia records were manually reviewed for hypoxia and hypotension, and the grade of BCIS was calculated where applicable. Data were then analyzed using multivariate logistic regressions, analyses of variances, t-tests, and Chi-square analyses. Of the 428 patients, 301 (70%) had a cemented arthroplasty (211 HAs and 90 THAs), whereas the remaining 127 (30%) had cementless implants (18 HAs and 109 THAs). Of the patients who met the BCIS criteria, 219 (51%) were grade I and 83 (19%) were grade II. RESULTS: There were no patients who were grade III (cardiovascular collapse requiring cardiopulmonary resuscitation). Of the patients who met the BCIS criteria, there was no statistical association with cemented versus cementless fixation. In the multivariate analyses, only the type of anesthesia (spinal versus general) was associated with BCIS grade I or II (odds ratio = 2.37 [95% confidence interval: 1.55 to 3.61], P < 0.001). There were no other recorded variables that reached statistical significance. CONCLUSIONS: In this modern series of patients undergoing arthroplasty for femoral neck fracture, no association was found between intraoperative BCIS and the use of cement fixation. Prior assumptions regarding BCIS may need to be reconsidered given contemporary surgical and anesthetic techniques.",
+      "abstract_snippet": "BACKGROUND: Bone cement implantation syndrome (BCIS) has been characterized by hypotension and/or hypoxia during cementation of a prosthesis; however, the casual link between cement and the pathophysiology of BCIS is unclear. This study aimed to determine if there is an association between cement and the incidence of BCIS by comparing cemented versus noncemented hip arthroplasties in a modern seri…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42134642/",
+      "doi_url": "https://doi.org/10.1016/j.arth.2026.05.009",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:50Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W7161127322",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:10:01Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "31870579",
+      "title": "On-Table and Short-Term Mortality: A Single-Institution Experience With Cementing All Hip Arthroplasties for Neck of Femur Fractures.",
+      "journal": "J Arthroplasty",
+      "year": "2020",
+      "first_author": "Tan KG",
+      "doi": "10.1016/j.arth.2019.11.027",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Aged",
+        "Arthroplasty, Replacement, Hip",
+        "Bone Cements",
+        "Femoral Neck Fractures",
+        "Femur",
+        "Hemiarthroplasty",
+        "Hip Prosthesis",
+        "Humans",
+        "Retrospective Studies",
+        "Treatment Outcome"
+      ],
+      "abstract": "BACKGROUND: To review on-table, day 0, day 1, day 7, and day 30 mortality after hemiarthroplasty or total hip arthroplasty (THA) using cemented femoral stems for femoral neck fractures in order to evaluate risk factors for perioperative and short-term mortality. METHODS: The medical records of 751 consecutive cases with neck of femur fractures who underwent hemiarthroplasty (n = 602) or THA (n = 149) with cemented stems between January 2011 and December 2016 were retrospectively reviewed from a prospectively gathered database. The primary outcome measures were on-table, day 0, day 1, day 7, and day 30 mortality. Univariate and multivariate analyses were performed in order to identify various contributing patient and surgical variables. RESULTS: There were 2 on-table deaths (0.27%): one patient had a cardiorespiratory arrest at the time of inserting the femoral stem and the other had a cardiorespiratory arrest at the end of wound closure some 20 minutes after cementing. There were 3 further day 0 deaths meaning the day 0 mortality rate was 0.67% (5/751). All 5 patients were older than 80 years and had an American Society of Anesthesiologists grade 3 or more. The 1-day, 7-day, and 30-day mortality rates were 0.93% (7 patients), 2.7% (20 patients), and 6.8% (51 patients), respectively. There is significantly higher 30-day mortality risk associated with increasing American Society of Anesthesiologists grade (P < .001) when adjusted for age, gender, and type of surgery (hemiarthroplasty compared with THA). CONCLUSION: In our neck of femur fracture patients who were operated with cemented stems, 7-day and 30-day mortality rates were 2.7% and 6.8%, respectively. Cemented stems should be used with caution in elderly hip fracture patients with multiple comorbidities who are at high risk of perioperative mortality.",
+      "abstract_snippet": "BACKGROUND: To review on-table, day 0, day 1, day 7, and day 30 mortality after hemiarthroplasty or total hip arthroplasty (THA) using cemented femoral stems for femoral neck fractures in order to evaluate risk factors for perioperative and short-term mortality. METHODS: The medical records of 751 consecutive cases with neck of femur fractures who underwent hemiarthroplasty (n = 602) or THA (n = 1…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31870579/",
+      "doi_url": "https://doi.org/10.1016/j.arth.2019.11.027",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:50Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 17,
+      "openalex_id": "https://openalex.org/W2989866652",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "http://www.arthroplastyjournal.org/article/S088354031931099X/pdf",
+        "landing_url": "http://www.arthroplastyjournal.org/article/S088354031931099X/pdf",
+        "license": "",
+        "checked_at": "2026-09-24T05:10:03Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "39884480",
+      "title": "Is Bone Cement Implantation Syndrome Actually Caused by Cement? A Systematic Review of the Literature Using the Bradford-Hill Criteria.",
+      "journal": "J Arthroplasty",
+      "year": "2025",
+      "first_author": "Barakat N",
+      "doi": "10.1016/j.arth.2025.01.039",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Bone Cements",
+        "Arthroplasty, Replacement, Hip",
+        "Hypotension",
+        "Syndrome",
+        "Hypoxia"
+      ],
+      "abstract": "BACKGROUND: Debate surrounding the use of cemented femoral components in hip arthroplasty persists. A proposed risk of cement fixation is bone cement implantation syndrome (BCIS), a phenomenon characterized by intraoperative hypotension, hypoxia, and/or cardiovascular collapse. The purpose of this study was to analyze the literature to determine if enough evidence exists to support a causal relationship between cement and BCIS. METHODS: A systematic review of articles on BCIS published from 2010 to 2023 was performed. Using the Bradford-Hill criteria, a set of nine epidemiological principles were developed to evaluate the relationship between exposure and outcome, and two reviewers independently reviewed the articles and determined the level of support for each criterion and the overall cement-BCIS relationship. RESULTS: Based on 52 eligible articles, there was little to no support for five criteria: strength of association, specificity, dose-response relationship, coherence, and experiment. There was moderate support for temporality and plausibility and strong support for consistency and analogy. Although intraoperative hypotension, hypoxia, and/or cardiovascular collapse may manifest during cemented surgeries, their occurrence is not exclusive to cement utilization and can be attributed to multiple other potential causes. Furthermore, the diagnosis and timeline of BCIS are highly ambiguous, and the clinical relevance of nonfatal BCIS is unclear. CONCLUSIONS: There appears to be insufficient evidence to conclusively establish a causal link between cement and BCIS. Orthopaedic surgeons and anesthesiologists should exercise caution when attributing intraoperative complications solely to cement usage and consider alternative explanations. The term \"BCIS' itself may be a misnomer, as this phenomenon may occur in the absence of cement. Until there is stronger evidence to establish a causal link between cement use and BCIS, avoidance of BCIS does not appear to be a strong argument against cementation.",
+      "abstract_snippet": "BACKGROUND: Debate surrounding the use of cemented femoral components in hip arthroplasty persists. A proposed risk of cement fixation is bone cement implantation syndrome (BCIS), a phenomenon characterized by intraoperative hypotension, hypoxia, and/or cardiovascular collapse. The purpose of this study was to analyze the literature to determine if enough evidence exists to support a causal relati…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39884480/",
+      "doi_url": "https://doi.org/10.1016/j.arth.2025.01.039",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:50Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 13,
+      "openalex_id": "https://openalex.org/W4406893209",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:10:05Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "25866041",
+      "title": "Safety guideline: reducing the risk from cemented hemiarthroplasty for hip fracture 2015: Association of Anaesthetists of Great Britain and Ireland British Orthopaedic Association British Geriatric Society.",
+      "journal": "Anaesthesia",
+      "year": "2015",
+      "first_author": "Membership of Working Party",
+      "doi": "10.1111/anae.13036",
+      "pmcid": "PMC6681143",
+      "publication_types": [
+        "Guideline",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Arthroplasty",
+        "Bone Cements",
+        "Consensus",
+        "Humans",
+        "Ireland",
+        "Patient Safety",
+        "Perioperative Care",
+        "Syndrome",
+        "United Kingdom"
+      ],
+      "abstract": "Concise guidelines are presented for the preparation and conduct of anaesthesia and surgery in patients undergoing cemented hemiarthroplasty for hip fracture. The Working Party specifically considered recent publications highlighting complications occurring during the peri-operative period. The advice presented is based on previously published advice and clinical studies.",
+      "abstract_snippet": "Concise guidelines are presented for the preparation and conduct of anaesthesia and surgery in patients undergoing cemented hemiarthroplasty for hip fracture. The Working Party specifically considered recent publications highlighting complications occurring during the peri-operative period. The advice presented is based on previously published advice and clinical studies.",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25866041/",
+      "doi_url": "https://doi.org/10.1111/anae.13036",
+      "strands": [
+        "guideline",
+        "seed"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:09:52Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 100,
+      "openalex_id": "https://openalex.org/W2156316968",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/anae.13036",
+        "landing_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/anae.13036",
+        "license": "cc-by-nc-nd",
+        "checked_at": "2026-09-24T05:10:07Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "40634186",
+      "title": "Bone cement implantation syndrome: a scoping review.",
+      "journal": "Br J Anaesth",
+      "year": "2025",
+      "first_author": "Brokke KE",
+      "doi": "10.1016/j.bja.2025.05.041",
+      "pmcid": "PMC12674061",
+      "publication_types": [
+        "Journal Article",
+        "Scoping Review"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Bone Cements",
+        "Syndrome",
+        "Risk Factors",
+        "Arthroplasty, Replacement, Hip",
+        "Postoperative Complications"
+      ],
+      "abstract": "BACKGROUND: Bone cement implantation syndrome comprises the occurrence of hypoxaemia, hypotension, unexpected loss of consciousness, or cardiac arrest occurring around the time of cementation, prosthesis insertion, or reduction of the joint in arthroplasty. As the yearly number of arthroplasties will increase, the number of complications including bone cement implantation syndrome is also expected to increase. Therefore, a good understanding of this syndrome is important. This scoping review aims to provide a comprehensive overview of the current knowledge of bone cement implantation syndrome. METHODS: This scoping review was conducted based on the PRISMA-ScR Checklist. A literature search was done in PubMed, Cochrane, and Embase. A total of 85 studies were included in the study. RESULTS: The incidence of bone cement implantation syndrome during cemented hip or knee arthroplasty varied from 15.4% to 46.7% and 27.5% to 70.7%, respectively. The incidence in shoulder arthroplasty was 16.2%. In uncemented hip arthroplasty, the incidence ranged from 0.0% to 21.8%. Risk factors identified for bone cement implantation syndrome included advanced age, ASA physical status 3 or 4, and primary lung cancer or lung metastasis. CONCLUSIONS: Bone cement implantation syndrome is a potentially severe complication that can occur during both cemented and uncemented arthroplasty. Moreover, the occurrence of bone cement implantation syndrome is not dependent on the use of cement. However, the severity does seem to have an association with the fixation method.",
+      "abstract_snippet": "BACKGROUND: Bone cement implantation syndrome comprises the occurrence of hypoxaemia, hypotension, unexpected loss of consciousness, or cardiac arrest occurring around the time of cementation, prosthesis insertion, or reduction of the joint in arthroplasty. As the yearly number of arthroplasties will increase, the number of complications including bone cement implantation syndrome is also expected…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40634186/",
+      "doi_url": "https://doi.org/10.1016/j.bja.2025.05.041",
+      "strands": [
+        "tierA",
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:26Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 11,
+      "openalex_id": "https://openalex.org/W4412108315",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "pdf_url": "https://www.bjanaesthesia.org/article/S0007-0912(25)00360-5/pdf",
+        "landing_url": "https://www.bjanaesthesia.org/article/S0007-0912(25)00360-5/pdf",
+        "license": "cc-by",
+        "checked_at": "2026-09-24T05:12:33Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "31563398",
+      "title": "Cemented Proximal Femoral Replacement for the Management of Non-Neoplastic Conditions: A Versatile Implant but Not Without Its Risks.",
+      "journal": "J Arthroplasty",
+      "year": "2020",
+      "first_author": "Fenelon C",
+      "doi": "10.1016/j.arth.2019.09.010",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "mesh_terms": [
+        "Aged",
+        "Arthroplasty, Replacement, Hip",
+        "Female",
+        "Femur",
+        "Hip Prosthesis",
+        "Humans",
+        "Male",
+        "Periprosthetic Fractures",
+        "Prosthesis Failure",
+        "Reoperation",
+        "Retrospective Studies"
+      ],
+      "abstract": "BACKGROUND: The demand for revision arthroplasty continues to grow. Proximal femoral bone loss poses a significant challenge to surgeons and proximal femoral replacements (PFRs) are one option to address this problem. The aim of our study is to assess the reoperation, complication, and mortality rates following PFR for treatment of non-neoplastic conditions. METHODS: A retrospective observational study was conducted of a consecutive group of patients treated with a PFR for non-neoplastic conditions between 2010 and 2018. Mortality was confirmed using the Irish national death events publication service. RESULTS: Over the 8-year study period, 79 PFRs in 78 patients were performed. Mean age of patients was 78.3 years (standard deviation 11.9), of which 37.2% were male. Periprosthetic fracture was the most common indication for PFR (63.3%). The 30-day mortality rate was 7.6% (6 patients), of which bone cement implantation syndrome occurred in 4 patients. One-year mortality was 12.7%. Complications occurred in 22.8%. CONCLUSION: A cemented PFR is a versatile prosthesis in the armamentarium of a revision arthroplasty surgeon that allows immediate full weight-bearing. However, it may appropriately be considered a last resort procedure that poses specific risks that must be explained to patients and family. We present the short-term outcomes on one of the largest series of PFR to date.",
+      "abstract_snippet": "BACKGROUND: The demand for revision arthroplasty continues to grow. Proximal femoral bone loss poses a significant challenge to surgeons and proximal femoral replacements (PFRs) are one option to address this problem. The aim of our study is to assess the reoperation, complication, and mortality rates following PFR for treatment of non-neoplastic conditions. METHODS: A retrospective observational …",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31563398/",
+      "doi_url": "https://doi.org/10.1016/j.arth.2019.09.010",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:29Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 19,
+      "openalex_id": "https://openalex.org/W2972404000",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:34Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "42297121",
+      "title": "A Contemporary Comparison of Modern Cementless to Cemented Femoral Stems for the Treatment of Femoral Neck Fractures.",
+      "journal": "J Arthroplasty",
+      "year": "2026",
+      "first_author": "Chen XT",
+      "doi": "10.1016/j.arth.2026.06.005",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [],
+      "abstract": "BACKGROUND: Cemented femoral fixation is considered the gold standard in hip arthroplasty for femoral neck fractures (FNFs), given lower periprosthetic fracture risk than cementless fixation. However, one major concern with cementation is bone-cement implantation syndrome (BCIS), a phenomenon involving cardiopulmonary distress attributed to cement pressurization. This study compared outcomes based on fixation method and stem design and evaluated the utilization of cemented versus cementless fixation following FNF. METHODS: A retrospective review identified 2,829 patients who underwent total hip arthroplasty or hemiarthroplasty for FNF between December 2017 and January 2024 within a multi-institutional hospital enterprise. Cementless fixation was performed in 598 patients (21%), who were younger (75 versus 83 years; P < 0.001) and more likely men (66 versus 56%; P < 0.001) than those who received cemented fixation. Patients were propensity-matched for age, sex, body mass index, and comorbidities to compare fixation type and stem design. Following propensity matching, 346 matched pairs were analyzed. Outcomes including BCIS, periprosthetic fracture, and mortality were compared using Fisher's exact tests and a conditional logistic regression model. RESULTS: Cemented fixation was associated with fewer periprosthetic fractures (4 versus 7%; P < 0.04) but more Grade 1 BCIS (43 versus 32%; P < 0.01). A separate propensity match was performed comparing collared cemented stems to metaphyseal filling and collared cementless implants, resulting in 213 matched pairs. There were no differences in BCIS (P < 0.56), periprosthetic fracture (3 versus 2%; P < 0.75), mortality (all P > 0.05), deep vein thrombosis, or surgical site infection between cohorts. CONCLUSIONS: Vital sign abnormalities consistent with BCIS, observed in both fixation cohorts, were primarily low-grade and clinically inconsequential. Surgeons should remain vigilant for the development of BCIS, but results from this study suggest that fears over morbidity and mortality due to cementation should not discourage the usage of cemented femoral fixation.",
+      "abstract_snippet": "BACKGROUND: Cemented femoral fixation is considered the gold standard in hip arthroplasty for femoral neck fractures (FNFs), given lower periprosthetic fracture risk than cementless fixation. However, one major concern with cementation is bone-cement implantation syndrome (BCIS), a phenomenon involving cardiopulmonary distress attributed to cement pressurization. This study compared outcomes based…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42297121/",
+      "doi_url": "https://doi.org/10.1016/j.arth.2026.06.005",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:29Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W7164827543",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:36Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "19059919",
+      "title": "Bone cement implantation syndrome.",
+      "journal": "Br J Anaesth",
+      "year": "2009",
+      "first_author": "Donaldson AJ",
+      "doi": "10.1093/bja/aen328",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Arthroplasty, Replacement, Hip",
+        "Bone Cements",
+        "Cementation",
+        "Embolism",
+        "Humans",
+        "Hypotension",
+        "Hypoxia",
+        "Intraoperative Complications",
+        "Risk Factors",
+        "Syndrome"
+      ],
+      "abstract": "Bone cement implantation syndrome (BCIS) is poorly understood. It is an important cause of intraoperative mortality and morbidity in patients undergoing cemented hip arthroplasty and may also be seen in the postoperative period in a milder form causing hypoxia and confusion. Hip arthroplasty is becoming more common in an ageing population. The older patient may have co-existing pathologies which can increase the likelihood of developing BCIS. This article reviews the definition, incidence, clinical features, risk factors, aetiology, pathophysiology, risk reduction, and management of BCIS. It is possible to identify high risk groups of patients in which avoidable morbidity and mortality may be minimized by surgical selection for uncemented arthroplasty. Invasive anaesthetic monitoring should be considered during cemented arthroplasty in high risk patients.",
+      "abstract_snippet": "Bone cement implantation syndrome (BCIS) is poorly understood. It is an important cause of intraoperative mortality and morbidity in patients undergoing cemented hip arthroplasty and may also be seen in the postoperative period in a milder form causing hypoxia and confusion. Hip arthroplasty is becoming more common in an ageing population. The older patient may have co-existing pathologies which c…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/19059919/",
+      "doi_url": "https://doi.org/10.1093/bja/aen328",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 551,
+      "openalex_id": "https://openalex.org/W2150404291",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1093/bja/aen328",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:43Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "11949656",
+      "title": "Cement implantation syndrome.",
+      "journal": "Anaesthesia",
+      "year": "2002",
+      "first_author": "Jenkins K",
+      "doi": "10.1046/j.1365-2044.2002.2575_20.x",
+      "pmcid": "",
+      "publication_types": [
+        "Case Reports",
+        "Comment",
+        "Letter"
+      ],
+      "mesh_terms": [
+        "Aged",
+        "Arthroplasty, Replacement, Hip",
+        "Bone Cements",
+        "Embolism, Fat",
+        "Female",
+        "Heart Arrest",
+        "Humans",
+        "Hypotension",
+        "Syndrome"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/11949656/",
+      "doi_url": "https://doi.org/10.1046/j.1365-2044.2002.2575_20.x",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 13,
+      "openalex_id": "https://openalex.org/W1969171701",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:45Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1046",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "26269478",
+      "title": "Bone cement implantation syndrome--responses to queries.",
+      "journal": "Br J Anaesth",
+      "year": "2015",
+      "first_author": "Ricksten SE",
+      "doi": "10.1093/bja/aev281",
+      "pmcid": "",
+      "publication_types": [
+        "Letter",
+        "Comment"
+      ],
+      "mesh_terms": [
+        "Arthroplasty",
+        "Bone Cements",
+        "Female",
+        "Femoral Neck Fractures",
+        "Humans",
+        "Male",
+        "Syndrome"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26269478/",
+      "doi_url": "https://doi.org/10.1093/bja/aev281",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W1817151314",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "https://www.bjanaesthesia.org/article/S0007-0912(17)31172-8/pdf",
+        "landing_url": "https://www.bjanaesthesia.org/article/S0007-0912(17)31172-8/pdf",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:46Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "27185726",
+      "title": "Bone cement implantation syndrome: a delayed postoperative presentation.",
+      "journal": "J Clin Anesth",
+      "year": "2016",
+      "first_author": "Singh V",
+      "doi": "10.1016/j.jclinane.2016.01.041",
+      "pmcid": "",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Adrenergic alpha-Agonists",
+        "Aged, 80 and over",
+        "Arthroplasty, Replacement, Hip",
+        "Bone Cements",
+        "Diagnosis, Differential",
+        "Epinephrine",
+        "Female",
+        "Humans",
+        "Hypotension",
+        "Norepinephrine",
+        "Postoperative Complications",
+        "Syndrome",
+        "Vasopressins",
+        "Ventricular Outflow Obstruction"
+      ],
+      "abstract": "Bone cement implantation syndrome (BCIS) is a well-known entity but is poorly understood and rarely reported. It is an important cause of perioperative morbidity and mortality in the patient undergoing cemented hip arthroplasty. BCIS is characterized by hypotension, hypoxia, cardiac arrhythmias, and increased pulmonary vascular resistance and can lead to eventual cardiac arrest if not managed properly. We hereby report a case of delayed presentation of BCIS following cemented right hip arthroplasty.",
+      "abstract_snippet": "Bone cement implantation syndrome (BCIS) is a well-known entity but is poorly understood and rarely reported. It is an important cause of perioperative morbidity and mortality in the patient undergoing cemented hip arthroplasty. BCIS is characterized by hypotension, hypoxia, cardiac arrhythmias, and increased pulmonary vascular resistance and can lead to eventual cardiac arrest if not managed prop…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27185726/",
+      "doi_url": "https://doi.org/10.1016/j.jclinane.2016.01.041",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 44,
+      "openalex_id": "https://openalex.org/W2340431369",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:48Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "12105410",
+      "title": "[Hemodynamic and respiratory changes during hip and knee arthroplasty. An echocardiographic study].",
+      "journal": "Minerva Anestesiol",
+      "year": "2002",
+      "first_author": "Dambrosio M",
+      "doi": "",
+      "pmcid": "",
+      "publication_types": [
+        "Clinical Trial",
+        "English Abstract",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Aged",
+        "Arthroplasty, Replacement, Hip",
+        "Arthroplasty, Replacement, Knee",
+        "Bone Cements",
+        "Echocardiography",
+        "Female",
+        "Hemodynamics",
+        "Humans",
+        "Male",
+        "Methylmethacrylate",
+        "Middle Aged",
+        "Monitoring, Intraoperative",
+        "Prospective Studies",
+        "Respiratory Mechanics"
+      ],
+      "abstract": "BACKGROUND: The \"bone cement implantation syndrome\" is a rare but severe complication observed especially during the insertion of cemented prostheses in hip and knee replacement surgery. Several mechanisms are involved: effects of methylmethacrilate, embolism of fat, air and bone marrow, and release of tissue thromboplastin during acetabular and femoral reaming. Aim of this study was to detect embolic events, right heart impairment, hemodynamic and respiratory changes during hip and knee replacement surgery. DESIGN: Prospective study, between February-May 2001. ENVIRONMENT: Orthopedic Operative room. PATIENTS: Twenty-one patients who underwent total hip or knee arthroplasty under general anesthesia. Patients were divided in methylmethacrylate cemented prostheses groups (CEM, n=10) and totally uncemented prostheses (NON CEM, n=11). DATA COLLECTION: Standard anesthesia monitoring and omniplane TEE were performed. TEE probe was positioned in order to obtain \"inflow-outflow\" views of right heart. Measurements were obtained after anesthesia induction (T1), during femoral realing (T2) at prostheses insertion (T3), and at the end of surgery (T4). RESULTS: Hemodynamic and respiratory parameters measured in different phases of surgical procedures were not different within groups and between groups. Fourtheen patients had TEE evidence of emboli, and the phenomenon was more evident in CEM group (Z= -347; p<0.001). During prostheses insertion, a slight, not significant increase in right ventricular dimensions was observed in both groups, without any right ventricular wall kinetic abnormality. No difference was observed between groups. No adverse cardiac or cerebrovascular events in intra- and postoperatory period were observed. CONCLUSIONS: In normal patients total hip or knee arthroplasty is associated with embolic phenomena, without any significant change in systemic and right heart hemodynamics. Insertion of cemented prostheses does not modify hemodynamic profile. It remains to be elucidated if the occurrence of emboli has a critical role in patients with cardiorespiratory disease.",
+      "abstract_snippet": "BACKGROUND: The \"bone cement implantation syndrome\" is a rare but severe complication observed especially during the insertion of cemented prostheses in hip and knee replacement surgery. Several mechanisms are involved: effects of methylmethacrilate, embolism of fat, air and bone marrow, and release of tissue thromboplastin during acetabular and femoral reaming. Aim of this study was to detect emb…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/12105410/",
+      "doi_url": "",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "oa": {
+        "is_oa": null,
+        "oa_status": "",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "",
+        "source": ""
+      },
+      "publisher": {
+        "name": "",
+        "doi_prefix": "",
+        "source": "journal-map"
+      }
+    },
+    {
+      "pmid": "25031262",
+      "title": "Bone cement implantation syndrome in cemented hemiarthroplasty for femoral neck fracture: incidence, risk factors, and effect on outcome.",
+      "journal": "Br J Anaesth",
+      "year": "2014",
+      "first_author": "Olsen F",
+      "doi": "10.1093/bja/aeu226",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Aged",
+        "Aged, 80 and over",
+        "Arthroplasty",
+        "Bone Cements",
+        "Female",
+        "Femoral Neck Fractures",
+        "Humans",
+        "Incidence",
+        "Kaplan-Meier Estimate",
+        "Male",
+        "Middle Aged",
+        "Orthopedic Procedures",
+        "Risk Factors",
+        "Survival Analysis",
+        "Syndrome",
+        "Treatment Outcome"
+      ],
+      "abstract": "BACKGROUND: Bone cement implantation syndrome (BCIS) is characterized by hypoxia, hypotension, and loss of consciousness occurring around the time of bone cementation. Using a recently proposed severity classification of BCIS, we estimated the incidence of and risk factors for BCIS and its impact on mortality in cemented hemiarthroplasty for femoral neck fractures. METHODS: In this retrospective study, 1016 patients undergoing cemented hemiarthroplasty were included. Medical history and medication were obtained from medical records. Anaesthesia charts for all patients were reviewed for mean arterial pressure, arterial oxygen saturation, and heart rate before, during, and after cementation. Each patient was classified as having no BCIS (grade 0) or BCIS grade 1, 2, or 3, depending on the degree of hypotension, arterial desaturation, or loss of consciousness around cementation. RESULTS: The incidence of BCIS grade 1, 2, and 3 were 21%, 5.1%, and 1.7%, respectively. Early mortality in BCIS grade 1 (9.3%) did not differ significantly from BCIS grade 0 (5.2%), while early mortality in BCIS grade 2 (35%) and grade 3 (88%) were significantly higher when compared with grades 0 and 1. Early mortality was also higher in BCIS grade 3 when compared with grade 2. Independent predictors for severe BCIS were: ASA grade III-IV, chronic obstructive pulmonary disease, and medication with diuretics or warfarin. Severe BCIS was associated with 16-fold increase in mortality. CONCLUSIONS: BCIS is a commonly occurring phenomenon in cemented hemiarthroplasty and severe BCIS has a huge impact on early and late mortality.",
+      "abstract_snippet": "BACKGROUND: Bone cement implantation syndrome (BCIS) is characterized by hypoxia, hypotension, and loss of consciousness occurring around the time of bone cementation. Using a recently proposed severity classification of BCIS, we estimated the incidence of and risk factors for BCIS and its impact on mortality in cemented hemiarthroplasty for femoral neck fractures. METHODS: In this retrospective s…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25031262/",
+      "doi_url": "https://doi.org/10.1093/bja/aeu226",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 230,
+      "openalex_id": "https://openalex.org/W2163549647",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1093/bja/aeu226",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:50Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "25145354",
+      "title": "Bone cement implantation syndrome and proximal femoral fracture.",
+      "journal": "Br J Anaesth",
+      "year": "2015",
+      "first_author": "Griffiths R",
+      "doi": "10.1093/bja/aeu264",
+      "pmcid": "",
+      "publication_types": [
+        "Editorial",
+        "Comment"
+      ],
+      "mesh_terms": [
+        "Arthroplasty",
+        "Bone Cements",
+        "Female",
+        "Femoral Neck Fractures",
+        "Humans",
+        "Male",
+        "Syndrome"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25145354/",
+      "doi_url": "https://doi.org/10.1093/bja/aeu264",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 67,
+      "openalex_id": "https://openalex.org/W2107217732",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1093/bja/aeu264",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:52Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "26787811",
+      "title": "Bone cement implantation syndrome and the surgeon.",
+      "journal": "Br J Anaesth",
+      "year": "2016",
+      "first_author": "Griffiths R",
+      "doi": "10.1093/bja/aev472",
+      "pmcid": "",
+      "publication_types": [
+        "Letter",
+        "Comment"
+      ],
+      "mesh_terms": [
+        "Arthroplasty",
+        "Bone Cements",
+        "Female",
+        "Femoral Neck Fractures",
+        "Humans",
+        "Male",
+        "Syndrome"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26787811/",
+      "doi_url": "https://doi.org/10.1093/bja/aev472",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 2,
+      "openalex_id": "https://openalex.org/W2305106677",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1093/bja/aev472",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:54Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "26787809",
+      "title": "Bone cement implantation syndrome and the surgeon.",
+      "journal": "Br J Anaesth",
+      "year": "2016",
+      "first_author": "Jaidev J",
+      "doi": "10.1093/bja/aev470",
+      "pmcid": "",
+      "publication_types": [
+        "Letter",
+        "Comment"
+      ],
+      "mesh_terms": [
+        "Arthroplasty",
+        "Bone Cements",
+        "Female",
+        "Femoral Neck Fractures",
+        "Humans",
+        "Male",
+        "Syndrome"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26787809/",
+      "doi_url": "https://doi.org/10.1093/bja/aev470",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 1,
+      "openalex_id": "https://openalex.org/W2338547865",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1093/bja/aev470",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:55Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "26269477",
+      "title": "Bone cement implantation syndrome affecting operating room personnel.",
+      "journal": "Br J Anaesth",
+      "year": "2015",
+      "first_author": "Karnwal A",
+      "doi": "10.1093/bja/aev280",
+      "pmcid": "",
+      "publication_types": [
+        "Letter",
+        "Comment"
+      ],
+      "mesh_terms": [
+        "Arthroplasty",
+        "Bone Cements",
+        "Female",
+        "Femoral Neck Fractures",
+        "Humans",
+        "Male",
+        "Syndrome"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26269477/",
+      "doi_url": "https://doi.org/10.1093/bja/aev280",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 2,
+      "openalex_id": "https://openalex.org/W1888135816",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1093/bja/aev280",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:57Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "26269476",
+      "title": "Does surgical technique add to the risk of bone cement implantation syndrome?",
+      "journal": "Br J Anaesth",
+      "year": "2015",
+      "first_author": "Jain D",
+      "doi": "10.1093/bja/aev279",
+      "pmcid": "",
+      "publication_types": [
+        "Letter",
+        "Comment"
+      ],
+      "mesh_terms": [
+        "Arthroplasty",
+        "Bone Cements",
+        "Female",
+        "Femoral Neck Fractures",
+        "Humans",
+        "Male",
+        "Syndrome"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26269476/",
+      "doi_url": "https://doi.org/10.1093/bja/aev279",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W1946400503",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1093/bja/aev279",
+        "license": "",
+        "checked_at": "2026-09-24T05:12:59Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Oxford University Press",
+        "doi_prefix": "10.1093",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "24428375",
+      "title": "Outcome by mode of anaesthesia for hip fracture surgery. An observational audit of 65 535 patients in a national dataset.",
+      "journal": "Anaesthesia",
+      "year": "2014",
+      "first_author": "White SM",
+      "doi": "10.1111/anae.12542",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "mesh_terms": [
+        "Aged",
+        "Aged, 80 and over",
+        "Anesthesia",
+        "Anesthesia, Conduction",
+        "Anesthesia, Epidural",
+        "Anesthesia, General",
+        "Anesthesia, Spinal",
+        "Databases, Factual",
+        "Female",
+        "Hip Fractures",
+        "Humans",
+        "Male",
+        "Medical Audit",
+        "Nerve Block",
+        "Postoperative Pain",
+        "Treatment Outcome"
+      ],
+      "abstract": "Large observational studies of accurate data can provide similar results to more arduous and expensive randomised controlled trials. In 2012, the National Hip Fracture Database extended its dataset to include 'type of anaesthesia' data fields. We analysed 65 535 patient record sets to determine differences in outcome. Type of anaesthesia was recorded in 59 191 (90%) patients. Omitting patients who received both general and spinal anaesthesia or in whom an uncertain type of anaesthesia was recorded, there was no significant difference in either cumulative five-day (2.8% vs 2.8%, p = 0.991) or 30-day (7.0% vs 7.5%, p = 0.053) mortality between 30 130 patients receiving general anaesthesia and 22 999 patients receiving spinal anaesthesia, even when 30-day mortality was adjusted for age and ASA physical status (p = 0.226). Mortality within 24 hours after surgery was significantly higher among patients receiving cemented compared with uncemented hemiarthroplasty (1.6% vs 1.2%, p = 0.030), suggesting excess early mortality related to bone cement implantation syndrome. If these data are accurate, then either there is no difference in 30-day mortality between general and spinal anaesthesia after hip fracture surgery per se, and therefore future research should focus on how to make both types of anaesthesia safer, or there is a difference, but mortality is not the correct outcome to measure after anaesthesia, and therefore future research should focus on differences between general and spinal anaesthesia. These could include more anaesthesia-sensitive outcomes, such as hypotension, pain, postoperative confusion, respiratory infection and mobilisation.",
+      "abstract_snippet": "Large observational studies of accurate data can provide similar results to more arduous and expensive randomised controlled trials. In 2012, the National Hip Fracture Database extended its dataset to include 'type of anaesthesia' data fields. We analysed 65 535 patient record sets to determine differences in outcome. Type of anaesthesia was recorded in 59 191 (90%) patients. Omitting patients who…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24428375/",
+      "doi_url": "https://doi.org/10.1111/anae.12542",
+      "strands": [
+        "tierA-wide"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-24T05:12:41Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 170,
+      "openalex_id": "https://openalex.org/W2132140413",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "green",
+        "pdf_url": "",
+        "landing_url": "https://nottingham-repository.worktribe.com/output/1104675",
+        "license": "cc-by",
+        "checked_at": "2026-09-24T05:13:00Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "source": "anzca",
+      "tier": "C",
+      "strands": [
+        "tierC"
+      ],
+      "pmid": "",
+      "catalogue_id": "management-of-hip-fractures-2020-2021-association-of-anaesthetists",
+      "doc_code": "",
+      "title": "Management of hip fractures 2020   2021   Association of Anaesthetists",
+      "year": "2021",
+      "path": "Association of Anaesthetists/Guidelines/Management of hip fractures 2020 - 2021 - Association of Anaesthetists.pdf",
+      "extracted": "extracted/Association of Anaesthetists/Guidelines/Management of hip fractures 2020 - 2021 - Association of Anaesthetists.md",
+      "url": "https://anaesthetists.org/Portals/0/PDFs/Guidelines%20PDFs/Management%20of%20hip%20fractures%202020.pdf?ver=2021-01-21-143705-287",
+      "collection": "Guidelines",
+      "collection_key": "aoa",
+      "issuer": "Association of Anaesthetists",
+      "cite_as": "AoA",
+      "status": "current",
+      "score": 13.57,
+      "matched_terms": [
+        "bone cement",
+        "bone cement implantation syndrome",
+        "cement implantation",
+        "cemented hemiarthroplasty"
+      ],
+      "hits": [
+        {
+          "page": 7,
+          "hits": 5,
+          "snippet": "f the consent process and is fundamental Bone cement implantation syndrome to good practice, as detailed by the General Medical"
+        },
+        {
+          "page": 2,
+          "hits": 3,
+          "snippet": "elate to analgesia, medicolegal practice, risk assessment, bone cement implantation syndrome and regional review networks. Areas of controversy remain,"
+        },
+        {
+          "page": 3,
+          "hits": 1,
+          "snippet": "on peri-operative care of the elderly [3], bone cement hip fracture patients."
+        },
+        {
+          "page": 12,
+          "hits": 1,
+          "snippet": "tcomes in the context of mode of reducing the risk from cemented hemiarthroplasty for hip anaesthesia for patients und"
+        }
+      ],
+      "background_paper_id": "",
+      "journal": "Association of Anaesthetists",
+      "first_author": "Association of Anaesthetists",
+      "doi": "",
+      "abstract": "",
+      "abstract_snippet": "f the consent process and is fundamental Bone cement implantation syndrome to good practice, as detailed by the General Medical"
+    },
+    {
+      "source": "anzca",
+      "tier": "C",
+      "strands": [
+        "tierC"
+      ],
+      "pmid": "",
+      "catalogue_id": "quick-reference-handbook-2023-association-of-anaesthetists",
+      "doc_code": "",
+      "title": "Quick Reference Handbook   2023   Association of Anaesthetists",
+      "year": "2023",
+      "path": "Association of Anaesthetists/Quick Reference Handbook/Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf",
+      "extracted": "extracted/Association of Anaesthetists/Quick Reference Handbook/Quick Reference Handbook - 2023 - Association of Anaesthetists.md",
+      "url": "https://anaesthetists.org/Portals/0/PDFs/QRH/QRH_complete_June_2023.pdf?ver=2023-06-23-141011-603",
+      "collection": "Quick Reference Handbook",
+      "collection_key": "aoa",
+      "issuer": "Association of Anaesthetists",
+      "cite_as": "AoA",
+      "status": "current",
+      "score": 9.36,
+      "matched_terms": [
+        "bone cement",
+        "bone cement implantation syndrome",
+        "cement implantation"
+      ],
+      "hits": [
+        {
+          "page": 18,
+          "hits": 3,
+          "snippet": "Cardiogenic shock Bone cement implantation syndrome"
+        }
+      ],
+      "background_paper_id": "",
+      "journal": "Association of Anaesthetists",
+      "first_author": "Association of Anaesthetists",
+      "doi": "",
+      "abstract": "",
+      "abstract_snippet": "Cardiogenic shock Bone cement implantation syndrome"
+    }
+  ],
+  "excluded": [],
+  "updated_at": "2026-09-24T11:58:16Z",
+  "appended_run_ids": [
+    "20260924T051223Z-complications-orthopaedics-bone-cement-implantation-syndrome",
+    "20260924T051236Z-complications-orthopaedics-bone-cement-implantation-syndrome"
+  ],
+  "mesh_history": [
+    {
+      "run_id": "20260924T050943Z-complications-orthopaedics-bone-cement-implantation-syndrome",
+      "mesh": [],
+      "search_term": "bone cement implantation syndrome"
+    },
+    {
+      "run_id": "20260924T050943Z-complications-orthopaedics-bone-cement-implantation-syndrome",
+      "mesh": [],
+      "search_term": "bone cement implantation syndrome"
+    }
+  ],
+  "tierc_refreshed_at": [
+    "2026-09-24T11:58:16Z"
+  ]
+}

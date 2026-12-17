@@ -1,0 +1,466 @@
+{
+ "run_id": "20260923T065106Z-procedures-general-biliary-surgery",
+ "tier_a_note": "Default 10-year window held no whole-procedure 'anaesthesia for laparoscopic cholecystectomy' review (the PROSPECT pieces are analgesia guidelines), so the ladder was applied once (--widen-years 25 --append; Tier A 241 hits, 200 fetched by relevance). The widened pass added one genuine overview (Leonard & Cunningham 2002 Best Pract Res Clin Anaesthesiol); the rest of its yield is older single-intervention trials (TAP, pregabalin, lidocaine, PONV) outside the focused window. The ladder is topped up with three labelled near-overviews (Longo 2017 neuraxial-versus-general meta-analysis; Fuchs-Buder 2018 neuromuscular block in laparoscopy; Gallaher 2022 JAMA acute cholecystitis).",
+ "journals_nominated": [
+  {
+   "nlm": "World J Surg",
+   "why": "ERAS Society and general-surgical outcome journal — carries the deep-block/low-pressure pneumoperitoneum RCTs, carbohydrate-loading trials and the Australian ANZASM cholecystectomy mortality audit."
+  },
+  {
+   "nlm": "Surg Endosc",
+   "why": "SAGES/EAES journal: the Safe Cholecystectomy guideline, SAGES imaging guideline, EAES pneumoperitoneum guideline and the difficulty-grading and low-pressure pneumoperitoneum literature (362 hits; 200 fetched)."
+  },
+  {
+   "nlm": "HPB (Oxford)",
+   "why": "Hepatopancreatobiliary surgical journal for bile duct exploration, difficult gallbladder and timing-of-surgery evidence."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'cholecystectomy' resolved to Cholecystectomy (D002763), which explodes Cholecystectomy, Laparoscopic — correct for the workbook item 'Biliary Surgery' (alias Cholecystectomy). Tier A (81) and Tier B (55) fully captured; nominated strand truncated at 200 of 362 (relevance-sorted; the remainder is surgical technique and AI/video work); guideline strand capped at 49 of 62 by config.",
+  "term_substitutions": [
+   "'Biliary Surgery' (workbook item) -> 'cholecystectomy' (the operation noun that anchors the MeSH tree); 'Cholecystectomy' also passed as the alias. Laparoscopic cholecystectomy is the child descriptor and is exploded."
+  ],
+  "society_guidance": [
+   "Fourth Consensus Guidelines for the Management of PONV 2020 (Gan et al., Anesth Analg) — present in Resources as a Tier C row but with no catalogue id, so it could not be ranked; consult directly for the risk-scored prophylaxis the day-case list depends on.",
+   "PROSPECT 2018 laparoscopic cholecystectomy update (Barazanchi, BJA 2018; in this run) — superseded by PROSPECT 2024, so not ranked.",
+   "Tokyo Guidelines 2018 (TG18) for acute cholecystitis severity grading and the WSES 2020 acute calculous cholecystitis guideline — not PubMed-anchored to the perioperative filter; consult directly for timing and the non-operative pathway.",
+   "Association of Anaesthetists / BADS 2019 'Guidelines for day-case surgery' — the day-case selection and discharge criteria that laparoscopic cholecystectomy pathways use; society document, consult directly.",
+   "No ERAS Society guideline exists for cholecystectomy; the ASER/POQI nutrition statement is the nearest pathway document and is ranked."
+  ],
+  "see_also": "Conditions: gallbladder disease; pancreatitis (gallstone); obesity; pregnancy (non-obstetric surgery). Complications: pneumoperitoneum-related cardiovascular responses / CO2 embolism; postoperative nausea and vomiting; pulmonary aspiration. Procedures: ERCP; appendicectomy (the sibling day-case laparoscopic operation)."
+ },
+ "entries": [
+  {
+   "pmid": "12491540",
+   "class": "overview",
+   "note": "Leonard & Cunningham 2002 Best Pract Res Clin Anaesthesiol 'Anaesthetic considerations for laparoscopic cholecystectomy' (widened pass): the only whole-procedure review retrieved — pneumoperitoneum physiology, positioning, ventilation, haemodynamic and hepatic effects, analgesia and day-case discharge. Read first."
+  },
+  {
+   "pmid": "28802605",
+   "class": "overview",
+   "note": "Longo 2017 J Clin Anesth systematic review: laparoscopic cholecystectomy under neuraxial versus general anaesthesia — intra-operative pain, shoulder tip pain, conversion and haemodynamics (near-overview: the anaesthetic-technique question rather than the whole perioperative arc).",
+   "near": true
+  },
+  {
+   "pmid": "29239154",
+   "class": "overview",
+   "note": "Fuchs-Buder 2018 Minerva Anestesiol: neuromuscular block in laparoscopic surgery — deep block, low-pressure pneumoperitoneum and surgical conditions (near-overview: intra-operative conduct only).",
+   "near": true
+  },
+  {
+   "pmid": "35258527",
+   "class": "overview",
+   "note": "Gallaher & Charles 2022 JAMA review of acute cholecystitis: diagnosis, timing of cholecystectomy, antibiotics and the non-operative alternatives — the disease context the anaesthetist needs for the emergency list (near-overview: surgical rather than anaesthetic).",
+   "near": true
+  },
+  {
+   "pmid": "39129451",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "PROSPECT Working Group / ESRA (international)",
+   "note": "PROSPECT 2024 procedure-specific pain management recommendations for laparoscopic cholecystectomy (Eur J Anaesthesiol) — supersedes the 2018 BJA update (also in this run, not ranked)."
+  },
+  {
+   "pmid": "32404658",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "SAGES-led multisociety (USA)",
+   "note": "Safe Cholecystectomy multi-society practice guideline 2020 on prevention of bile duct injury — critical view of safety, bail-out strategies, imaging; the surgical standard the anaesthetist should know; open access. Twin in Surg Endosc.",
+   "twin_pmid": "32399938"
+  },
+  {
+   "pmid": "40935939",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "SAGES (USA)",
+   "note": "SAGES 2025 guideline on intra-operative imaging of the common bile duct — cholangiography, ICG fluorescence and laparoscopic ultrasound."
+  },
+  {
+   "pmid": "12015619",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "EAES (Europe)",
+   "note": "EAES 2002 clinical practice guideline on the pneumoperitoneum for laparoscopic surgery — insufflation pressure, gas, warming and the physiological limits; the seed guideline for this topic."
+  },
+  {
+   "pmid": "29369092",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "ASER / POQI (USA)",
+   "note": "ASER/POQI 2018 consensus on nutrition screening and therapy within an enhanced-recovery pathway; open access."
+  },
+  {
+   "pmid": "31213042",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "SIAARTI (Italy)",
+   "note": "SIAARTI 2019 clinical guidelines for perioperative haemodynamic management of non-cardiac surgical adults."
+  },
+  {
+   "pmid": "34243030",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Grape 2021 J Clin Anesth meta-analysis with TSA: TAP block versus wound infiltration after laparoscopic cholecystectomy — the head-to-head that PROSPECT leans on."
+  },
+  {
+   "pmid": "30851501",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Altıparmak 2019 J Clin Anesth RCT: erector spinae plane block versus oblique subcostal TAP for analgesia after laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "34591808",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Jung 2021 Anesth Analg RCT: bilateral subcostal plus lateral TAP added to multimodal analgesia improves quality of recovery."
+  },
+  {
+   "pmid": "31169651",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Houben 2019 Eur J Anaesthesiol RCT: bilateral subcostal TAP does not improve analgesia already provided by multimodal analgesia."
+  },
+  {
+   "pmid": "28494892",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Choi 2017 J Clin Anesth RCT: single-shot and continuous TAP versus IV-PCA after laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "27687350",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Oksar 2016 J Clin Anesth RCT: intercostal-iliac versus oblique subcostal TAP as components of multimodal analgesia."
+  },
+  {
+   "pmid": "29929169",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Ökmen 2018 J Clin Anesth RCT: ultrasound-guided posterior quadratus lumborum block for post-cholecystectomy pain."
+  },
+  {
+   "pmid": "39907124",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "De Cassai 2025 Minerva Anestesiol meta-analysis with TSA: modified thoracoabdominal nerves block through perichondrial approach (M-TAPA) reduces opioid requirement."
+  },
+  {
+   "pmid": "38905964",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Lin 2024 J Clin Anesth triple-arm RCT: systemic lidocaine versus erector spinae plane block versus placebo for quality of recovery."
+  },
+  {
+   "pmid": "37640451",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Salmonsen 2024 Reg Anesth Pain Med: cutaneous sensory block area of the ultrasound-guided subcostal TAP block — what the block actually covers."
+  },
+  {
+   "pmid": "32297054",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Vindal 2021 Surg Endosc triple-blind RCT: laparoscopically guided TAP block offers better pain relief."
+  },
+  {
+   "pmid": "34693999",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Cochrane 2021: intraperitoneal local anaesthetic instillation for laparoscopic cholecystectomy — low-certainty benefit; open access."
+  },
+  {
+   "pmid": "41838657",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Javillier 2026 Minerva Anestesiol RCT: early intraperitoneal ropivacaine for acute pain after ambulatory laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "27324337",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Protic 2017 Surg Endosc RCT: combined cystic-plate and port-site local anaesthesia versus standard analgesia."
+  },
+  {
+   "pmid": "41653984",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Akram 2026 Anaesth Crit Care Pain Med meta-analysis of 48 RCTs: perioperative ketamine or esketamine for acute pain after laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "42208807",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Aureliano de Carvalho 2026 Anaesth Crit Care Pain Med meta-analysis with TSA: opioid-free versus opioid-based anaesthesia for PONV after laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "33074940",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Lu 2021 Eur J Anaesthesiol RCT: intravenous lidocaine or magnesium improves quality of early recovery."
+  },
+  {
+   "pmid": "27871598",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Ortiz 2016 J Clin Anesth phase IV RCT: intravenous lidocaine — analgesia, opioid consumption, ileus and cytokines."
+  },
+  {
+   "pmid": "30326380",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Moro 2019 J Clin Anesth RCT: intra-operative methadone versus morphine and quality of recovery under TIVA."
+  },
+  {
+   "pmid": "37987989",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Zeeni 2024 Minerva Anestesiol RCT: adding nefopam to ketoprofen and paracetamol and post-operative morphine requirements."
+  },
+  {
+   "pmid": "27687343",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Kong 2016 J Clin Anesth RCT: low-dose butorphanol attenuates remifentanil-induced hyperalgesia."
+  },
+  {
+   "pmid": "28456442",
+   "class": "focused",
+   "group": "Systemic analgesic adjuncts and opioid-sparing anaesthesia",
+   "note": "Chavush 2017 J Clin Anesth RCT: pre-operative pregabalin dose and propofol/remifentanil requirements for TIVA."
+  },
+  {
+   "pmid": "28235523",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Çaparlar 2017 J Clin Anesth: fast-track anaesthesia for outpatient laparoscopic cholecystectomy — sevoflurane versus propofol-remifentanil TIVA."
+  },
+  {
+   "pmid": "28444779",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Nostdahl 2017 Anaesthesia RCT: propofol versus thiopentone/desflurane and post-operative fatigue after day-case laparoscopic cholecystectomy; open access."
+  },
+  {
+   "pmid": "37466110",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Theodosopoulou 2023 Eur J Anaesthesiol RCT: pre-operative versus intra-operative ondansetron timing and PONV."
+  },
+  {
+   "pmid": "31994364",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Salman 2020 Minerva Anestesiol RCT: peri-operative dextrose infusion and PONV after laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "28625451",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Mishra 2017 J Clin Anesth RCT: 5% dextrose versus saline and PONV incidence."
+  },
+  {
+   "pmid": "31021880",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Helminen 2019 Eur J Anaesthesiol RCT: pre-operative oral carbohydrate loading and recovery after day-case cholecystectomy."
+  },
+  {
+   "pmid": "29915988",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Lee 2018 World J Surg RCT: pre-operative oral carbohydrates and quality of recovery; open access."
+  },
+  {
+   "pmid": "37716930",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Balabolu 2023 World J Surg RCT: carbohydrate drink and post-operative chewing gum for PONV in day-care laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "41789933",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Diesch 2026 Anesth Analg RCT: post-operative urinary retention after neostigmine versus sugammadex reversal — a same-day-discharge barrier."
+  },
+  {
+   "pmid": "41717671",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Krishnan 2026 Anaesthesia pilot: carbon emissions from TIVA versus volatile anaesthesia for elective cholecystectomy; open access."
+  },
+  {
+   "pmid": "28027086",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Qiu 2017 Anesth Analg: an ambulatory perioperative surgical home for laparoscopic cholecystectomy at Kaiser Permanente — design and outcomes."
+  },
+  {
+   "pmid": "28372661",
+   "class": "focused",
+   "group": "PONV, day-case pathways and choice of anaesthetic",
+   "note": "Geng 2017 J Clin Anesth RCT: propofol versus sevoflurane versus isoflurane and post-operative cognitive dysfunction in elderly patients having laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "27405749",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Koo 2016 World J Surg RCT: moderate versus deep neuromuscular block for low-pressure pneumoperitoneum during laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "27444831",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Bhattacharjee 2017 Surg Endosc RCT: standard versus low-pressure pneumoperitoneum and post-operative shoulder pain."
+  },
+  {
+   "pmid": "31617096",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Yashwashi 2020 Surg Endosc RCT: low- versus high-pressure CO2 pneumoperitoneum and intracranial pressure (optic nerve sheath) during laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "31261258",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Skytioti 2019 Anesthesiology: internal carotid artery blood flow response to anaesthesia, pneumoperitoneum and head-up tilt; open access."
+  },
+  {
+   "pmid": "28235510",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Chen 2017 J Clin Anesth RCT: right stellate ganglion block and the haemodynamic and stress response to CO2 pneumoperitoneum in the elderly."
+  },
+  {
+   "pmid": "29338146",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Belavić 2018 Minerva Anestesiol RCT: infusion volume and endothelial glycocalyx shedding during laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "30115255",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Li 2018 BJA: volume kinetics of Ringer's lactate in acute inflammatory disease — patients having cholecystectomy for cholecystitis; open access."
+  },
+  {
+   "pmid": "32205573",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Choi 2020 Eur J Anaesthesiol: pre-anaesthesia subclavian/axillary vein ultrasound predicts post-induction hypotension."
+  },
+  {
+   "pmid": "34550812",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Zhang 2021 Anaesth Intensive Care RCT: Ambu AuraGain versus LMA Supreme ventilatory performance in laparoscopic surgery."
+  },
+  {
+   "pmid": "38172336",
+   "class": "focused",
+   "group": "Pneumoperitoneum physiology, neuromuscular block, airway and ventilation",
+   "note": "Ross 2024 Surg Endosc RCT: epidural versus general anaesthesia for laparo-endoscopic single-site cholecystectomy."
+  },
+  {
+   "pmid": "30605991",
+   "class": "focused",
+   "group": "Nociception monitoring and depth of analgesia",
+   "note": "Jain 2019 Minerva Anestesiol RCT: Surgical Pleth Index-guided fentanyl versus conventional analgesia in laparoscopic cholecystectomy."
+  },
+  {
+   "pmid": "33079883",
+   "class": "focused",
+   "group": "Nociception monitoring and depth of analgesia",
+   "note": "Kim 2020 Anesth Analg RCT: pupillometry versus Surgical Pleth Index guidance of opioid dosing under propofol-remifentanil."
+  },
+  {
+   "pmid": "30336856",
+   "class": "focused",
+   "group": "Nociception monitoring and depth of analgesia",
+   "note": "Ryu 2018 BJA RCT: desflurane reduces SPI-guided remifentanil requirement more than sevoflurane; open access."
+  },
+  {
+   "pmid": "31008745",
+   "class": "focused",
+   "group": "Nociception monitoring and depth of analgesia",
+   "note": "Anderson 2020 Anesth Analg: high-frequency heart-rate-variability index as a nociception-analgesia marker under general anaesthesia."
+  },
+  {
+   "pmid": "36282226",
+   "class": "focused",
+   "group": "Nociception monitoring and depth of analgesia",
+   "note": "Hung 2023 Minerva Anestesiol meta-analysis: Analgesia Nociception Index guidance of intra-operative opioids."
+  },
+  {
+   "pmid": "32314262",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Chang 2020 Can J Anaesth: gastric ultrasound in fasted patients before elective laparoscopic cholecystectomy — symptomatic gallbladder disease delays gastric emptying; open access."
+  },
+  {
+   "pmid": "41091499",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Villani 2026 JAMA Surg review: the difficult cholecystectomy — predictors, imaging signs and bail-out options that lengthen and complicate the anaesthetic."
+  },
+  {
+   "pmid": "32661706",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Kamarajah 2020 Surg Endosc meta-analysis: perioperative outcomes after laparoscopic cholecystectomy in elderly patients; open access."
+  },
+  {
+   "pmid": "31732855",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Nassar 2020 Surg Endosc: pre-operative risk score predicting the difficult laparoscopic cholecystectomy, validated against an operative difficulty grade; open access."
+  },
+  {
+   "pmid": "33043383",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Mansour 2021 World J Surg: perioperative mortality following cholecystectomy in Australia (ANZASM) — preventability of adverse events."
+  },
+  {
+   "pmid": "30949811",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Wiggins 2019 Surg Endosc population cohort: optimum timing of emergency cholecystectomy for acute cholecystitis in England; open access."
+  },
+  {
+   "pmid": "32711833",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Okeagu 2020 Best Pract Res Clin Anaesthesiol: management of the pregnant patient undergoing non-obstetric surgery — cholecystectomy is the commonest indication."
+  },
+  {
+   "pmid": "34966066",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Cusimano 2023 Ann Surg meta-analysis: absolute fetal and maternal risks after non-obstetric abdominopelvic surgery in pregnancy."
+  },
+  {
+   "pmid": "38423824",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Ing 2024 BJA: behavioural disorders in children after prenatal exposure to anaesthesia for maternal appendicectomy or cholecystectomy; open access."
+  },
+  {
+   "pmid": "28121041",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Loozen 2017 Br J Surg RCT: extended versus single-dose antibiotic prophylaxis for mild acute calculous cholecystitis; open access."
+  },
+  {
+   "pmid": "34370122",
+   "class": "focused",
+   "group": "Patient factors, aspiration risk and the surgical context",
+   "note": "Yang 2021 Surg Endosc meta-analysis: prophylactic antibiotics and infection risk in elective laparoscopic cholecystectomy."
+  }
+ ]
+}

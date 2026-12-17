@@ -1,0 +1,299 @@
+{
+ "run_id": "20260923T074515Z-procedures-general-appendicectomy",
+ "tier_a_note": "Neither the default window (Tier A 27 hits) nor the widened pass (--widen-years 25 --append; Tier A 51 hits, all fetched) contains a whole-procedure 'anaesthesia for appendicectomy' review; the 25-year Tier A yield is TAP-block trials (Niraj 2009, Carney 2010, Sandeman 2011) and paediatric regional-analgesia reviews, all outside the focused window. The ladder therefore holds three labelled near-overviews (Moris 2021 JAMA surgical review; Hamill 2017 recovery scoping review; Steinbrook 2002 laparoscopy in pregnancy). The PROSPECT 2024 appendicectomy recommendations are the nearest anaesthetic whole-pathway document and are ranked as a guideline. PMID 39628419 (Moyano 2025, Eur J Anaesthesiol) carries the PROSPECT title but no abstract and is almost certainly correspondence on it, so it is left unranked.",
+ "journals_nominated": [
+  {
+   "nlm": "World J Surg",
+   "why": "ERAS Society journal: conversion, abscess and anaesthesia-technique cohorts for appendicectomy and the appendicitis-in-pregnancy literature."
+  },
+  {
+   "nlm": "Surg Endosc",
+   "why": "SAGES/EAES journal: laparoscopic technique, pneumoperitoneum physiology and the TAP-block meta-analysis for laparoscopic appendicectomy."
+  },
+  {
+   "nlm": "J Pediatr Surg",
+   "why": "Most appendicectomies are paediatric: rectus sheath and TAP block trials, antibiotic protocols, PACU extubation and low-pressure laparoscopy trials in children."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'appendectomy' resolved to Appendectomy (D001062) — exact (British spelling 'appendicectomy' maps to the same heading via entry term). Tier A 27, Tier B 24, nominated 98 fully captured; guideline strand capped at 49 of 57 by config. No Tier C ANZCA document matched.",
+  "term_substitutions": [
+   "'Laparoscopic appendicectomy' (as requested) -> workbook item 'Appendicectomy'; the search term used the MeSH spelling 'appendectomy' (laparoscopic approach is not a separate descriptor and is captured by the parent)."
+  ],
+  "society_guidance": [
+   "WSES Jerusalem guidelines 2020 for diagnosis and treatment of acute appendicitis — the surgical standard for timing, antibiotics-first and complicated disease; not PubMed-anchored to the perioperative filter; consult directly.",
+   "EAES 2015 consensus development conference on acute appendicitis — consult directly.",
+   "APSA (American Pediatric Surgical Association) outcomes and evidence-based practice committee guidance on paediatric appendicitis — consult directly.",
+   "Fourth Consensus Guidelines for the Management of PONV 2020 (Gan, Anesth Analg) — in Resources without a catalogue id; consult for the day-case laparoscopic list."
+  ],
+  "see_also": "Conditions: pregnancy (non-obstetric surgery); the paediatric patient with an acute abdomen. Complications: pulmonary aspiration (full stomach and the emergency laparoscopy); postoperative nausea and vomiting. Procedures: cholecystectomy (Biliary Surgery — the sibling day-case laparoscopic operation); emergency laparotomy."
+ },
+ "entries": [
+  {
+   "pmid": "34905026",
+   "class": "overview",
+   "note": "Moris 2021 JAMA review: diagnosis and management of acute appendicitis in adults — imaging, antibiotics-first versus appendicectomy, timing and complicated disease; the surgical context for the emergency list (near-overview: surgical rather than anaesthetic).",
+   "near": true
+  },
+  {
+   "pmid": "27752812",
+   "class": "overview",
+   "note": "Hamill 2017 Surg Endosc scoping review: interventions to optimise recovery after laparoscopic appendicectomy — analgesia, PONV, fluids, early feeding and discharge (near-overview: recovery-focused).",
+   "near": true
+  },
+  {
+   "pmid": "12491548",
+   "class": "overview",
+   "note": "Steinbrook 2002 Best Pract Res Clin Anaesthesiol (widened pass): anaesthesia, minimally invasive surgery and pregnancy — laparoscopic appendicectomy and cholecystectomy in the pregnant patient (near-overview: pregnancy subgroup only).",
+   "near": true
+  },
+  {
+   "pmid": "38214556",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "PROSPECT Working Group / ESRA (international)",
+   "note": "PROSPECT 2024 procedure-specific postoperative pain management recommendations for appendicectomy (Eur J Anaesthesiol); open access."
+  },
+  {
+   "pmid": "35194788",
+   "class": "guideline",
+   "scope": "general",
+   "region": "uk",
+   "issuing_body": "Association of Anaesthetists / CPOC / RCoA / RCS England (UK)",
+   "note": "2022 update on timing of surgery and risk assessment after SARS-CoV-2 infection — relevant to the urgent-surgery decision; open access."
+  },
+  {
+   "pmid": "29369092",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "ASER / POQI (USA)",
+   "note": "ASER/POQI 2018 consensus on nutrition screening and therapy within an enhanced-recovery pathway; open access."
+  },
+  {
+   "pmid": "31213042",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "SIAARTI (Italy)",
+   "note": "SIAARTI 2019 clinical guidelines for perioperative haemodynamic management of non-cardiac surgical adults."
+  },
+  {
+   "pmid": "41777031",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Bloy 2026 Eur J Anaesthesiol multicentre phase III RCT: TAP block versus port-site wound infiltration after laparoscopic appendicectomy in children."
+  },
+  {
+   "pmid": "41511871",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Daly 2025 Br J Surg multicentre RCT: laparoscopic-assisted TAP block versus port-site infiltration in appendicectomy; open access."
+  },
+  {
+   "pmid": "41787081",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Ammeter 2026 Surg Endosc meta-analysis: TAP block versus port-site local anaesthetic in adult laparoscopic appendicectomy."
+  },
+  {
+   "pmid": "28610706",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Maloney 2018 J Pediatr Surg: ultrasound-guided bilateral rectus sheath block versus conventional local analgesia in single-port paediatric appendicectomy."
+  },
+  {
+   "pmid": "33752119",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Visoiu 2021 J Clin Anesth RCT: clonidine added to ropivacaine rectus sheath blocks in children having laparoscopic appendicectomy."
+  },
+  {
+   "pmid": "27537538",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Hamill 2017 Ann Surg RCT: intraperitoneal local anaesthetic for laparoscopic appendicectomy in children."
+  },
+  {
+   "pmid": "28100519",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Page 2017 BJA meta-analysis: paravertebral block in paediatric abdominal surgery including appendicectomy; open access."
+  },
+  {
+   "pmid": "37029026",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Lascano 2023 J Pediatr Surg propensity-matched: gabapentin and opioid use after appendicectomy for perforated appendicitis in children; open access."
+  },
+  {
+   "pmid": "34893309",
+   "class": "focused",
+   "group": "Analgesia: abdominal wall blocks and local anaesthetic techniques",
+   "note": "Kingston 2022 J Pediatr Surg: ketorolac use and bleeding risk after appendicectomy in children with perforated appendicitis; open access."
+  },
+  {
+   "pmid": "38387160",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Sogbodjor 2024 Anaesthesia UK national prospective cohort: incidence and risk factors for complications after emergency paediatric appendicectomy; open access."
+  },
+  {
+   "pmid": "33685632",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Stamer 2021 BJA PAIN OUT infant registry: 'desire for more analgesic treatment' after paediatric appendicectomy and tonsillectomy; open access."
+  },
+  {
+   "pmid": "36470745",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Bernhart 2023 BJA registry analysis: analgesic use and favourable patient-reported outcomes after paediatric surgery; open access."
+  },
+  {
+   "pmid": "42473731",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Simonte 2026 Eur J Anaesthesiol: age-related patterns in post-operative pain from the paediatric PAIN OUT registry; open access."
+  },
+  {
+   "pmid": "38753986",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Silber 2024 Anesthesiology natural experiment using appendicectomy: childhood anaesthesia exposure and later neurobehavioural diagnoses; open access."
+  },
+  {
+   "pmid": "37014980",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Matava 2023 Anesthesiology international cohort: paediatric appendicectomy processes and outcomes during COVID-19; open access."
+  },
+  {
+   "pmid": "34688493",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Oviedo 2022 J Pediatr Surg: routine PACU extubation for paediatric surgical patients — safety and theatre efficiency."
+  },
+  {
+   "pmid": "39826968",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "St Peter 2025 Lancet international RCT: appendicectomy versus antibiotics for uncomplicated appendicitis in children — the non-operative alternative."
+  },
+  {
+   "pmid": "32675537",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "Mennie 2020 Ann Surg double-blind RCT (Melbourne): post-operative intravenous antibiotics are not needed after laparoscopic appendicectomy for simple appendicitis in children."
+  },
+  {
+   "pmid": "34132703",
+   "class": "focused",
+   "group": "Paediatric appendicectomy: outcomes, pain reporting and process",
+   "note": "IMPPACT RCT (Ann Surg 2021): antibiotic monotherapy versus multi-drug therapy after perforated appendicitis in children."
+  },
+  {
+   "pmid": "35319093",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "Evain 2022 Anaesthesia: gastric ultrasound in children before anaesthesia for acute appendicitis — a substantial minority have high-risk gastric contents; open access."
+  },
+  {
+   "pmid": "30115255",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "Li 2018 BJA: volume kinetics of Ringer's lactate in acute inflammatory disease — altered crystalloid handling in acute abdominal inflammation; open access."
+  },
+  {
+   "pmid": "42248349",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "Neeser 2026 J Pediatr Surg equivalence RCT: post-operative pain after low-pressure versus standard-pressure laparoscopy in children; open access."
+  },
+  {
+   "pmid": "41184673",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "Fuentes 2026 Surg Endosc: gas embolism in paediatric laparoscopy — incidence, risk factors and prevention."
+  },
+  {
+   "pmid": "32804268",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "Garteiz-Martínez 2021 Surg Endosc RCT: pulmonary recruitment manoeuvre reduces residual pneumoperitoneum and shoulder pain."
+  },
+  {
+   "pmid": "33554296",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "El Moheb 2021 World J Surg international multicentre: general versus neuraxial anaesthesia for appendicectomy."
+  },
+  {
+   "pmid": "37641981",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "PENDI-CSI RCT (Ann Surg 2024): safety and cost-effectiveness of outpatient appendicectomy for uncomplicated appendicitis."
+  },
+  {
+   "pmid": "40366704",
+   "class": "focused",
+   "group": "Aspiration risk, laparoscopy physiology and the emergency setting",
+   "note": "PERFECT-Antibiotics RCT (JAMA Surg 2025): pre-operative antibiotics while awaiting appendicectomy; open access."
+  },
+  {
+   "pmid": "32711833",
+   "class": "focused",
+   "group": "Pregnancy and special populations",
+   "note": "Okeagu 2020 Best Pract Res Clin Anaesthesiol: clinical management of the pregnant patient undergoing non-obstetric surgery — appendicectomy is the commonest indication."
+  },
+  {
+   "pmid": "34966066",
+   "class": "focused",
+   "group": "Pregnancy and special populations",
+   "note": "Cusimano 2023 Ann Surg meta-analysis: absolute fetal and maternal risks after non-obstetric abdominopelvic surgery in pregnancy."
+  },
+  {
+   "pmid": "38423824",
+   "class": "focused",
+   "group": "Pregnancy and special populations",
+   "note": "Ing 2024 BJA: behavioural disorders in children after prenatal exposure to anaesthesia for maternal appendicectomy or cholecystectomy; open access."
+  },
+  {
+   "pmid": "33527207",
+   "class": "focused",
+   "group": "Pregnancy and special populations",
+   "note": "Rottenstreich 2022 Surg Endosc: laparoscopic negative appendicectomy during pregnancy is associated with adverse neonatal outcome; open access."
+  },
+  {
+   "pmid": "27730353",
+   "class": "focused",
+   "group": "Pregnancy and special populations",
+   "note": "Segev 2017 World J Surg: acute appendicitis during pregnancy — is it different from the non-pregnant state?"
+  },
+  {
+   "pmid": "33214467",
+   "class": "focused",
+   "group": "Pregnancy and special populations",
+   "note": "Silber 2022 Ann Surg matched natural experiment: Alzheimer's dementia after anaesthesia and surgery for appendicitis in the elderly; open access."
+  },
+  {
+   "pmid": "34988603",
+   "class": "focused",
+   "group": "Pregnancy and special populations",
+   "note": "Rashid 2022 World J Surg meta-analysis: mortality after appendicectomy in patients with liver cirrhosis; open access."
+  },
+  {
+   "pmid": "35871658",
+   "class": "focused",
+   "group": "Other",
+   "note": "Monrabal Lezama 2022 World J Surg: conversion from laparoscopic to open appendicectomy — trends, risk factors and outcomes in 2193 adults; open access."
+  },
+  {
+   "pmid": "28074278",
+   "class": "focused",
+   "group": "Other",
+   "note": "Schlottmann 2017 World J Surg: risk factors for post-operative intra-abdominal abscess after laparoscopic appendicectomy."
+  }
+ ]
+}

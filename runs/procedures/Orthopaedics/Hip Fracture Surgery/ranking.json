@@ -1,0 +1,728 @@
+{
+ "run_id": "20260923T070410Z-procedures-orthopaedics-hip-fracture-surgery",
+ "tier_a_note": "The first pass used the literal term 'hip fracture surgery' (no MeSH match); the run was re-issued with the exact heading 'Hip Fractures' (D006620) and appended, which added 28 records. The default window then held two genuine whole-procedure overviews (Soffin 2019 Anesth Analg; White 2018 Injury), so the ladder was applied once (--widen-years 25 --append; Tier A 205 hits, 200 fetched), adding Boddaert 2014 Anesthesiology and Sciard 2011 Minerva Anestesiol. Stoneham 2014 and Kyriacou 2021 are kept as labelled near-overviews. The Association of Anaesthetists 2020 guideline and the IFFN consensus double as whole-pathway reading but are ranked in the guideline class.",
+ "journals_nominated": [
+  {
+   "nlm": "Bone Joint J",
+   "why": "British orthopaedic journal carrying the National Hip Fracture Database analyses, cemented-versus-uncemented hemiarthroplasty trials and the post-operative hypotension and haemodynamic work."
+  },
+  {
+   "nlm": "Injury",
+   "why": "Trauma journal with the anaesthetic-aspects review (White 2018), the HASTE anticoagulation studies, tranexamic acid meta-analyses and PENG/fascia iliaca comparisons."
+  },
+  {
+   "nlm": "Age Ageing",
+   "why": "British Geriatrics Society journal for orthogeriatric co-management, early mobilisation and the perioperative care of older adults."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'hip fracture surgery' returned no MeSH match (literal term only), so the search was re-run with 'Hip Fractures' (D006620) and appended: Tier A 118 additional hits, all fetched; only 28 records were genuinely new because the literal term had already captured most of the literature. Nominated strand truncated at 200 of 238 (Injury and Bone Joint J surgical technique papers); guideline strand 13/13.",
+  "term_substitutions": [
+   "'Hemiarthroplasty hip' (as requested) -> workbook item 'Hip Fracture Surgery' (hemiarthroplasty is the fracture operation; elective 'Hip Arthroplasty' is a separate row).",
+   "'hip fracture surgery' -> 'Hip Fractures' (exact MeSH heading) on the second pass."
+  ],
+  "society_guidance": [
+   "ACSQHC Hip Fracture Care Clinical Care Standard (2016, updated 2023) and the ANZ Hip Fracture Registry (ANZHFR) Guideline for Hip Fracture Care — the Australasian standards; not PubMed-indexed; consult directly.",
+   "NICE CG124 hip fracture management (2011, updated 2023) and the BOA/BGS 'Blue Book' — UK pathway standards; consult directly.",
+   "AAGBI 2011 'Management of proximal femoral fractures' (in this run) — superseded by the Association of Anaesthetists 2020 guideline; not ranked.",
+   "Association of Anaesthetists Quick Reference Handbook — bone cement implantation syndrome card; society document, consult directly."
+  ],
+  "see_also": "Conditions: frailty; dementia and cognitive impairment; anaemia; anticoagulant therapy (DOACs). Complications: bone cement implantation syndrome; postoperative delirium; perioperative myocardial injury. Procedures: hip arthroplasty (elective)."
+ },
+ "entries": [
+  {
+   "pmid": "31094775",
+   "class": "overview",
+   "note": "Soffin 2019 Anesth Analg AHRQ evidence review: anaesthesiology for hip fracture surgery as an enhanced-recovery pathway — pre-operative assessment and nerve blocks, anaesthetic choice, haemodynamics, analgesia and post-operative care in one document. Read first."
+  },
+  {
+   "pmid": "29958684",
+   "class": "overview",
+   "note": "White 2018 Injury 'Anaesthetic aspects in the treatment of fragility fracture patients': the UK hip-fracture anaesthesia lead's whole-pathway account — standardisation, nerve blocks, spinal dose, hypotension avoidance, cement."
+  },
+  {
+   "pmid": "25299743",
+   "class": "overview",
+   "note": "Boddaert 2014 Anesthesiology clinical-concepts review (widened pass): perioperative management of elderly patients with hip fracture — orthogeriatric co-management, timing, anaesthesia and complications."
+  },
+  {
+   "pmid": "21283071",
+   "class": "overview",
+   "note": "Sciard 2011 Minerva Anestesiol (widened pass): perioperative management of proximal hip fractures in the elderly from the surgeon's and anaesthesiologist's joint perspective."
+  },
+  {
+   "pmid": "24303863",
+   "class": "overview",
+   "note": "Stoneham 2014 Anaesthesia 'Emergency surgery: the big three' (widened pass): AAA, laparotomy and hip fracture — the shared principles of emergency care for older patients (near-overview: hip fracture is one of three topics).",
+   "near": true
+  },
+  {
+   "pmid": "32301387",
+   "class": "overview",
+   "note": "Kyriacou 2021 J Perioper Pract: important perioperative factors, guidelines (NICE, AAGBI) and outcomes in hip fracture management (near-overview: a compact summary rather than a full anaesthetic review); open access.",
+   "near": true
+  },
+  {
+   "pmid": "33289066",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "Association of Anaesthetists (UK)",
+   "note": "Association of Anaesthetists 2020 guideline for the management of hip fractures — core aims, standardised anaesthesia, nerve blocks, spinal dosing, hypotension, cement safety; supersedes the 2011 AAGBI guideline (also in this run, not ranked); open access."
+  },
+  {
+   "pmid": "29508382",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "International Fragility Fracture Network",
+   "note": "IFFN 2018 Delphi consensus on the principles of anaesthesia for patients with hip fracture — the international standard the ANZ registry benchmarks against; open access."
+  },
+  {
+   "pmid": "25866041",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "AAGBI / BOA / BGS (UK)",
+   "note": "2015 safety guideline: reducing the risk from cemented hemiarthroplasty for hip fracture — bone cement implantation syndrome preparation and conduct; open access."
+  },
+  {
+   "pmid": "38319797",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "International consensus (Anaesthesia 2024)",
+   "note": "Mitchell 2024 international consensus on managing hip fracture in older adults taking direct oral anticoagulants — timing, reversal and neuraxial decisions; open access."
+  },
+  {
+   "pmid": "39638241",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "SEDAR haemostasis section (Spain)",
+   "note": "SEDAR 2025 consensus on perioperative management of hip fracture patients on anticoagulants or antiplatelets."
+  },
+  {
+   "pmid": "14583081",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "anz",
+   "issuing_body": "Australian evidence-based guideline (Med J Aust 2003)",
+   "note": "Chilov 2003 Med J Aust evidence-based guidelines for fixing broken hips — the historical Australian standard; the current ANZ guidance (ANZHFR guideline, ACSQHC clinical care standard) is not PubMed-indexed and is listed under society guidance."
+  },
+  {
+   "pmid": "40640043",
+   "class": "guideline",
+   "scope": "general",
+   "region": "intl",
+   "issuing_body": "POQI (international)",
+   "note": "POQI 2025 consensus statement on goal-directed haemodynamic therapy — the fluid and haemodynamic framework applied to the frail hip fracture patient; open access."
+  },
+  {
+   "pmid": "30860564",
+   "class": "guideline",
+   "scope": "general",
+   "region": "intl",
+   "issuing_body": "Frankfurt PBM Consensus Conference 2018",
+   "note": "Patient blood management recommendations 2018 (JAMA) — transfusion thresholds and anaemia management for the hip fracture population."
+  },
+  {
+   "pmid": "34623788",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "REGAIN (NEJM 2021, 1600 patients): spinal versus general anaesthesia — no difference in death or inability to walk at 60 days; open access."
+  },
+  {
+   "pmid": "34928310",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "RAGA (JAMA 2022, 950 patients): regional versus general anaesthesia and post-operative delirium — no significant difference; open access."
+  },
+  {
+   "pmid": "37831596",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Vail 2024 Anesthesiology: REGAIN long-term outcomes — survival and function equivalent at one year; open access."
+  },
+  {
+   "pmid": "35696684",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Neuman 2022 Ann Intern Med: REGAIN pain, analgesic use and satisfaction — similar between spinal and general anaesthesia."
+  },
+  {
+   "pmid": "39854068",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Li 2025 Anaesthesia: RAGA 12-month cognitive decline follow-up; open access."
+  },
+  {
+   "pmid": "36270701",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Kunutsor 2022 BJA meta-analysis of RCTs using the core outcome set: spinal versus general anaesthesia; open access."
+  },
+  {
+   "pmid": "38418761",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Liu 2024 Can J Anaesth updated meta-analysis: regional versus general anaesthesia perioperative outcomes; open access."
+  },
+  {
+   "pmid": "29397135",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "O'Donnell 2018 BJA systematic review of outcomes by mode of anaesthesia, including observational studies; open access."
+  },
+  {
+   "pmid": "37278667",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Neuman 2023 Anesthesiology: methodological issues in comparative-effectiveness research on spinal versus general anaesthesia in older adults."
+  },
+  {
+   "pmid": "42044509",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Giannakis 2026 Anesth Analg: outcome differences between general and neuraxial anaesthesia by frailty and age (Premier database)."
+  },
+  {
+   "pmid": "41004383",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Meng 2026 Anesth Analg: neuraxial versus general anaesthesia for hip arthroplasty for geriatric fracture in a national database."
+  },
+  {
+   "pmid": "37130697",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Weinstein 2024 Reg Anesth Pain Med NSQIP cohort: improved outcomes with spinal anaesthesia."
+  },
+  {
+   "pmid": "32337715",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Morgan 2020 Anaesthesia propensity-matched database analysis: spinal versus general anaesthesia and mortality/morbidity; open access."
+  },
+  {
+   "pmid": "39757848",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Tanios 2025 Anaesth Intensive Care: anaesthetic type and delirium in the Australian and New Zealand Hip Fracture Registry — instrumental-variable analysis; open access."
+  },
+  {
+   "pmid": "36137734",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Lin 2023 Reg Anesth Pain Med: anaesthesia and regional analgesia and long-term mortality in the ANZ Hip Fracture Registry."
+  },
+  {
+   "pmid": "28968275",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "McIsaac 2018 Anesthesiology: hospital-level neuraxial anaesthesia use and 30-day survival — a population-based cohort."
+  },
+  {
+   "pmid": "36593163",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Sun 2023 BJA Taiwanese cohort: dementia risk after general versus regional anaesthesia for hip fracture; open access."
+  },
+  {
+   "pmid": "42606016",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Giannakis 2026 Anesthesiology: impact of REGAIN and RAGA on neuraxial use — interrupted time series."
+  },
+  {
+   "pmid": "36977525",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Schwenk 2023 Reg Anesth Pain Med pro-con: general anaesthesia is an acceptable choice after REGAIN and RAGA."
+  },
+  {
+   "pmid": "36977527",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Stone 2023 Reg Anesth Pain Med pro-con: there remains a role for neuraxial anaesthesia in the post-REGAIN era."
+  },
+  {
+   "pmid": "30526923",
+   "class": "focused",
+   "group": "Spinal versus general anaesthesia",
+   "note": "Tzimas 2018 Injury RCT: general versus spinal anaesthesia and post-operative cognitive function."
+  },
+  {
+   "pmid": "33238043",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Cochrane 2020 (Guay): peripheral nerve blocks for hip fractures — high-certainty reduction in pain on movement, less delirium and pneumonia; open access."
+  },
+  {
+   "pmid": "28991122",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Guay 2018 Anesth Analg summary of the Cochrane review for anaesthetists; open access."
+  },
+  {
+   "pmid": "29793602",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Steenberg 2018 BJA systematic review: pre-operative fascia iliaca compartment block — analgesia and adverse effects; open access."
+  },
+  {
+   "pmid": "31274264",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Fadhlillah 2019 Minerva Anestesiol meta-analysis: single-injection fascia iliaca blocks in perioperative hip fracture care."
+  },
+  {
+   "pmid": "33637625",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Lin 2021 Reg Anesth Pain Med RCT (Adelaide): PENG block gives better short-term analgesia than femoral nerve block with preserved quadriceps strength."
+  },
+  {
+   "pmid": "37055189",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Lin 2023 Reg Anesth Pain Med RCT: PENG block versus sham for early pain management in elderly hip fracture."
+  },
+  {
+   "pmid": "40727959",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Di Pietro 2025 Anaesthesia RCT in the emergency department: PENG block versus fascia iliaca block for acute pain; open access."
+  },
+  {
+   "pmid": "41330095",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Liao 2026 J Clin Anesth RCT: PENG versus supra-inguinal fascia iliaca block for positioning analgesia before neuraxial anaesthesia; open access."
+  },
+  {
+   "pmid": "39405739",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Huang 2024 Injury double-blind equivalence RCT: supra-inguinal fascia iliaca versus PENG block."
+  },
+  {
+   "pmid": "33109730",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Morrison 2021 Reg Anesth Pain Med scoping review of PENG block for analgesia and anaesthesia in hip surgery and fracture."
+  },
+  {
+   "pmid": "38724271",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Girón-Arango 2025 Reg Anesth Pain Med: PENG block — mechanism, spread, quadriceps weakness and five years of evidence."
+  },
+  {
+   "pmid": "33432791",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Del Buono 2021 Minerva Anestesiol narrative overview of the PENG block."
+  },
+  {
+   "pmid": "31272654",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Desmet 2019 Best Pract Res Clin Anaesthesiol: fascia iliaca compartment block techniques and the limits of the landmark infra-inguinal approach."
+  },
+  {
+   "pmid": "31791559",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Jones 2019 Best Pract Res Clin Anaesthesiol: fascia iliaca block history, technique and efficacy."
+  },
+  {
+   "pmid": "34794768",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "McGinn 2022 BJA population study: hospital-, anaesthetist- and patient-level variation in nerve block use despite high-certainty evidence; open access."
+  },
+  {
+   "pmid": "41481162",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Zhang 2026 Anesthesiology two-centre cohort: peripheral nerve block and post-operative myocardial injury in high-cardiac-risk older adults; open access."
+  },
+  {
+   "pmid": "41147656",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Khan 2026 Anesthesiology HIP ATTACK secondary analysis: pain as a driver of myocardial injury."
+  },
+  {
+   "pmid": "34217841",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Mounet 2021 Anaesth Crit Care Pain Med: multiple nerve block anaesthesia versus spinal or general — less intra-operative hypotension in intermediate-risk elderly patients; open access."
+  },
+  {
+   "pmid": "39656148",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Gargano 2025 Minerva Anestesiol RCT: PENG versus femoral plus obturator block for intra-operative analgesia in patients on antithrombotics."
+  },
+  {
+   "pmid": "40435923",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Kroes 2025 J Clin Anesth multicentre: phenol PENG chemical hip denervation for palliative non-operative management in frail patients; open access."
+  },
+  {
+   "pmid": "32334292",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Diakomi 2020 J Clin Anesth: fascia iliaca block and chronic post-surgical pain after hip fracture repair."
+  },
+  {
+   "pmid": "35819630",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "James 2022 Can J Anaesth: safety and outcomes of ultrasound-guided supra-inguinal fascia iliaca catheters; open access."
+  },
+  {
+   "pmid": "42295164",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Jin 2026 Anesth Analg RCT: PENG block to enable prehabilitation during surgical delay after femoral neck fracture."
+  },
+  {
+   "pmid": "40819918",
+   "class": "focused",
+   "group": "Peripheral nerve blocks and analgesia",
+   "note": "Lim 2025 Reg Anesth Pain Med propensity-matched: multimodal analgesia reduces pain scores and opioid use in geriatric hip fracture."
+  },
+  {
+   "pmid": "36135347",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Simonin 2022 Anesth Analg RCT: hypobaric unilateral spinal versus general anaesthesia — haemodynamics in patients ≥70 years."
+  },
+  {
+   "pmid": "38242801",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Koole 2024 BJA meta-analysis: haemodynamic effects of continuous spinal versus single-shot spinal or general anaesthesia; open access."
+  },
+  {
+   "pmid": "34724678",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Chen 2022 Anesth Analg RCT: real-time ultrasound-guided versus ultrasound-assisted spinal anaesthesia in elderly hip fracture patients; open access."
+  },
+  {
+   "pmid": "33591143",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Hitka 2021 Minerva Anestesiol: initial minimum effective dose of bupivacaine with fentanyl via spinal catheter for fractured neck of femur."
+  },
+  {
+   "pmid": "34555189",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Kluger 2022 Anaesthesia (Auckland): intra-operative hypotension and acute kidney injury, mortality and length of stay after emergency hip fracture surgery."
+  },
+  {
+   "pmid": "38295828",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Donald 2024 Bone Joint J: post-operative hypotension after hip fracture surgery predicts 30-day mortality; open access."
+  },
+  {
+   "pmid": "41405684",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Huang 2026 Anesth Analg RCT: goal-directed intra-operative blood pressure management and post-operative delirium."
+  },
+  {
+   "pmid": "40936348",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Huang 2025 Minerva Anestesiol: intra-operative blood pressure fluctuations and post-operative delirium; open access."
+  },
+  {
+   "pmid": "39740680",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Fernandez 2025 Bone Joint J RCT: haemodynamic measurements during hip hemiarthroplasty — the cementation window."
+  },
+  {
+   "pmid": "37952283",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Nabatame 2024 J Clin Anesth nationwide Japanese cohort: sedation during spinal anaesthesia and mortality in older patients."
+  },
+  {
+   "pmid": "30090923",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "STRIDE RCT (JAMA Surg 2018): limiting sedation depth during spinal anaesthesia and incident delirium; open access."
+  },
+  {
+   "pmid": "30857604",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Sieber 2019 BJA: STRIDE secondary outcomes — mortality and function; open access."
+  },
+  {
+   "pmid": "42295178",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Okazawa 2026 Anesth Analg target-trial emulation: MACE after remimazolam versus propofol TIVA for hip fracture surgery."
+  },
+  {
+   "pmid": "29028921",
+   "class": "focused",
+   "group": "Spinal technique, haemodynamics and sedation",
+   "note": "Leblanc 2017 BJA RCT: SmartPilot View PK/PD-guided anaesthesia and outcomes in hip fracture surgery; open access."
+  },
+  {
+   "pmid": "31549413",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "Chuan 2020 Anaesthesia (Sydney): a multidisciplinary care bundle — fascia iliaca blocks, rationalised analgesia, deliriogenic drug avoidance — reduced delirium after hip fracture surgery."
+  },
+  {
+   "pmid": "32251149",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "Poeran 2020 Eur J Anaesthesiol: modifiable perioperative factors associated with delirium, age-stratified (AGS best-practice statement items)."
+  },
+  {
+   "pmid": "40513143",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "Geng 2025 J Clin Anesth RCT: pre-operative overnight low-dose dexmedetomidine reduced delirium under spinal anaesthesia."
+  },
+  {
+   "pmid": "29397119",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "HIPELD phase II RCT (BJA 2018): xenon anaesthesia did not reduce delirium; open access."
+  },
+  {
+   "pmid": "35164487",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "Fanelli 2022 Minerva Anestesiol meta-analysis: regional anaesthesia techniques and post-operative delirium; open access."
+  },
+  {
+   "pmid": "31100691",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "Harris 2019 J Clin Anesth NSQIP geriatric pilot: predictors of delirium, functional status and mortality after non-elective hip fracture surgery."
+  },
+  {
+   "pmid": "30129968",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "Cochrane 2018: intravenous versus inhalational maintenance and post-operative cognitive outcomes in elderly non-cardiac surgery; open access."
+  },
+  {
+   "pmid": "33249907",
+   "class": "focused",
+   "group": "Delirium and cognitive outcomes",
+   "note": "Uzoigwe 2020 Bone Joint J: factors associated with delirium and cognitive decline following hip fracture surgery."
+  },
+  {
+   "pmid": "41052671",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Gricourt 2026 Anaesth Crit Care Pain Med: DOAC concentrations by monitoring assays and outcomes in a geriatric perioperative unit; open access."
+  },
+  {
+   "pmid": "38507942",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "HASTE study 2024 Injury: impact of anticoagulant medications on fragility femur fracture care and time to surgery; open access."
+  },
+  {
+   "pmid": "37344745",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Chui 2023 Can J Anaesth LUCAS: point-of-care lung and cardiac ultrasound in pre-operative assessment instead of delaying for formal echocardiography; open access."
+  },
+  {
+   "pmid": "39369987",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "LUSHIP 2024 Anaesth Crit Care Pain Med: pre-operative lung ultrasound score predicts MACE after hip surgery under spinal anaesthesia; open access."
+  },
+  {
+   "pmid": "33517719",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Chang 2021 Bone Joint J: pre-operative echocardiography, surgical delay and outcomes."
+  },
+  {
+   "pmid": "42378696",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Brown 2026 Anesth Analg: machine-learning ranking of mortality predictors in the Australian and New Zealand Hip Fracture Registry."
+  },
+  {
+   "pmid": "28585391",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Johansen 2017 Anaesthesia: mortality by ASA physical status in the UK National Hip Fracture Database — countering therapeutic nihilism."
+  },
+  {
+   "pmid": "34958310",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Zhao 2022 Anesth Analg: frailty and clinical outcomes and quality of life after hip fracture surgery."
+  },
+  {
+   "pmid": "31474142",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Leer-Salvesen 2019 Bone Joint J (73 557 patients): time from fracture to surgery, mortality and intra-operative medical complications."
+  },
+  {
+   "pmid": "42538006",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Busby 2026 Bone Joint J: non-medical surgical delay increases one-year mortality."
+  },
+  {
+   "pmid": "31531828",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Schmid 2019 Can J Anaesth RCT: a perioperative multi-system optimisation protocol in elderly hip fracture patients; open access."
+  },
+  {
+   "pmid": "42044500",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Carella 2026 Anesth Analg: the ASAP multidisciplinary bundle (orthogeriatrics, early surgery, analgesia, pharmacology) and early complications; open access."
+  },
+  {
+   "pmid": "30286380",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Reguant 2019 J Clin Anesth: a multidisciplinary approach reduced complications and one-year mortality."
+  },
+  {
+   "pmid": "28492816",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Liu 2017 JAMA Surg: ERAS implementation for emergency hip fracture in an integrated health system; open access."
+  },
+  {
+   "pmid": "37596922",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Sarkies 2023 Age Ageing meta-analysis: perioperative interventions to improve early mobilisation and physical function; open access."
+  },
+  {
+   "pmid": "37182398",
+   "class": "focused",
+   "group": "Pre-operative assessment, timing, anticoagulants and pathways",
+   "note": "Refaeli 2023 J Clin Anesth: pre-operative acidosis and lactataemia and 90-day mortality."
+  },
+  {
+   "pmid": "37294864",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Cochrane 2023 overview of systematic reviews: interventions for reducing red cell transfusion in hip fracture surgery; open access."
+  },
+  {
+   "pmid": "37272509",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Cochrane 2023: pharmacological interventions (tranexamic acid and others) to prevent bleeding in hip, pelvic and long-bone fracture fixation; open access."
+  },
+  {
+   "pmid": "34689986",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Masouros 2022 Injury meta-analysis of RCTs: tranexamic acid efficacy, safety and dosage in hip fracture surgery."
+  },
+  {
+   "pmid": "33641426",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Viberg 2021 Bone Joint J: is tranexamic acid safe in patients with a hip fracture? Registry evidence; open access."
+  },
+  {
+   "pmid": "30234668",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Leuzinger 2018 Eur J Anaesthesiol: transfusion practice in geriatric hip fracture still diverges from restrictive guidelines; open access."
+  },
+  {
+   "pmid": "31474150",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Yombi 2019 Bone Joint J: low haemoglobin at admission is associated with mortality; open access."
+  },
+  {
+   "pmid": "33516455",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Williams 2021 BJA: early post-operative nutritional supplementation and length of stay in malnourished patients; open access."
+  },
+  {
+   "pmid": "37907073",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Chen 2023 Bone Joint J meta-analysis: oral nutritional supplementation outcomes and compliance; open access."
+  },
+  {
+   "pmid": "32862675",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Nantha Kumar 2020 Bone Joint J meta-analysis: cemented versus uncemented hemiarthroplasty for intracapsular fractures; open access."
+  },
+  {
+   "pmid": "31888358",
+   "class": "focused",
+   "group": "Blood management, anaemia and cement",
+   "note": "Parker 2020 Bone Joint J RCT (400 patients): cemented or uncemented hemiarthroplasty for displaced intracapsular fractures."
+  },
+  {
+   "pmid": "38556808",
+   "class": "focused",
+   "group": "Other",
+   "note": "Moppett 2024 Anaesthesia NAP7: perioperative cardiac arrest in the older frail patient; open access."
+  },
+  {
+   "pmid": "39242278",
+   "class": "focused",
+   "group": "Other",
+   "note": "Hong 2024 BJA: US trends in hip fracture surgery 2016-2021 — patient characteristics, management and outcomes; open access."
+  },
+  {
+   "pmid": "39933964",
+   "class": "focused",
+   "group": "Other",
+   "note": "Goldstein 2025 BJA qualitative study: implementing shared decision making for spinal versus general anaesthesia; open access."
+  },
+  {
+   "pmid": "31801725",
+   "class": "focused",
+   "group": "Other",
+   "note": "PIXIE phase II RCT (BMJ 2019): remote ischaemic preconditioning and myocardial injury in emergency hip fracture surgery; open access."
+  },
+  {
+   "pmid": "32634023",
+   "class": "focused",
+   "group": "Other",
+   "note": "Kayani 2020 Bone Joint J: effects of COVID-19 on perioperative morbidity and mortality in hip fracture."
+  },
+  {
+   "cid": "pbm-guidelines-module-2-perioperative",
+   "class": "anzca",
+   "note": "NBA Patient Blood Management Module 2 (perioperative): restrictive transfusion thresholds and anaemia management applied to the hip fracture patient."
+  },
+  {
+   "cid": "delirium-clinical-care-standard-2021",
+   "class": "anzca",
+   "note": "ACSQHC Delirium Clinical Care Standard 2021 — screening, prevention and management of delirium, the commonest complication after hip fracture surgery in Australian hospitals."
+  }
+ ]
+}

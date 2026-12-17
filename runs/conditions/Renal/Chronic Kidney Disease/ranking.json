@@ -1,0 +1,354 @@
+{
+ "run_id": "20260923T060441Z-conditions-renal-chronic-kidney-disease",
+ "tier_a_note": "Default 10-year window held one genuine whole-condition overview (Chowdhury 2022 BJA Education), so the ladder was applied once (--widen-years 25 --append; Tier A 115 hits, all fetched). The widened pass added the three classic perioperative CKD reviews (Craig & Hunter 2008 BJA; Eilers 2010 Minerva Anestesiol; Palevsky 2004 Best Pract Res Clin Anaesthesiol), which complete the ladder; Bahrainwala 2020 Am J Kidney Dis is kept as a labelled near-overview because it covers pre-operative assessment only.",
+ "journals_nominated": [
+  {
+   "nlm": "Kidney Int",
+   "why": "Home of KDIGO guidance and the nephrology outcome trials (POISE-3 kidney sub-study, transfusion sensitisation) that define renal risk around surgery."
+  },
+  {
+   "nlm": "Am J Kidney Dis",
+   "why": "Carries the nephrology-side perioperative reviews (Bahrainwala 2020) and the Alberta population-cohort work on surgical risk by eGFR."
+  },
+  {
+   "nlm": "Nephrol Dial Transplant",
+   "why": "European Renal Association journal: ERBP practice documents (antithrombotics in transplant candidates) and RASi/SGLT2i perioperative stewardship."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'Chronic Kidney Disease' resolved to Renal Insufficiency, Chronic (D051436), the parent descriptor that explodes end-stage kidney disease, diabetic nephropathy and hypertensive nephropathy — correct. All strands fully captured (Tier A 62, Tier B 23, nominated 14, guideline 12) under --max 200; widened Tier A pass 115/115.",
+  "term_substitutions": [
+   "none — workbook item used verbatim; the row has no aliases."
+  ],
+  "society_guidance": [
+   "KDIGO 2024 clinical practice guideline for the evaluation and management of CKD (Kidney Int 2024) — staging, cardiovascular risk and drug dosing; not PubMed-anchored to the perioperative filter; consult directly.",
+   "KDIGO 2012 AKI guideline (KDIGO bundle for high-risk patients) — the basis of the renoprotection bundles cited in the focused papers; consult directly.",
+   "ADS/ANZCA 2022 perioperative diabetes and hyperglycaemia guideline (Tier C row returned but not ranked — generic mention of kidney disease only; ranked under Type 2 Diabetes).",
+   "ANZDATA Registry annual reports — local denominators for dialysis and transplant populations."
+  ],
+  "see_also": "Procedures: renal transplantation; arteriovenous fistula formation; parathyroidectomy; peritoneal dialysis catheter insertion. Conditions: Type 2 Diabetes; Hypertension; Ischaemic Heart Disease (eGFR as a cardiac-risk marker). Complications: perioperative acute kidney injury; hyperkalaemia."
+ },
+ "entries": [
+  {
+   "pmid": "36097571",
+   "class": "overview",
+   "note": "Chowdhury 2022 BJA Education 'Chronic kidney disease and anaesthesia': the teaching-format whole-condition piece — staging, comorbidity burden, drug handling, dialysis timing, intra- and post-operative care. Read first; open access."
+  },
+  {
+   "pmid": "18617576",
+   "class": "overview",
+   "note": "Craig & Hunter 2008 BJA (widened pass): the classic perioperative CKD review — cardiovascular risk, anaemia, electrolytes, pharmacokinetics of anaesthetic drugs in renal failure, renoprotection; still the reference many BJA Education pieces build on."
+  },
+  {
+   "pmid": "20820151",
+   "class": "overview",
+   "note": "Eilers 2010 Minerva Anestesiol (widened pass): CKD implications across the perioperative period — pre-operative assessment, fluid and drug considerations, AKI-on-CKD prevention."
+  },
+  {
+   "pmid": "14760878",
+   "class": "overview",
+   "note": "Palevsky 2004 Best Pract Res Clin Anaesthesiol (widened pass): nephrologist's perioperative management of CKD and ESRD — dialysis scheduling, volume and potassium, contrast and nephrotoxin avoidance."
+  },
+  {
+   "pmid": "31601429",
+   "class": "overview",
+   "note": "Bahrainwala 2020 Am J Kidney Dis: absolute surgical risks by CKD stage and dialysis, cardiovascular and bleeding risk assessment, optimisation (near-overview: pre-operative assessment rather than the full perioperative arc).",
+   "near": true
+  },
+  {
+   "pmid": "32301874",
+   "class": "guideline",
+   "scope": "general",
+   "region": "intl",
+   "issuing_body": "KDIGO (international)",
+   "note": "KDIGO 2020 guideline on evaluation and management of kidney transplant candidates — the cardiovascular, perioperative and comorbidity work-up of the advanced-CKD patient; open access."
+  },
+  {
+   "pmid": "41661128",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "ERA DESCaRTES / ESOT EKITA (Europe)",
+   "note": "ERBP 2026 clinical practice document on antithrombotic therapy in kidney transplant candidates and recipients, including perioperative management in advanced CKD; open access."
+  },
+  {
+   "pmid": "35848728",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AAES (USA)",
+   "note": "AAES 2022 guideline for surgical management of secondary and tertiary renal hyperparathyroidism — the perioperative pathway for the parathyroidectomy that many dialysis patients undergo."
+  },
+  {
+   "pmid": "37989887",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "SAGES (USA)",
+   "note": "SAGES 2023 peritoneal dialysis access guideline update — procedure-level guidance for a common CKD operation."
+  },
+  {
+   "pmid": "39753401",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and kidney function",
+   "note": "VISION + POISE-2 (45 000 patients): continuous pre-operative eGFR improves prediction of MINS, cardiac arrest and cardiac death, with age- and sex-dependent thresholds."
+  },
+  {
+   "pmid": "41270262",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and kidney function",
+   "note": "Cystatin C-based eGFR lower than creatinine-based eGFR flags patients at higher risk of post-operative complications — creatinine alone under-estimates risk in sarcopenic patients."
+  },
+  {
+   "pmid": "34238811",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and kidney function",
+   "note": "Alberta population cohort: eGFR predicts MI or death even after ambulatory non-cardiac surgery."
+  },
+  {
+   "pmid": "39229713",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and kidney function",
+   "note": "Vascular Quality Initiative: optimal eGFR cut-offs for risk models across open and endovascular procedures — the binary <60 threshold is not optimal."
+  },
+  {
+   "pmid": "40967556",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and kidney function",
+   "note": "Simplified machine-learning models for 30-day cardiac events and death in kidney-failure patients having non-cardiac surgery (Alberta/Manitoba)."
+  },
+  {
+   "pmid": "36052682",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and kidney function",
+   "note": "ANZDATA-linked cohort: incidence and post-operative mortality of surgery in Australians and New Zealanders on dialysis or with a transplant over 15 years — local denominators."
+  },
+  {
+   "pmid": "33039431",
+   "class": "focused",
+   "group": "Pre-operative risk assessment and kidney function",
+   "note": "Incidence of major surgery by kidney function — CKD patients undergo surgery far more often than the general population."
+  },
+  {
+   "pmid": "39506202",
+   "class": "focused",
+   "group": "Medications and drug handling in renal impairment",
+   "note": "Stewart 2025 Anaesthesia narrative review: perioperative SGLT2 inhibitors — euglycaemic ketoacidosis risk, hold intervals and current guidance; relevant because SGLT2i are now CKD therapy irrespective of diabetes."
+  },
+  {
+   "pmid": "41569016",
+   "class": "focused",
+   "group": "Medications and drug handling in renal impairment",
+   "note": "Drug stewardship for RAS inhibitors and SGLT2 inhibitors in CKD: when to hold around surgery, contrast and acute illness, and the case for prompt restart."
+  },
+  {
+   "pmid": "39878614",
+   "class": "focused",
+   "group": "Medications and drug handling in renal impairment",
+   "note": "Population PK of tranexamic acid in CKD patients having arthroplasty with a proposed renal dose adjustment."
+  },
+  {
+   "pmid": "39466651",
+   "class": "focused",
+   "group": "Medications and drug handling in renal impairment",
+   "note": "TriNetX propensity-matched: rocuronium versus cisatracurium and reversal-related complications in CKD."
+  },
+  {
+   "pmid": "32949009",
+   "class": "focused",
+   "group": "Medications and drug handling in renal impairment",
+   "note": "Sugammadex in 219 stage-5 CKD patients: complications and recurarisation signal in a historical cohort."
+  },
+  {
+   "pmid": "30044291",
+   "class": "focused",
+   "group": "Medications and drug handling in renal impairment",
+   "note": "MAC-awake of sevoflurane is reduced in end-stage renal disease."
+  },
+  {
+   "pmid": "39655978",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "Cleveland Clinic cohort: dialysis patients experience more perioperative hypotension during non-cardiac surgery — a modifiable target."
+  },
+  {
+   "pmid": "39490985",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "POISE-3 sub-study: a hypotension-avoidance strategy (MAP ≥80, hold RAAS inhibitors) versus hypertension-avoidance and post-operative AKI."
+  },
+  {
+   "pmid": "42331645",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "RELIEF long-term follow-up: restrictive fluid therapy and incident or progressive CKD up to 4 years after major abdominal surgery."
+  },
+  {
+   "pmid": "29055803",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "RCT in elderly hypertensives: MAP 80-95 mmHg during major GI surgery reduced AKI versus 65-79 mmHg."
+  },
+  {
+   "pmid": "33186157",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "Perioperative renoprotection: mechanisms and treatment approaches — what has and has not worked."
+  },
+  {
+   "pmid": "40203179",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "DEFENDER RCT: perioperative inhaled nitric oxide reduced AKI in CKD patients having cardiac surgery."
+  },
+  {
+   "pmid": "40153894",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "Pilot RCT of perioperative empagliflozin and biomarker-defined kidney injury after cardiac surgery."
+  },
+  {
+   "pmid": "32925347",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "Intraoperative HES 130/0.4 and new-onset CKD after nephrectomy."
+  },
+  {
+   "pmid": "28077531",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "Sodium bicarbonate does not prevent AKI after off-pump coronary surgery in patients with renal risk factors."
+  },
+  {
+   "pmid": "31521337",
+   "class": "focused",
+   "group": "Intra-operative haemodynamics, fluids and renoprotection",
+   "note": "REPAIR RCT: remote ischaemic preconditioning before live-donor kidney transplantation improves allograft function to 5 years."
+  },
+  {
+   "pmid": "39527650",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "Douville 2025 Anesthesiology review: perioperative AKI diagnosis, prediction, prevention and treatment."
+  },
+  {
+   "pmid": "28787339",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "Meersch 2017: perioperative AKI as an under-recognised problem — definitions, biomarkers, KDIGO bundle."
+  },
+  {
+   "pmid": "30138176",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "Zarbock 2018 update on perioperative AKI — risk factors including pre-existing CKD, prevention and management."
+  },
+  {
+   "pmid": "31903567",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "Ostermann 2020 narrative review of surgery, anaesthesia and AKI — nephrotoxin avoidance, haemodynamic optimisation, fluid balance."
+  },
+  {
+   "pmid": "29313905",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "McKinlay 2018 Anaesthesia 'Renal complications of anaesthesia': AKI epidemiology, pre-existing CKD as the dominant risk factor, prevention strategies."
+  },
+  {
+   "pmid": "32711827",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "Stratification and risk-reduction strategies for perioperative AKI (CKD confers up to 10-fold risk)."
+  },
+  {
+   "pmid": "34908546",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "Post-operative AKI accelerates CKD stage progression within a year regardless of AKI severity."
+  },
+  {
+   "pmid": "37505258",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "EPIS-AKI: international epidemiology of surgery-associated AKI in 30 countries."
+  },
+  {
+   "pmid": "38285051",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "EPIS-AKI secondary analysis: acute kidney disease beyond day 7 and its progression to CKD."
+  },
+  {
+   "pmid": "38553313",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "Swedish national cohort: advanced CKD and major adverse kidney events within a year of non-cardiac surgery in patients with normal baseline function."
+  },
+  {
+   "pmid": "35544126",
+   "class": "focused",
+   "group": "Peri-operative acute kidney injury and progression to CKD",
+   "note": "NARA-AKI: kidney function at 3 months after post-operative AKI is an unreliable guide to later decline."
+  },
+  {
+   "pmid": "28486895",
+   "class": "focused",
+   "group": "Dialysis-specific issues, electrolytes and transfusion",
+   "note": "Alfred Hospital audit: severe hyperkalaemia complicating parathyroidectomy in ESRD — an ANZ series with practical triggers."
+  },
+  {
+   "pmid": "39181398",
+   "class": "focused",
+   "group": "Dialysis-specific issues, electrolytes and transfusion",
+   "note": "Transfusion-induced HLA sensitisation in wait-listed patients and transplant recipients — why red cells are avoided when possible."
+  },
+  {
+   "pmid": "33980041",
+   "class": "focused",
+   "group": "Dialysis-specific issues, electrolytes and transfusion",
+   "note": "AHA 2021 scientific statement on aortic stenosis in CKD — the valve lesion that most complicates the dialysis patient's perioperative course."
+  },
+  {
+   "pmid": "27366897",
+   "class": "focused",
+   "group": "Dialysis-specific issues, electrolytes and transfusion",
+   "note": "Carotid endarterectomy in haemodialysis patients: perioperative and long-term outcomes in the USRDS-Medicare cohort."
+  },
+  {
+   "pmid": "31553417",
+   "class": "focused",
+   "group": "Dialysis-specific issues, electrolytes and transfusion",
+   "note": "Perioperative safety of bariatric surgery in obese patients with ESRD."
+  },
+  {
+   "pmid": "31599806",
+   "class": "focused",
+   "group": "Dialysis-specific issues, electrolytes and transfusion",
+   "note": "Sleeve gastrectomy versus Roux-en-Y in CKD patients — MBSAQIP perioperative risk comparison."
+  },
+  {
+   "pmid": "39455091",
+   "class": "focused",
+   "group": "Dialysis-specific issues, electrolytes and transfusion",
+   "note": "Proximal versus distal intercostobrachial nerve block as an adjunct to supraclavicular block for upper-arm arteriovenous access surgery in ESRD."
+  },
+  {
+   "pmid": "31264193",
+   "class": "focused",
+   "group": "Other",
+   "note": "Chlorhexidine-coated catheter anaphylaxis during renal transplantation — a five-case series."
+  },
+  {
+   "pmid": "34511232",
+   "class": "focused",
+   "group": "Other",
+   "note": "COVID-19 and the renal system: pathophysiology and outcomes."
+  },
+  {
+   "cid": "pbm-guidelines-module-3-medical",
+   "class": "anzca",
+   "note": "NBA Patient Blood Management Module 3 (medical): management of anaemia in chronic kidney disease — iron, erythropoiesis-stimulating agents and transfusion thresholds relevant to pre-operative optimisation."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "run_id": "20260923T061245Z-conditions-respiratory-asthma",
+ "tier_a_note": "Default 10-year window held one genuine whole-condition overview (Bali 2022 BJA Education, paediatric), so the ladder was applied once (--widen-years 25 --append; Tier A 77 hits, all fetched). The widened pass added the two classic adult reviews (Woods & Sladen 2009 BJA; Burburan 2007 Minerva Anestesiol), completing the ladder, plus three labelled near-overviews (Yamakage 2008 combined asthma/COPD; Lauer 2012 paediatric pulmonary disease; Sellers 2013 acute severe asthma pharmacology). The default-window Tier A yield is thin (22 hits) because the perioperative filter intersects a small literature; several older Tier A trials of anaesthetic drugs on airway resistance in asthmatics (Scalfaro 2001, Groeben 2002, Adamzik 2007, von Ungern-Sternberg 2008, Amao 2012) fall outside the focused window and appear only in the search log.",
+ "journals_nominated": [
+  {
+   "nlm": "Chest",
+   "why": "ACCP guidelines and the respiratory-medicine perioperative literature on obstructive lung disease and interventional bronchoscopy."
+  },
+  {
+   "nlm": "Eur Respir J",
+   "why": "ERS/ATS severe-asthma guidance and airway-physiology studies that underpin perioperative bronchospasm risk."
+  },
+  {
+   "nlm": "Thorax",
+   "why": "BTS journal: the BTS/SIGN asthma guideline family and UK perioperative respiratory work."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'Asthma' resolved to Asthma (D001249) — exact. All strands fully captured (Tier A 22, Tier B 2, nominated 2, guideline 8) under --max 200; widened Tier A 77/77. Three nominated respiratory journals returned only two hits, both off-topic (Chartis measurement; central airway obstruction), so the nominated strand adds nothing here.",
+  "term_substitutions": [
+   "none — workbook item used verbatim; the row has no aliases."
+  ],
+  "society_guidance": [
+   "GINA Global Strategy for Asthma Management and Prevention 2025 — the control-assessment framework used pre-operatively; not PubMed-indexed as a guideline; consult directly.",
+   "National Asthma Council Australia — Australian Asthma Handbook (online) — the ANZ primary-care standard for control, stepped therapy and acute asthma; consult directly.",
+   "BTS/NICE/SIGN 2024 joint guideline on asthma diagnosis, monitoring and chronic management (UK) — consult directly.",
+   "Association of Anaesthetists Quick Reference Handbook — bronchospasm card — the theatre crisis drill; society document, consult directly.",
+   "ANZCA Acute Anaphylaxis Clinical Care Standard 2022 (Tier C row returned, not ranked — generic mention of asthma as a severity risk factor)."
+  ],
+  "see_also": "Complications: bronchospasm (crisis entry) and perioperative anaphylaxis; laryngospasm. Conditions: COPD; upper respiratory tract infection in children. Procedures: adenotonsillectomy; bronchoscopy."
+ },
+ "entries": [
+  {
+   "pmid": "20007991",
+   "class": "overview",
+   "note": "Woods & Sladen 2009 BJA (widened pass): the reference adult review — pre-operative optimisation and steroid cover, choice of induction agent and airway device, intra-operative bronchospasm recognition and treatment, post-operative care; open access."
+  },
+  {
+   "pmid": "36132877",
+   "class": "overview",
+   "note": "Bali 2022 BJA Education 'Perioperative management of the child with asthma': assessment of control, timing after exacerbation, premedication, airway strategy and bronchospasm rescue in children; open access. Read first for paediatric practice."
+  },
+  {
+   "pmid": "17115010",
+   "class": "overview",
+   "note": "Burburan 2007 Minerva Anestesiol 'Anaesthetic management in asthma' (widened pass): the inflammatory-syndrome definition of asthma and what it changes for pre-operative assessment, anaesthetic drug choice and ventilation."
+  },
+  {
+   "pmid": "19011781",
+   "class": "overview",
+   "note": "Yamakage 2008 J Anesth: guideline-oriented perioperative management of asthma and COPD — control of airway hyperresponsiveness, evidence-based anaesthetic conduct, post-operative care (near-overview: combined asthma/COPD and Japanese guideline framing).",
+   "near": true
+  },
+  {
+   "pmid": "23242751",
+   "class": "overview",
+   "note": "Lauer 2012 BJA (widened pass): anaesthetic management of the child with co-existing pulmonary disease, asthma foremost (near-overview: paediatric and shared with cystic fibrosis); open access.",
+   "near": true
+  },
+  {
+   "pmid": "23234642",
+   "class": "overview",
+   "note": "Sellers 2013 BJA (widened pass): inhaled and intravenous treatment of acute severe and life-threatening asthma — the anaesthetist's pharmacology of the crisis (near-overview: acute-severe treatment rather than perioperative management); open access.",
+   "near": true
+  },
+  {
+   "pmid": "41122889",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AHA (USA)",
+   "note": "AHA 2025 CPR and ECC guideline part 10 — special circumstances of resuscitation, including cardiac arrest from asthma and anaphylaxis."
+  },
+  {
+   "pmid": "32132408",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "ESA/ESICM (Europe)",
+   "note": "ESA/ESICM 2020 joint guideline on non-invasive respiratory support for the hypoxaemic perioperative patient — relevant to the asthmatic with post-operative respiratory failure; published in both Eur J Anaesthesiol and Intensive Care Med.",
+   "twin_pmid": "32157356"
+  },
+  {
+   "pmid": "41208566",
+   "class": "focused",
+   "group": "Pre-operative assessment and risk of perioperative respiratory adverse events",
+   "note": "Hauser 2026 Anaesthesia feasibility study: pre-operative FeNO and forced-oscillation respiratory mechanics to predict perioperative respiratory adverse events in children."
+  },
+  {
+   "pmid": "27871597",
+   "class": "focused",
+   "group": "Pre-operative assessment and risk of perioperative respiratory adverse events",
+   "note": "Armoni Domany 2016 J Clin Anesth: national survey showing wide variation in paediatric anaesthetists' pre-operative management of asthmatic children — no consensus on steroid or bronchodilator pre-treatment."
+  },
+  {
+   "pmid": "32711826",
+   "class": "focused",
+   "group": "Pre-operative assessment and risk of perioperative respiratory adverse events",
+   "note": "Chandler 2020 Best Pract Res Clin Anaesthesiol: perioperative strategies to reduce postoperative pulmonary complications including bronchospasm and exacerbation of chronic lung disease."
+  },
+  {
+   "pmid": "39681808",
+   "class": "focused",
+   "group": "Pre-operative assessment and risk of perioperative respiratory adverse events",
+   "note": "Lo 2025 Can J Anaesth CPD module: ambulatory paediatric adenotonsillectomy — risk stratification for airway hyperreactivity and OSA; open access."
+  },
+  {
+   "pmid": "41205752",
+   "class": "focused",
+   "group": "Acute bronchospasm: drugs and delivery",
+   "note": "Anderson 2026 Anaesth Crit Care Pain Med simulation: how much nebulised adrenaline actually reaches spontaneously breathing children and adults via face mask and other interfaces; open access."
+  },
+  {
+   "pmid": "39753406",
+   "class": "focused",
+   "group": "Acute bronchospasm: drugs and delivery",
+   "note": "Richards 2025 BJA narrative review of ketamine's diverse effects, including bronchodilation relevant to induction in the asthmatic; open access."
+  },
+  {
+   "pmid": "30916009",
+   "class": "focused",
+   "group": "Allergy, atopy and anaesthetic drug choice",
+   "note": "Dewachter 2019 BJA narrative review: anaesthetic management of patients with pre-existing allergic conditions — asthma and atopy as risk modifiers, what to investigate and avoid; open access."
+  },
+  {
+   "pmid": "32711838",
+   "class": "focused",
+   "group": "Allergy, atopy and anaesthetic drug choice",
+   "note": "Patil 2020 Best Pract Res Clin Anaesthesiol: recommendations for the patient with multiple drug allergies, in whom asthma and atopy raise the stakes of hypersensitivity."
+  },
+  {
+   "pmid": "28858897",
+   "class": "focused",
+   "group": "Other",
+   "note": "Saran 2018 Anesth Analg: anaesthetic management of bronchial thermoplasty for severe uncontrolled asthma — 19 treatments in 7 patients."
+  }
+ ]
+}

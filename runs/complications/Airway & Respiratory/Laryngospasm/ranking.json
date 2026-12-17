@@ -1,0 +1,271 @@
+{
+ "run_id": "20260924T051856Z-complications-airway-respiratory-laryngospasm",
+ "tier_a_note": "Intrinsically anaesthetic crisis: run without the perioperative filter from the start, with anchor 'laryngospasm'. MeSH resolved to Laryngismus (D007826), the correct heading. Tier A 48, nominated 37 and guideline 8 fully captured; the default window held no whole-complication laryngospasm review, so the ladder was applied once (--widen-years 25 --append; Tier A 167 hits, all fetched), which added the Orliaguet 2012 Anesthesiology case-scenario review (ranked as the overview despite its 'case reports' publication type because it is the standard teaching piece) and two labelled near-overviews. The default-window Tier A yield is dominated by paediatric perioperative respiratory adverse-event studies. Older Tier A trials on laryngeal reflexes (Oberer 2005, Erb 2010 and 2013, Mihara 2014 lidocaine meta-analysis) sit outside the focused window and appear only in the search log.",
+ "journals_nominated": [
+  {
+   "nlm": "Paediatr Anaesth",
+   "why": "Paediatric anaesthesia journal: laryngeal reflex physiology, extubation timing, airway topicalisation and sedation adverse-event registries."
+  },
+  {
+   "nlm": "Laryngoscope",
+   "why": "ENT journal: laryngeal adductor reflex physiology and post-tonsillectomy respiratory complications."
+  },
+  {
+   "nlm": "Resuscitation",
+   "why": "Resuscitation-science journal for hypoxic cardiac arrest from airway obstruction."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'laryngospasm' -> Laryngismus (D007826): exact.",
+  "term_substitutions": [
+   "none — workbook item used verbatim."
+  ],
+  "society_guidance": [
+   "Association of Anaesthetists Quick Reference Handbook — laryngospasm and stridor card; society document, consult directly.",
+   "Gavel & Walker 2014 'Laryngospasm in anaesthesia' (Continuing Education in Anaesthesia, Critical Care & Pain) and Hampson-Evans 2008 / Alalami 2008 Paediatr Anaesth reviews — the standard teaching reviews; their journals or dates fall outside this run; consult directly.",
+   "[ANZCA PG09(G), 2023] sedation guideline (Tier C, ranked)."
+  ],
+  "see_also": "Complications: difficult airway / CICO (cross-cutting); perioperative upper airway obstruction (umbrella); negative-pressure pulmonary oedema; bronchospasm; perioperative cardiac arrest in children. Conditions: obstructive sleep apnoea; upper respiratory tract infection in children. Procedures: adenotonsillectomy; laser airway surgery.",
+  "tierc_refreshed": "2026-09-24: Association of Anaesthetists collection added to Tier C; entries appended without re-ranking PubMed articles."
+ },
+ "entries": [
+  {
+   "pmid": "22222477",
+   "class": "overview",
+   "note": "Orliaguet 2012 Anesthesiology 'Case scenario: perianesthetic management of laryngospasm in children' (widened pass): the teaching review — mechanism, risk factors, recognition, the treatment ladder (jaw thrust, CPAP, deepening, propofol, suxamethonium with and without IV access) and prevention. Read first."
+  },
+  {
+   "pmid": "38031494",
+   "class": "overview",
+   "note": "Cook 2024 Anaesthesia NAP7: airway and respiratory complications during anaesthesia and their association with perioperative cardiac arrest — laryngospasm as a leading precipitant in children (near-overview: registry analysis across all airway complications); open access.",
+   "near": true
+  },
+  {
+   "pmid": "23302983",
+   "class": "overview",
+   "note": "Cavallone 2013 Anesth Analg review (widened pass): extubation of the difficult airway and extubation failure — the emergence-phase context in which laryngospasm occurs (near-overview: extubation).",
+   "near": true
+  },
+  {
+   "pmid": "16408539",
+   "class": "overview",
+   "note": "Hagberg 2005 Best Pract Res Clin Anaesthesiol (widened pass): complications of managing the airway, including laryngospasm and negative-pressure pulmonary oedema (near-overview: all airway complications).",
+   "near": true
+  },
+  {
+   "pmid": "27984222",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "Society for Ambulatory Anesthesia (USA)",
+   "note": "SAMBA 2017 position statement: succinylcholine for emergency airway rescue (laryngospasm) in class B ambulatory facilities without dantrolene."
+  },
+  {
+   "pmid": "32132408",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "ESA/ESICM (Europe)",
+   "note": "ESA/ESICM 2020 non-invasive respiratory support in the hypoxaemic perioperative patient — post-laryngospasm hypoxaemia and negative-pressure pulmonary oedema; twin in Intensive Care Med.",
+   "twin_pmid": "32157356"
+  },
+  {
+   "pmid": "39293147",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "French consensus (Bonnet et al.)",
+   "note": "Bonnet 2024 J Clin Anesth: consensus indicators for anaesthesia-related severe morbidity, including laryngospasm requiring intervention; open access."
+  },
+  {
+   "pmid": "39089452",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Rasheed 2024 Anaesth Crit Care Pain Med meta-analysis: magnesium sulphate to prevent laryngospasm in children."
+  },
+  {
+   "pmid": "41216993",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Weba 2026 Paediatr Anaesth meta-analysis: topical lidocaine during airway manipulation in paediatric anaesthesia; open access."
+  },
+  {
+   "pmid": "32000978",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Yang 2020 BJA meta-analysis: intravenous lidocaine to prevent post-operative airway complications in adults; open access."
+  },
+  {
+   "pmid": "28108038",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Drake-Brockman 2017 Lancet RCT: tracheal tubes versus laryngeal mask airways and perioperative respiratory adverse events in infants; open access."
+  },
+  {
+   "pmid": "28183554",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "van Esch 2017 J Clin Anesth systematic review: laryngeal mask airway versus tracheal intubation — airway complications including laryngospasm; open access."
+  },
+  {
+   "pmid": "30059398",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "de Carvalho 2018 Anesth Analg meta-analysis: LMA versus other airway devices in children with upper respiratory tract infection."
+  },
+  {
+   "pmid": "33109925",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Chen 2020 Eur J Anaesthesiol meta-analysis: adverse respiratory events with sevoflurane versus desflurane in ambulatory surgery; open access."
+  },
+  {
+   "pmid": "32013332",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Pin-On 2020 Minerva Anestesiol non-inferiority RCT: desflurane versus sevoflurane for adverse respiratory events during LMA anaesthesia."
+  },
+  {
+   "pmid": "29916859",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Kowark 2018 Eur J Anaesthesiol multicentre RCT: emergence times and airway reactions with remifentanil and a laryngeal mask; open access."
+  },
+  {
+   "pmid": "35727620",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Lee 2022 Anaesthesia: facemask ventilation and vocal cord angle after neuromuscular blockade."
+  },
+  {
+   "pmid": "36727868",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Kim 2023 Anesth Analg RCT: tulobuterol patch and respiratory adverse events in paediatric tonsillectomy."
+  },
+  {
+   "pmid": "28974069",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Ramgolam 2017 BJA RCT (Perth): salbutamol premedication does not reduce perioperative respiratory adverse events in school-aged children; open access."
+  },
+  {
+   "pmid": "32358815",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Porter 2020 Paediatr Anaesth meta-analysis: respiratory adverse events with intravenous versus inhalational induction in children."
+  },
+  {
+   "pmid": "37792609",
+   "class": "focused",
+   "group": "Prevention: drugs, depth and airway device",
+   "note": "Gordon 2024 Paediatr Anaesth: it's time to stop using nitrous oxide for paediatric mask induction; open access."
+  },
+  {
+   "pmid": "39415757",
+   "class": "focused",
+   "group": "Extubation and emergence",
+   "note": "Kapoor 2025 Anaesth Intensive Care RCT: deep versus awake LMA removal and emergence delirium in paediatric tonsillectomy; open access."
+  },
+  {
+   "pmid": "42482634",
+   "class": "focused",
+   "group": "Extubation and emergence",
+   "note": "Okuyama 2026 Paediatr Anaesth: a four-stage neurological staging framework for timing paediatric tracheal extubation; open access."
+  },
+  {
+   "pmid": "42584948",
+   "class": "focused",
+   "group": "Extubation and emergence",
+   "note": "Silva 2026 Paediatr Anaesth meta-analysis with TSA: pre-extubation low-dose propofol in paediatric ENT procedures; open access."
+  },
+  {
+   "pmid": "28181336",
+   "class": "focused",
+   "group": "Extubation and emergence",
+   "note": "Erb 2017 Paediatr Anaesth: impact of high sevoflurane concentrations on laryngeal reflex responses."
+  },
+  {
+   "pmid": "41713686",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Evans 2026 Anaesth Crit Care Pain Med: performance of published risk scores for perioperative respiratory adverse events in a large paediatric cohort; open access."
+  },
+  {
+   "pmid": "39107163",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Luedeke 2025 BJA: development and validation of SPORC-C for post-operative respiratory complications in infants and children; open access."
+  },
+  {
+   "pmid": "41719519",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "von Ungern-Sternberg 2026 Anesth Analg: obesity, respiratory symptoms and posture and perioperative respiratory adverse events in children."
+  },
+  {
+   "pmid": "37659165",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Saynhalath 2023 J Clin Anesth: pre-operative respiratory symptoms and perioperative respiratory adverse events in children with positive viral testing."
+  },
+  {
+   "pmid": "30640246",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Virag 2019 Eur J Anaesthesiol: incidence of severe respiratory critical events in paediatric ENT surgery across Europe; open access."
+  },
+  {
+   "pmid": "33104443",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Endlich 2020 Anaesth Intensive Care: six-month audit of airway incidents in twelve ANZ tertiary hospitals; open access."
+  },
+  {
+   "pmid": "29750690",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Tariq 2018 Anesth Analg: perioperative respiratory adverse events by ethnicity in children under general anaesthesia."
+  },
+  {
+   "pmid": "35072305",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Boriosi 2022 Paediatr Anaesth: anticholinergics and serious adverse events, including laryngospasm, in paediatric procedural sedation."
+  },
+  {
+   "pmid": "33484030",
+   "class": "focused",
+   "group": "Risk prediction and epidemiology",
+   "note": "Graber 2021 Paediatr Anaesth: perioperative respiratory adverse events and difficult intubation in children with trisomy 21."
+  },
+  {
+   "pmid": "36326774",
+   "class": "focused",
+   "group": "Rescue: drugs and airway access",
+   "note": "Pai 2023 Minerva Anestesiol systematic review: should rocuronium and sugammadex replace succinylcholine for airway emergencies in class B ambulatory settings?"
+  },
+  {
+   "pmid": "31567318",
+   "class": "focused",
+   "group": "Rescue: drugs and airway access",
+   "note": "Garcia-Marcinkiewicz 2020 Anesth Analg: neuromuscular blocking drug use and ventilation technique in the Pediatric Difficult Intubation Registry."
+  },
+  {
+   "pmid": "42632161",
+   "class": "focused",
+   "group": "Rescue: drugs and airway access",
+   "note": "Senbruna 2026 J Clin Anesth: a tracheal tube in the hypopharynx as a rescue ventilation technique in children."
+  },
+  {
+   "cid": "pg09-g-sedation-2023",
+   "class": "anzca",
+   "note": "ANZCA PG09(G) 2023 procedural sedation guideline — laryngospasm as a sedation airway emergency requiring an immediately available practitioner skilled in its management."
+  },
+  {
+   "cid": "quick-reference-handbook-2023-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists Quick Reference Handbook 2023, card 3-6 Laryngospasm and stridor v.1 (p.19) — the crisis card: remove stimulus, CPAP 100% oxygen with jaw thrust, deepen (propofol), then suxamethonium with atropine cover in children; escalation to 3-3 CICO."
+  }
+ ]
+}

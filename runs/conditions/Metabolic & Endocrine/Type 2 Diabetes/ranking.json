@@ -1,0 +1,392 @@
+{
+ "run_id": "20260923T060840Z-conditions-metabolic-endocrine-type-2-diabetes",
+ "tier_a_note": "Default 10-year window held one genuine whole-condition overview (Crowley 2023 BJA), so the ladder was applied once (--widen-years 25 --append; Tier A 110 hits, all fetched). The widened pass added Robertshaw & Hall 2006 Anaesthesia (genuine) and Sebranek 2013 BJA (glycaemic-control near-overview). The ladder is topped up with labelled near-overviews on drug management (Preiser 2020), ambulatory management (Cornelius 2017) and outcomes (Drayton 2022). The AAGBI 2015 guideline (Barker, Anaesthesia) and the CPOC 2021 guideline are not MeSH-anchored to type 2 diabetes and did not match; both are listed under society guidance.",
+ "journals_nominated": [
+  {
+   "nlm": "Diabetes Care",
+   "why": "ADA's journal: the pharmacology and outcome evidence for GLP-1 and SGLT2 agents that now dominate perioperative diabetes decisions."
+  },
+  {
+   "nlm": "J Clin Endocrinol Metab",
+   "why": "Endocrine Society journal carrying the mechanistic reviews on GLP-1-induced delayed gastric emptying (Jalleh, Adelaide) and SGLT2i ketoacidosis."
+  },
+  {
+   "nlm": "Diabet Med",
+   "why": "Home of the Joint British Diabetes Societies inpatient and perioperative guidelines and the STOIC-D perioperative glycaemia work."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'Type 2 Diabetes' resolved to Diabetes Mellitus, Type 2 (D003924) — correct and specific; note that documents indexed only under the parent 'Diabetes Mellitus' (AAGBI 2015, CPOC 2021, JBDS 2016) fall outside this anchor. All strands fully captured (Tier A 73, Tier B 10, nominated 10, guideline 29) under --max 200.",
+  "term_substitutions": [
+   "none — workbook item used verbatim; the row has no aliases."
+  ],
+  "society_guidance": [
+   "ADS/ANZCA 2022 perioperative diabetes and hyperglycaemia guidelines (Tier C, ranked) — the primary ANZ reference.",
+   "Centre for Perioperative Care (CPOC) 2021 'Guideline for perioperative care for people with diabetes mellitus undergoing elective and emergency surgery' (UK) — supersedes the AAGBI 2015 guideline (Barker et al., Anaesthesia 2015) and the JBDS 2012/2016 perioperative guidelines (the 2012 edition, PMID 22288687, is in this run and is not ranked because superseded); consult directly.",
+   "ASA 2023 consensus-based guidance on pre-operative management of GLP-1 receptor agonists and the 2024 multisociety (ASA/AGA/ASMBS/ISPCOP/SOAP) clinical practice guidance — not in this run; consult directly alongside the 2025 ANZ recommendations.",
+   "TGA/FDA product advice on SGLT2 inhibitor hold intervals (3 days; 4 days for ertugliflozin) — referenced by the ranked ANZ alert and the SPAQI 2026 statement."
+  ],
+  "see_also": "Conditions: Chronic Kidney Disease (SGLT2 inhibitors are now renal therapy); Ischaemic Heart Disease (silent ischaemia); Obesity; Gestational Diabetes (the JBDS antenatal-steroid guidance, PMID 30152588, returned here belongs to that topic). Procedures: bariatric surgery. Complications: pulmonary aspiration; diabetic ketoacidosis / euglycaemic ketoacidosis; perioperative hypoglycaemia."
+ },
+ "entries": [
+  {
+   "pmid": "37061429",
+   "class": "overview",
+   "note": "Crowley 2023 BJA narrative review: the evidence behind current guidelines — pre-operative assessment and optimisation (HbA1c thresholds), perioperative handling of insulin and oral agents, intra-operative glycaemic targets and post-operative care. Read first; open access."
+  },
+  {
+   "pmid": "17090240",
+   "class": "overview",
+   "note": "Robertshaw & Hall 2006 Anaesthesia 'Diabetes mellitus: anaesthetic management' (widened pass): the classic whole-condition review — pathophysiology, end-organ assessment, glucose-insulin regimens, day-of-surgery scheduling; open access."
+  },
+  {
+   "pmid": "24335396",
+   "class": "overview",
+   "note": "Sebranek 2013 BJA (widened pass): perioperative glycaemic control — dysglycaemia phenotypes, targets and insulin strategies across the perioperative period (near-overview: glucose management rather than the whole condition).",
+   "near": true
+  },
+  {
+   "pmid": "32667156",
+   "class": "overview",
+   "note": "Preiser 2020 Anesthesiology review: perioperative management of oral glucose-lowering drugs in type 2 diabetes — class-by-class hold/continue logic including SGLT2 inhibitors and GLP-1 agonists (near-overview: drug management only); open access.",
+   "near": true
+  },
+  {
+   "pmid": "28128657",
+   "class": "overview",
+   "note": "Cornelius 2017 Anesth Prog part 2: pharmacology of diabetes drugs and guideline-based perioperative management for ambulatory anaesthesia (near-overview: ambulatory setting, dental-anaesthesia journal); open access.",
+   "near": true
+  },
+  {
+   "pmid": "35300865",
+   "class": "overview",
+   "note": "Drayton 2022 BJA scoping review: what diabetes does to perioperative outcomes across surgical specialties — the risk case for optimisation (near-overview: outcomes rather than management); open access.",
+   "near": true
+  },
+  {
+   "pmid": "40814081",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "anz",
+   "issuing_body": "ADS/ANZCA/GESA/NACOS (Australia and New Zealand)",
+   "note": "2025 ADS/ANZCA/GESA/NACOS clinical practice recommendations on peri-procedural GLP-1/GIP receptor agonist use — the Australasian standard for fasting, gastric ultrasound and airway planning; the same document sits in Resources as a Tier C row; open access, Anaesth Intensive Care."
+  },
+  {
+   "pmid": "42067493",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "SPAQI (USA, multidisciplinary)",
+   "note": "SPAQI 2026 consensus on perioperative SGLT2 inhibitor management — hold intervals, ketone monitoring and mitigation of euglycaemic ketoacidosis, reconciling FDA and multisociety advice."
+  },
+  {
+   "pmid": "29555547",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "SFAR/SFD (France)",
+   "note": "SFAR/SFD 2018 — intra-operative period: intravenous insulin syringe protocols for type 1 and type 2 diabetes, targets 5-10 mmol/L, pump handling; open access."
+  },
+  {
+   "pmid": "29559408",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "SFAR/SFD (France)",
+   "note": "SFAR/SFD 2018 — definitions and pathophysiology of perioperative hyperglycaemia; the primer for the management parts (the pre-operative part of the series is not in this run); open access."
+  },
+  {
+   "pmid": "41840846",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "uk",
+   "issuing_body": "JBDS-IP (UK)",
+   "note": "JBDS-IP 2026 guideline on diabetes management in metabolic-bariatric surgery — pre-operative optimisation, drug adjustment and remission follow-up; open access."
+  },
+  {
+   "pmid": "31401070",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "French bariatric expert Delphi (SOFFCO-MM partners, France)",
+   "note": "French 2020 practical guidelines for perioperative type 2 diabetes management around bariatric surgery (two-round Delphi); open access."
+  },
+  {
+   "pmid": "33714600",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "SPAQI (USA)",
+   "note": "SPAQI 2021 consensus on pre-operative management of endocrine, hormonal and urologic medications — includes the diabetes drug classes among many; open access."
+  },
+  {
+   "pmid": "31682518",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "AACE/TOS/ASMBS/OMA/ASA (USA)",
+   "note": "AACE 2019 update of perioperative nutritional, metabolic and non-surgical support for bariatric procedures — supersedes the 2013 and 2008 editions also returned in this run."
+  },
+  {
+   "pmid": "38740566",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Milder 2024 Anaesthesia narrative review: GLP-1 RA pharmacology, delayed gastric emptying and the aspiration question — the balanced anaesthetic reference; open access."
+  },
+  {
+   "pmid": "39418085",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Jalleh 2024 J Clin Endocrinol Metab (Adelaide): clinical consequences of delayed gastric emptying with GLP-1 RAs and tirzepatide — the physiology behind the ANZ recommendations; open access."
+  },
+  {
+   "pmid": "37874648",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Joshi 2024 Anesth Analg: anaesthetic considerations with a gastrointestinal focus — the post-ASA-guidance practical view."
+  },
+  {
+   "pmid": "40378603",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Li 2025 J Clin Anesth narrative review: risks, recommendations and future directions for patients on GLP-1 RAs."
+  },
+  {
+   "pmid": "38298102",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Gariani 2024 Eur J Anaesthesiol: GLP-1 RAs in the perioperative period — implications for the anaesthesiologist; open access."
+  },
+  {
+   "pmid": "38446466",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Sen 2024 JAMA Surg: gastric ultrasound cross-sectional study — GLP-1 RA use associated with increased residual gastric content despite fasting; open access."
+  },
+  {
+   "pmid": "42087044",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Chen 2026 Can J Anaesth meta-analysis of prospective studies: effect of GLP-1 RAs on gastric emptying half-time; open access."
+  },
+  {
+   "pmid": "37466909",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Sherwin 2023 Can J Anaesth: gastric ultrasound in volunteers recently started on semaglutide — residual solids after an 8-h fast; open access."
+  },
+  {
+   "pmid": "36870274",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Silveira 2023 J Clin Anesth: semaglutide and residual gastric content at elective upper endoscopy — the retrospective signal that started the debate."
+  },
+  {
+   "pmid": "42618722",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Mendez-Pino 2026 Can J Anaesth multicentre: fasting duration and retained gastric contents at endoscopy in GLP-1 RA users."
+  },
+  {
+   "pmid": "40940281",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Wu 2026 BJA TriNetX propensity-matched: pre-operative GLP-1 RA use and perioperative cardiorespiratory complications and mortality in type 2 diabetes; open access."
+  },
+  {
+   "pmid": "42585629",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Choi 2026 Anesthesiology observational: pre-operative GLP-1 RA use and post-operative outcomes before the 2023 ASA guidance."
+  },
+  {
+   "pmid": "39704067",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Aschen 2025 Ann Surg multicentre cohort: perioperative GLP-1 RA prescriptions, surgical complications and readmission in diabetic patients; open access."
+  },
+  {
+   "pmid": "40145463",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Lam 2025 Anaesth Intensive Care: webAIRS incident series involving GLP-1 agonist users — the ANZ safety signal; open access."
+  },
+  {
+   "pmid": "42711215",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "O'Brien 2026 BJA: delayed gastric emptying in adolescents on GLP-1 RAs under standard fasting."
+  },
+  {
+   "pmid": "38843460",
+   "class": "focused",
+   "group": "GLP-1 receptor agonists: gastric emptying and aspiration risk",
+   "note": "Drucker 2024 Diabetes Care: efficacy and safety of GLP-1 medicines for type 2 diabetes and obesity — the pharmacology background including tirzepatide."
+  },
+  {
+   "pmid": "39506202",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Stewart 2025 Anaesthesia narrative review: perioperative effects of SGLT2 inhibitors and the existing guidelines on hold intervals."
+  },
+  {
+   "pmid": "28786838",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Peacock 2018 Anesth Analg review: perioperative considerations for SGLT2 inhibitors in type 2 diabetes — the first anaesthetic synthesis."
+  },
+  {
+   "pmid": "40305034",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Tallarico 2025 JAMA Surg multicentre: post-operative euglycaemic ketoacidosis, AKI and mortality among long-term SGLT2i users versus non-users; open access."
+  },
+  {
+   "pmid": "41084418",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Wu 2026 Anaesthesia TriNetX: pre-operative SGLT2i use and post-operative adverse events in type 2 diabetes."
+  },
+  {
+   "pmid": "37541949",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Steinhorn 2023 BJA: dose-dependent relationship between SGLT2i hold time and post-operative anion-gap acidosis; open access."
+  },
+  {
+   "pmid": "32302001",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Fleming 2020 J Clin Endocrinol Metab: evolving evidence of diabetic ketoacidosis with SGLT2 inhibitors — mechanisms and precipitants including surgery."
+  },
+  {
+   "pmid": "40414168",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Wen 2025 J Clin Anesth infographic: SGLT2i-associated perioperative ketoacidosis (SAPKA) — incidence and a management pathway."
+  },
+  {
+   "pmid": "41401740",
+   "class": "focused",
+   "group": "SGLT2 inhibitors and euglycaemic ketoacidosis",
+   "note": "Kolland 2026 J Clin Anesth: pre-operative SGLT2i therapy and AKI after urgent CABG — causal-inference analysis; open access."
+  },
+  {
+   "pmid": "37526194",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Cochrane 2023: perioperative glycaemic control for people with diabetes undergoing surgery — intensive versus conventional targets; open access."
+  },
+  {
+   "pmid": "35129526",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Carlsson 2023 Ann Surg: continuous glucose monitoring reveals perioperative hypoglycaemia in most diabetic patients having major surgery."
+  },
+  {
+   "pmid": "29230803",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Polderman 2018 Anaesthesia RCT: liraglutide premedication versus GIK infusion versus insulin bolus for type 2 diabetes in non-cardiac surgery; open access."
+  },
+  {
+   "pmid": "28183563",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Demma 2017 J Clin Anesth: basal glargine dose adjustment and perioperative glucose in ambulatory surgery."
+  },
+  {
+   "pmid": "32833858",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Corcoran 2021 Eur J Anaesthesiol PADDAG RCT (Australia/Hong Kong): 4 versus 8 mg dexamethasone and perioperative glucose stratified by diabetes status."
+  },
+  {
+   "pmid": "42168817",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Ho 2026 Diabet Med STOIC-D Surgery sub-study: patterns and drivers of perioperative glycaemic variability at an Australian quaternary centre; open access."
+  },
+  {
+   "pmid": "31335979",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Makino 2019 Diabet Med GLOLIA RCT: low-dose liraglutide added to insulin for perioperative control in cardiac surgery."
+  },
+  {
+   "pmid": "27841946",
+   "class": "focused",
+   "group": "Peri-operative glycaemic targets, insulin regimens and monitoring",
+   "note": "Reyes-Umpierrez 2017 J Clin Endocrinol Metab: intensive versus conservative glucose targets after CABG — inflammation, oxidative stress and complications; open access."
+  },
+  {
+   "pmid": "42191528",
+   "class": "focused",
+   "group": "Oral and injectable agents: withhold or continue",
+   "note": "Buggy 2026 BJA MOPED secondary analysis (21 countries): continuing versus withholding glucose-lowering drugs before elective surgery and days alive and at home; open access."
+  },
+  {
+   "pmid": "30044293",
+   "class": "focused",
+   "group": "Oral and injectable agents: withhold or continue",
+   "note": "Gasanova 2018 Anesth Analg RCT: continuing oral hypoglycaemics before ambulatory surgery lowered perioperative glucose without hypoglycaemia."
+  },
+  {
+   "pmid": "38517762",
+   "class": "focused",
+   "group": "Oral and injectable agents: withhold or continue",
+   "note": "Paredes 2024 Anesth Analg: chronic metformin use and post-operative delirium after major non-cardiac surgery."
+  },
+  {
+   "pmid": "30442257",
+   "class": "focused",
+   "group": "Diabetic end-organ disease and anaesthetic implications",
+   "note": "Sperna Weiland 2018 BJA: sevoflurane anaesthesia and already-impaired cerebral autoregulation in type 2 diabetes; open access."
+  },
+  {
+   "pmid": "29361256",
+   "class": "focused",
+   "group": "Diabetic end-organ disease and anaesthetic implications",
+   "note": "Thiruvenkatarajan 2018 Anaesth Intensive Care: sevoflurane and transmural dispersion of repolarisation (Tp-e) in type 2 diabetes; open access."
+  },
+  {
+   "pmid": "29858510",
+   "class": "focused",
+   "group": "Diabetic end-organ disease and anaesthetic implications",
+   "note": "Baeriswyl 2018 Anaesthesia: prolonged popliteal sciatic block duration in diabetic peripheral neuropathy."
+  },
+  {
+   "pmid": "29589414",
+   "class": "focused",
+   "group": "Diabetic end-organ disease and anaesthetic implications",
+   "note": "Cuvillon 2019 Minerva Anestesiol: axillary block duration with mepivacaine in diabetic and renal-failure patients."
+  },
+  {
+   "pmid": "36427486",
+   "class": "focused",
+   "group": "Other",
+   "note": "van Wilpe 2023 J Clin Anesth: type 1 and the less common types of diabetes — what differs for the anaesthetist; open access."
+  },
+  {
+   "pmid": "32870301",
+   "class": "focused",
+   "group": "Other",
+   "note": "Arterburn 2020 JAMA review: benefits and risks of bariatric surgery in adults, including type 2 diabetes remission."
+  },
+  {
+   "cid": "ads-anzca-perioperative-diabetes-and-hyperglycaemia-guidelines-adults-november-2",
+   "class": "anzca",
+   "note": "ADS/ANZCA 2022 (v2) perioperative diabetes and hyperglycaemia guidelines for adults — the Australasian perioperative pathway: HbA1c thresholds, drug handling, insulin infusions, discharge."
+  },
+  {
+   "cid": "ads-adea-anzca-nzssd-dka-sglt2i-alert-ver-may-2023",
+   "class": "anzca",
+   "note": "ADS/ADEA/ANZCA/NZSSD May 2023 alert on diabetic ketoacidosis with SGLT2 inhibitors — the ANZ hold-interval and ketone-monitoring advice."
+  },
+  {
+   "cid": "clinical-practice-recommendations-periprocedural-glp-1ra-use-apr-2025",
+   "class": "anzca",
+   "note": "ADS/ANZCA/GESA/NACOS April 2025 peri-procedural GLP-1RA recommendations — the Resources copy of the document published as Hocking 2025 (ranked above as a guideline)."
+  }
+ ]
+}

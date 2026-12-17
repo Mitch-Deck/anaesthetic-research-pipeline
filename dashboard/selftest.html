@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard self-test</title>
+<link rel="stylesheet" href="app.css">
+<style>.ok{color:#006300}.fail{color:#d03b3b}li{font-family:ui-monospace,Menlo,monospace;font-size:13px}</style>
+</head>
+<body>
+<main class="view">
+  <h1>review.js self-test</h1>
+  <p class="muted small">Synthetic review (no clinical content). Every line should be green.</p>
+  <ul id="out" class="plain"></ul>
+</main>
+<script type="module">
+import { parseReview, applyTicks, setFrontMatter, tickState, topicKey, norm, SEL_RE } from './js/review.js';
+
+const FIXTURE = `---
+run_id: r1
+domain: conditions
+category: Cardiac
+item: Aortic Stenosis
+candidates: runs/conditions/Cardiac/Aortic Stenosis/candidates.json
+folder: Medical Research/Medical Conditions/Cardiac/Aortic Stenosis
+preselected: 1,3
+status: open
+created: 2026-09-23T00:00:00Z
+collected:
+---
+# Aortic Stenosis — literature review (conditions / Cardiac)
+
+> Target folder: \`Medical Research/Medical Conditions/Cardiac/Aortic Stenosis\`
+> Tick \`[x]\` to download; untick to skip.
+
+> **Note:** ladder applied once.
+
+## Selection — tick to download (2 scored pick(s) pre-ticked)
+
+### Whole-condition overviews
+
+- [x] **2021 — Smith J — Br J Anaesth** — Article 1 | with pipe — and a — dash — Tier A — 🔓 — 12 cites — *best overview — read first* ⭐1 <!-- sel pmid=1 -->
+- [ ] **2020 — Jones K — Anaesthesia** — Article 2 — Tier A — 🔒 — 3 cites — *second* <!-- sel pmid=2 -->
+
+### Major guidelines
+
+- [x] **2022 — Doe A — Eur Heart J** — Guideline 3 — Tier B — 🔓 — 40 cites — *ESC (EU) 2022* ⭐2 <!-- sel pmid=3 -->
+
+### Focused adjuncts
+
+#### Haemodynamics
+
+- [ ] **2019 — Roe B — Anesth Analg** — Focused 4 — Tier A — · — *narrow* <!-- sel pmid=4 -->
+
+#### Other
+
+- [ ] **2018 — Poe C — J Clin Anesth** — Focused 5 — Tier other — 🔓 <!-- sel pmid=5 -->
+
+### College and society documents (Tier C — ANZCA and Association of Anaesthetists documents already in Resources; a tick = copy the PDF into the topic folder and cite it in SUMMARY.md)
+
+- [ ] **PG07 Pre-anaesthesia consultation 2024** — ANZCA — p.3, p.7 — *pre-op* <!-- sel cid=pg07 -->
+
+<details><summary>Other retrieved articles — not ranked, tick to download anyway (1)</summary>
+
+- [ ] **2017 — Zed Q — Anaesthesia** — Unranked 6 — Tier A — 🔓 <!-- sel pmid=6 -->
+
+</details>
+
+## Why these picks — weighted score (3 overview slots + 1 guideline slot; no filler)
+
+Tier A first.
+
+- ⭐1 **2021 — Smith J — Br J Anaesth** — Article 1 | with pipe — and a — dash — slot: overview — **70** = tier A 30 · 2021 (5 y) +12 · 12 cites +3 · overview +10 · 1st in class +8
+  - region eu inferred from note
+- ⭐2 **2022 — Doe A — Eur Heart J** — Guideline 3 — slot: guideline — **41** = tier B 12 · 2022 (4 y) +12 · region eu +3
+- _only 1 overview eligible_
+
+## Search log — every article retrieved
+
+| # | PMID | Link | Title | Tier | Strands | Journal | Year | First author | OA | Publisher | DOI | PMCID |
+|---:|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/1/) | Article 1 \\| with pipe — and a — dash | A | tierA | Br J Anaesth | 2021 | Smith J | 🔓 | Elsevier | 10.1/1 |  |
+| 2 | — | \`extracted/x.md\` | PG07 Pre-anaesthesia consultation 2024 | C | tierC | ANZCA | 2024 | — | — | ANZCA | — | — |
+
+**Excluded as retracted (1):** 99 (Retracted thing…)
+
+<details><summary>Queries</summary>
+
+- **tierA** — t — 3 fetched of 9 total — journals: Br J Anaesth
+
+  \`\`\`
+  x AND y
+  \`\`\`
+
+</details>
+
+<details><summary>Abstract snippets</summary>
+
+- **1** — Long abstract one.
+- **2** —
+
+</details>
+
+## Agent notes
+
+- **MeSH:** Aortic Valve Stenosis — searched as “aortic stenosis”
+- **MeSH check:** ok
+
+_Render warnings:_ ranking.json carries legacy 'preselect' flags
+`;
+
+const out = document.getElementById('out');
+let fails = 0;
+function check(name, cond, detail) {
+  const li = document.createElement('li');
+  li.className = cond ? 'ok' : 'fail';
+  li.textContent = `${cond ? '✓' : '✗'} ${name}${cond ? '' : ' — ' + (detail || '')}`;
+  out.appendChild(li);
+  if (!cond) fails++;
+}
+
+const r = parseReview(FIXTURE);
+check('front matter', r.meta.run_id === 'r1' && r.meta.item === 'Aortic Stenosis' && r.meta.collected === '', JSON.stringify(r.meta));
+check('preselected list', JSON.stringify(r.meta.preselected) === '["1","3"]');
+check('title', r.title.startsWith('Aortic Stenosis — literature review'));
+check('intro + note', r.intro.length === 2 && r.tierANote === 'ladder applied once.');
+check('7 items', Object.keys(r.items).length === 7, Object.keys(r.items).join(','));
+check('all parsed', Object.values(r.items).every((i) => i.parsed), Object.values(r.items).filter((i) => !i.parsed).map((i) => i.id).join(','));
+const i1 = r.items['1'];
+check('item 1 title with pipes and dashes', i1.title === 'Article 1 | with pipe — and a — dash', i1.title);
+check('item 1 fields', i1.year === '2021' && i1.firstAuthor === 'Smith J' && i1.journal === 'Br J Anaesth' && i1.tier === 'A' && i1.oa === 'open' && i1.cites === 12 && i1.star === 1 && i1.checked, JSON.stringify(i1));
+check('item 1 note with dash', i1.note === 'best overview — read first', i1.note);
+check('item 2 closed, unchecked', r.items['2'].oa === 'closed' && !r.items['2'].checked && r.items['2'].cites === 3);
+check('item 4 unknown OA + no cites', r.items['4'].oa === 'unknown' && r.items['4'].cites === null && r.items['4'].group === 'Haemodynamics');
+check('item 5 tier other, no note', r.items['5'].tier === 'other' && r.items['5'].note === '' && r.items['5'].group === 'Other');
+check('cid item', r.items['pg07'].kind === 'cid' && r.items['pg07'].label === 'PG07 Pre-anaesthesia consultation 2024' && r.items['pg07'].pages === 'p.3, p.7' && r.items['pg07'].note === 'pre-op');
+check('other section', r.otherCount === 1 && r.items['6'].section === 'other');
+check('sections order', r.selection.map((s) => s.kind).join(',') === 'overview,guideline,focused,anzca,other', r.selection.map((s) => s.kind).join(','));
+check('focused groups', r.selection[2].groups.map((g) => g.name).join(',') === 'Haemodynamics,Other');
+check('picks', r.picks.length === 2 && r.picks[0].score === 70 && r.picks[0].breakdown.length === 5 && r.picks[0].notes[0] === 'region eu inferred from note' && r.picks[0].id === '1', JSON.stringify(r.picks));
+check('pick warnings', r.pickWarnings[0] === 'only 1 overview eligible');
+check('search log 2 rows', r.searchLog.length === 2 && r.searchLog[0].title === 'Article 1 | with pipe — and a — dash' && r.searchLog[0].doi === '10.1/1' && r.searchLog[1].tier === 'C' && r.searchLog[1].pmid === '', JSON.stringify(r.searchLog));
+check('retracted line', r.retracted.startsWith('**Excluded as retracted (1)'));
+check('queries captured', r.queriesMd.some((l) => l.includes('x AND y')));
+check('snippets', r.snippets['1'] === 'Long abstract one.' && r.snippets['2'] === '');
+check('agent notes', r.agentNotesMd.length === 2);
+check('render warnings', r.warnings.length === 1);
+
+// ticks
+const t2 = applyTicks(FIXTURE, { '1': false, '6': true, 'pg07': true });
+const a = FIXTURE.split('\n'), b = t2.split('\n');
+const diff = a.map((l, i) => [l, b[i]]).filter(([x, y]) => x !== y);
+check('applyTicks changes exactly 3 lines', diff.length === 3 && a.length === b.length, String(diff.length));
+check('only the box char changed', diff.every(([x, y]) => x.length === y.length && x.replace(/\[[ x]\]/, '[?]') === y.replace(/\[[ x]\]/, '[?]')));
+const ts = tickState(t2);
+check('tick state after apply', ts['1'] === false && ts['6'] === true && ts['pg07'] === true && ts['3'] === true);
+check('applyTicks no-op returns same text', applyTicks(FIXTURE, {}) === FIXTURE && applyTicks(FIXTURE, { '1': true }) === FIXTURE);
+let threw = false; try { applyTicks(FIXTURE, { '999': true }); } catch (e) { threw = true; }
+check('unknown id throws', threw);
+const crlf = FIXTURE.replace(/\n/g, '\r\n');
+const t3 = applyTicks(crlf, { '2': true });
+check('CRLF preserved', t3.includes('\r\n') && tickState(t3)['2'] === true && t3.split('\r\n').length === crlf.split('\r\n').length);
+
+// front matter
+const f = setFrontMatter(FIXTURE, { reviewed: '2026-09-23T10:00:00Z' });
+check('setFrontMatter appends reviewed', f.startsWith('---\nrun_id: r1') && /\ncollected: ?\nreviewed: 2026-09-23T10:00:00Z\n---\n# Aortic/.test(f), JSON.stringify(f.slice(0, 260)));
+const f2 = setFrontMatter(f, { status: 'collected', reviewed: 'x' });
+check('setFrontMatter replaces in place', f2.includes('\nstatus: collected\n') && f2.includes('\nreviewed: x\n') && !f2.includes('status: open'));
+check('round trip parse after edits', parseReview(f2).meta.status === 'collected' && Object.keys(parseReview(t2).items).length === 7);
+
+// naming
+check('norm', norm('Airway Trauma (upper & lower) Affecting Ventilation') === 'airway trauma affecting ventilation' && norm('Cardiac & Cardiovascular') === 'cardiac and cardiovascular');
+check('topicKey', topicKey('conditions', 'Cardiac', 'Pulmonary Hypertension') === 'conditions|cardiac|pulmonary hypertension');
+check('SEL_RE rejects two-line items', !SEL_RE.test('- [ ] **x** — y') && SEL_RE.test('- [x] a <!-- sel pmid=1 -->'));
+
+const h = document.createElement('p');
+h.className = fails ? 'fail' : 'ok';
+h.textContent = fails ? `${fails} check(s) failed` : 'All checks passed';
+out.parentNode.insertBefore(h, out);
+</script>
+</body>
+</html>

@@ -1,0 +1,2777 @@
+{
+  "schema": 2,
+  "run_id": "20260923T061403Z-conditions-obstetric-pre-eclampsia-and-eclampsia",
+  "created_at": "2026-09-23T06:15:51Z",
+  "topic": {
+    "domain": "conditions",
+    "category": "Obstetric",
+    "item": "Pre-Eclampsia And Eclampsia",
+    "aliases": [
+      "Eclampsia"
+    ],
+    "search_term": "Pre-Eclampsia",
+    "noun": "condition",
+    "folder": "Medical Research/Medical Conditions/Obstetric/Pre-Eclampsia And Eclampsia",
+    "term_substitutions": [],
+    "society_guidance": []
+  },
+  "mesh": [
+    {
+      "uid": "68011225",
+      "heading": "Pre-Eclampsia",
+      "entry_terms": [
+        "Pre-Eclampsia",
+        "Pre Eclampsia",
+        "Preeclampsia",
+        "Pregnancy Toxemias",
+        "Pregnancy Toxemia",
+        "Toxemia, Pregnancy",
+        "Edema-Proteinuria-Hypertension Gestosis",
+        "Edema Proteinuria Hypertension Gestosis",
+        "Gestosis, Edema-Proteinuria-Hypertension",
+        "Hypertension-Edema-Proteinuria Gestosis",
+        "Gestosis, Hypertension-Edema-Proteinuria",
+        "Hypertension Edema Proteinuria Gestosis",
+        "Proteinuria-Edema-Hypertension Gestosis",
+        "Gestosis, Proteinuria-Edema-Hypertension",
+        "Proteinuria Edema Hypertension Gestosis",
+        "EPH Complex",
+        "EPH Toxemias",
+        "EPH Toxemia",
+        "Toxemia, EPH",
+        "Toxemias, EPH",
+        "EPH Gestosis",
+        "Gestosis, EPH",
+        "Toxemias, Pregnancy",
+        "Toxemia Of Pregnancy",
+        "Of Pregnancies, Toxemia",
+        "Of Pregnancy, Toxemia",
+        "Pregnancies, Toxemia Of",
+        "Pregnancy, Toxemia Of",
+        "Toxemia Of Pregnancies",
+        "Preeclampsia Eclampsia 1",
+        "1, Preeclampsia Eclampsia",
+        "1s, Preeclampsia Eclampsia",
+        "Eclampsia 1, Preeclampsia",
+        "Eclampsia 1s, Preeclampsia",
+        "Preeclampsia Eclampsia 1s"
+      ],
+      "scope": "A complication of PREGNANCY, characterized by a complex of symptoms including maternal HYPERTENSION and PROTEINURIA with or without pathological EDEMA. Symptoms may range between mild and severe. Pre-eclampsia usually occurs after the 20th week of gestation, but may develop before this time in the presence of trophoblastic disease.",
+      "match": "heading",
+      "tree_numbers": [
+        "C12.050.703.395.249"
+      ]
+    }
+  ],
+  "settings": {
+    "years": 10,
+    "guideline_years": 25,
+    "max_per_strand": 200,
+    "periop_filter": true,
+    "crisis_anchors": null,
+    "nominated_journals": [
+      "Am J Obstet Gynecol",
+      "BJOG",
+      "Obstet Gynecol"
+    ],
+    "tier_a_journals": [
+      "Anaesthesia",
+      "Br J Anaesth",
+      "BJA Educ",
+      "Anesthesiology",
+      "Anesth Analg",
+      "Anaesth Intensive Care",
+      "Can J Anaesth",
+      "Eur J Anaesthesiol",
+      "J Clin Anesth",
+      "Reg Anesth Pain Med",
+      "Anaesth Crit Care Pain Med",
+      "Int J Obstet Anesth",
+      "Minerva Anestesiol",
+      "Best Pract Res Clin Anaesthesiol"
+    ],
+    "tier_b_journals": [
+      "N Engl J Med",
+      "Lancet",
+      "JAMA",
+      "BMJ",
+      "Ann Intern Med",
+      "JAMA Intern Med",
+      "Cochrane Database Syst Rev",
+      "Ann Surg",
+      "JAMA Surg",
+      "Br J Surg",
+      "Intensive Care Med",
+      "Crit Care Med",
+      "Am J Respir Crit Care Med",
+      "Circulation",
+      "Eur Heart J",
+      "J Am Coll Cardiol"
+    ]
+  },
+  "queries": [
+    {
+      "strand": "tierA",
+      "term": "(\"Pre-Eclampsia\"[MeSH Terms] OR (Pre-Eclampsia)) AND (\"perioperative\"[Title/Abstract] OR \"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"perioperative management\"[All Fields]) AND (\"Anaesthesia\"[Journal] OR \"Br J Anaesth\"[Journal] OR \"BJA Educ\"[Journal] OR \"Anesthesiology\"[Journal] OR \"Anesth Analg\"[Journal] OR \"Anaesth Intensive Care\"[Journal] OR \"Can J Anaesth\"[Journal] OR \"Eur J Anaesthesiol\"[Journal] OR \"J Clin Anesth\"[Journal] OR \"Reg Anesth Pain Med\"[Journal] OR \"Anaesth Crit Care Pain Med\"[Journal] OR \"Int J Obstet Anesth\"[Journal] OR \"Minerva Anestesiol\"[Journal] OR \"Best Pract Res Clin Anaesthesiol\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "Anaesthesia",
+        "Br J Anaesth",
+        "BJA Educ",
+        "Anesthesiology",
+        "Anesth Analg",
+        "Anaesth Intensive Care",
+        "Can J Anaesth",
+        "Eur J Anaesthesiol",
+        "J Clin Anesth",
+        "Reg Anesth Pain Med",
+        "Anaesth Crit Care Pain Med",
+        "Int J Obstet Anesth",
+        "Minerva Anestesiol",
+        "Best Pract Res Clin Anaesthesiol"
+      ],
+      "started_at": "2026-09-23T06:14:06Z",
+      "hits": 37,
+      "total_hits": 37
+    },
+    {
+      "strand": "tierB",
+      "term": "(\"Pre-Eclampsia\"[MeSH Terms] OR (Pre-Eclampsia)) AND (\"perioperative\"[Title/Abstract] OR \"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"perioperative management\"[All Fields]) AND (\"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"Ann Intern Med\"[Journal] OR \"JAMA Intern Med\"[Journal] OR \"Cochrane Database Syst Rev\"[Journal] OR \"Ann Surg\"[Journal] OR \"JAMA Surg\"[Journal] OR \"Br J Surg\"[Journal] OR \"Intensive Care Med\"[Journal] OR \"Crit Care Med\"[Journal] OR \"Am J Respir Crit Care Med\"[Journal] OR \"Circulation\"[Journal] OR \"Eur Heart J\"[Journal] OR \"J Am Coll Cardiol\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "N Engl J Med",
+        "Lancet",
+        "JAMA",
+        "BMJ",
+        "Ann Intern Med",
+        "JAMA Intern Med",
+        "Cochrane Database Syst Rev",
+        "Ann Surg",
+        "JAMA Surg",
+        "Br J Surg",
+        "Intensive Care Med",
+        "Crit Care Med",
+        "Am J Respir Crit Care Med",
+        "Circulation",
+        "Eur Heart J",
+        "J Am Coll Cardiol"
+      ],
+      "started_at": "2026-09-23T06:14:12Z",
+      "hits": 1,
+      "total_hits": 1
+    },
+    {
+      "strand": "nominated",
+      "term": "(\"Pre-Eclampsia\"[MeSH Terms] OR (Pre-Eclampsia)) AND (\"perioperative\"[Title/Abstract] OR \"anaesthesia\"[Title/Abstract] OR \"anesthesia\"[Title/Abstract] OR \"anaesthetic\"[Title/Abstract] OR \"anesthetic\"[Title/Abstract] OR \"intraoperative\"[Title/Abstract] OR \"perioperative management\"[All Fields]) AND (\"Am J Obstet Gynecol\"[Journal] OR \"BJOG\"[Journal] OR \"Obstet Gynecol\"[Journal]) AND (\"last 10 years\"[PDat])",
+      "max": 200,
+      "journals": [
+        "Am J Obstet Gynecol",
+        "BJOG",
+        "Obstet Gynecol"
+      ],
+      "started_at": "2026-09-23T06:14:14Z",
+      "hits": 3,
+      "total_hits": 3
+    },
+    {
+      "strand": "guideline",
+      "term": "((((\"Pre-Eclampsia\"[MeSH Terms]) AND (\"Perioperative Care\"[MeSH Terms] OR \"perioperative\"[Title/Abstract] OR \"peri-operative\"[Title/Abstract] OR \"noncardiac surgery\"[Title/Abstract] OR \"non-cardiac surgery\"[Title/Abstract]) AND (\"Practice Guideline\"[Publication Type] OR \"Guideline\"[Publication Type] OR \"Consensus Development Conference\"[Publication Type]))) OR (((\"noncardiac surgery\"[Title] OR \"non-cardiac surgery\"[Title] OR \"perioperative\"[Title] OR \"peri-operative\"[Title]) AND (\"guideline\"[Title] OR \"guidelines\"[Title] OR \"consensus\"[Title] OR \"recommendations\"[Title]) AND (\"Pre-Eclampsia\"[MeSH Terms] OR \"urogenital\"[Title])))) AND (\"last 25 years\"[PDat])",
+      "max": 50,
+      "journals": [],
+      "started_at": "2026-09-23T06:14:19Z",
+      "hits": 1,
+      "total_hits": 1
+    },
+    {
+      "strand": "seed",
+      "term": "fetch-pmids: 35066406,38763516,32443079,34602381,33861047",
+      "max": 5,
+      "journals": [],
+      "started_at": "2026-09-23T06:14:20Z",
+      "hits": 5,
+      "total_hits": 5
+    }
+  ],
+  "seed_pmids": [
+    "35066406",
+    "38763516",
+    "32443079",
+    "34602381",
+    "33861047"
+  ],
+  "results": [
+    {
+      "pmid": "39807917",
+      "title": "Perioperative Management of Patients with Preeclampsia: A Comprehensive Review.",
+      "journal": "Anesthesiology",
+      "year": "2025",
+      "first_author": "Dennis AT",
+      "doi": "10.1097/ALN.0000000000005296",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Pregnancy",
+        "Pre-Eclampsia",
+        "Female",
+        "Perioperative Care",
+        "Cesarean Section",
+        "Anesthesia, Obstetrical"
+      ],
+      "abstract": "Preeclampsia is a common condition of pregnancy characterized by hypertension complicated by cerebral, cardiac, hepatic, renal, hematologic, and placental dysfunction. Patients with preeclampsia frequently undergo cesarean delivery, the most common major surgical procedure in the world. They represent a high-risk perioperative cohort suffering significant preventable morbidity and mortality. This review focuses on the anesthesiologist's role, through a perioperative lens, in reducing maternal complications through management of hypertension and strategies for preserving the function of the brain, heart, liver, kidney, hematologic and coagulation systems, and placenta in patients with preeclampsia undergoing cesarean delivery. Preeclampsia-specific resuscitation, individualized fluid administration, safe neuraxial and general anesthesia, and management of intraoperative bleeding are discussed along with strategies for postoperative analgesia, thromboprophylaxis, and antihypertensive agents in patients who breastfeed. This review discusses recently recognized postoperative deterioration in maternal mental health, the possibility of myocardial injury after cesarean delivery, and the need for long-term cardiometabolic follow-up.",
+      "abstract_snippet": "Preeclampsia is a common condition of pregnancy characterized by hypertension complicated by cerebral, cardiac, hepatic, renal, hematologic, and placental dysfunction. Patients with preeclampsia frequently undergo cesarean delivery, the most common major surgical procedure in the world. They represent a high-risk perioperative cohort suffering significant preventable morbidity and mortality. This …",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39807917/",
+      "doi_url": "https://doi.org/10.1097/ALN.0000000000005296",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 17,
+      "openalex_id": "https://openalex.org/W4406344790",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:24Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1097",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "35659948",
+      "title": "Preeclampsia diagnosis and management.",
+      "journal": "Best Pract Res Clin Anaesthesiol",
+      "year": "2022",
+      "first_author": "Overton E",
+      "doi": "10.1016/j.bpa.2022.02.003",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Abruptio Placentae",
+        "Eclampsia",
+        "Female",
+        "Humans",
+        "Infant, Newborn",
+        "Placenta",
+        "Pre-Eclampsia",
+        "Pregnancy"
+      ],
+      "abstract": "Preeclampsia is a severe manifestation of maternal hypertensive disease affecting 2-8% of pregnancies. The disease places women at risk of women at risk of life-threatening events, including cerebral hemorrhage, pulmonary edema, acute kidney injury, hepatic failure or rupture, disseminated intravascular coagulation, eclampsia, and placental abruption. In addition to the maternal disease burden, increased fetal morbidity and mortality occurs due to iatrogenic preterm delivery, fetal growth restriction, and placental abruption. Magnesium therapy for seizure prophylaxis and blood pressure control to limit cardiovascular and cerebrovascular morbidity are the cornerstone of treatment. Interdisciplinary planning and management are crucial to optimizing patient outcomes.",
+      "abstract_snippet": "Preeclampsia is a severe manifestation of maternal hypertensive disease affecting 2-8% of pregnancies. The disease places women at risk of women at risk of life-threatening events, including cerebral hemorrhage, pulmonary edema, acute kidney injury, hepatic failure or rupture, disseminated intravascular coagulation, eclampsia, and placental abruption. In addition to the maternal disease burden, in…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35659948/",
+      "doi_url": "https://doi.org/10.1016/j.bpa.2022.02.003",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 65,
+      "openalex_id": "https://openalex.org/W4211181240",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:26Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "33300322",
+      "title": "Anesthetic management of peripartum cardiomyopathy.",
+      "journal": "Minerva Anestesiol",
+      "year": "2021",
+      "first_author": "Turnbull D",
+      "doi": "10.23736/S0375-9393.20.14703-5",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Anesthetics",
+        "Cardiomyopathies",
+        "Female",
+        "Humans",
+        "Peripartum Period",
+        "Pregnancy",
+        "Pregnancy Complications, Cardiovascular",
+        "Puerperal Disorders"
+      ],
+      "abstract": "INTRODUCTION: Peripartum cardiomyopathy (PPCM) is a rare idiopathic cardiomyopathy frequently presenting with heart failure secondary to left ventricular systolic dysfunction towards the end of pregnancy or in the months following delivery. Within the published literature, there are case reports extolling the safety of both regional and general anesthetic interventions in PPCM. However, there is an absence of high-quality evidence to define a suitable paradigm for peri-operative care. In the absence of a large prospective case series or clinical trials, the synthesis of clinical data from published case reports provides an opportunity to distil published clinical data and explore the effect of clinical interventions. EVIDENCE ACQUISITION: A systematic search of English articles English language case reports published between 1986 and 2020 within multiple databases. Clinical data was extracted and aggregated into a database for analysis. EVIDENCE SYNTHESIS: Gestational hypertension and pre-eclampsia were pre-partum risk factors. 403 case reports provided 466 individual cases from 48 countries. Neither regional nor general anesthetic interventions in the peripartum period have a discernible impact on the outcome of patients with PPCM. Rapid unpredictable deterioration in the peripartum period, requiring mechanical cardiac support or heart transplantation is described. The mortality of PPCM is 5-6%. CONCLUSIONS: Patients with PPCM are at risk of rapid unpredictable decline. Management within specialist centers should be considered. Although the data is unsuitable to provide a comprehensive paradigm for the anesthetic and critical care management of PPCM, the observations provide a direction for future clinical audits and trials.",
+      "abstract_snippet": "INTRODUCTION: Peripartum cardiomyopathy (PPCM) is a rare idiopathic cardiomyopathy frequently presenting with heart failure secondary to left ventricular systolic dysfunction towards the end of pregnancy or in the months following delivery. Within the published literature, there are case reports extolling the safety of both regional and general anesthetic interventions in PPCM. However, there is a…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33300322/",
+      "doi_url": "https://doi.org/10.23736/S0375-9393.20.14703-5",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 4,
+      "openalex_id": "https://openalex.org/W3112480386",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:28Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Edizioni Minerva Medica",
+        "doi_prefix": "10.23736",
+        "source": "crossref-cache"
+      }
+    },
+    {
+      "pmid": "32062527",
+      "title": "Analgesia use among 984 women with preeclampsia: A retrospective observational single-center study.",
+      "journal": "J Clin Anesth",
+      "year": "2020",
+      "first_author": "Beilin Y",
+      "doi": "10.1016/j.jclinane.2020.109741",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "mesh_terms": [
+        "Analgesia",
+        "Anesthesia, Obstetrical",
+        "Female",
+        "Humans",
+        "New York City",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Retrospective Studies"
+      ],
+      "abstract": "STUDY OBJECTIVE: To determine the incidence of platelet count <100,000 mm-3 and percentage decrease in platelet count in the 72 h prior to delivery in women with preeclampsia. DESIGN: Retrospective analysis of all women with preeclampsia who presented to the labor floor during calendar years 2012-2015. SETTING: Academic medical center in New York City, United States. PATIENTS: Nine hundred and eighty four women with preeclampsia. MEASUREMENTS: Data collected included all platelet counts recorded for a period of 72 h prior to delivery. Demographic data, laboratory data including complete blood count with platelets, blood urea nitrogen (BUN) Creatinine (CR), alanine aminotransferase (ALT), aspartate aminotransferase (AST), International Normalization Ratio (INR), and fibrinogen level, placement of neuraxial anesthesia and presence of epidural hematoma were also recorded. MAIN RESULTS: We identified 984 women with preeclampsia who had a median presenting platelet count of 195,000 mm-3 [151,000-233,000] and a final platelet count of 193,000 mm-3 [147,000-233,000]. Platelets did not decrease significantly over the 72 h with a median change of 0 [-8-5.0] and a median % change of 0 [-4.1-2.6]. 64 (6.5%) patients had a platelet count <100,000 mm-3, 21 (2.1%) had a platelet count <70,000 mm-3, and 5 (0.5%) had a platelet count <50,000 mm-3. Neuraxial anesthesia was placed in 40/64 women with platelet count <100,000 mm-3 and there were no cases of epidural or spinal hematoma. CONCLUSIONS: These findings suggest that the incidence of thrombocytopenia in women with preeclampsia, especially platelet count <70,000 mm-3, is uncommon as is further decrease in platelet count after admission.",
+      "abstract_snippet": "STUDY OBJECTIVE: To determine the incidence of platelet count <100,000 mm-3 and percentage decrease in platelet count in the 72 h prior to delivery in women with preeclampsia. DESIGN: Retrospective analysis of all women with preeclampsia who presented to the labor floor during calendar years 2012-2015. SETTING: Academic medical center in New York City, United States. PATIENTS: Nine hundred and eig…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32062527/",
+      "doi_url": "https://doi.org/10.1016/j.jclinane.2020.109741",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 9,
+      "openalex_id": "https://openalex.org/W3005680647",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:30Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "29352624",
+      "title": "Anesthetic management of two parturients with cerebral palsy and prior selective dorsal rhizotomy.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2018",
+      "first_author": "Aiudi CM",
+      "doi": "10.1016/j.ijoa.2017.12.003",
+      "pmcid": "",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Analgesia, Epidural",
+        "Analgesia, Obstetrical",
+        "Anesthesia, Epidural",
+        "Anesthesia, Obstetrical",
+        "Cerebral Palsy",
+        "Cesarean Section",
+        "Female",
+        "Humans",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Rhizotomy",
+        "Spinal Nerve Roots"
+      ],
+      "abstract": "Selective dorsal rhizotomy is a surgical spine procedure used to reduce spasticity in patients with upper motor neuron dysfunction caused by conditions such as cerebral palsy. The optimal anesthetic approach for obstetric patients who have undergone a selective dorsal rhizotomy is unknown. The use and efficacy of neuraxial anesthesia in these patients has not been described. We describe the use of neuraxial anesthesia in two patients with prior selective dorsal rhizotomy. Unless contraindicated for other reasons, a neuraxial anesthetic approach appears to be an effective option in patients with a history of a selective dorsal rhizotomy.",
+      "abstract_snippet": "Selective dorsal rhizotomy is a surgical spine procedure used to reduce spasticity in patients with upper motor neuron dysfunction caused by conditions such as cerebral palsy. The optimal anesthetic approach for obstetric patients who have undergone a selective dorsal rhizotomy is unknown. The use and efficacy of neuraxial anesthesia in these patients has not been described. We describe the use of…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29352624/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2017.12.003",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 2,
+      "openalex_id": "https://openalex.org/W2771447227",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:31Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "34469334",
+      "title": "Effective Dose of Prophylactic Oxytocin Infusion During Cesarean Delivery in 90% Population of Nonlaboring Patients With Preeclampsia Receiving Magnesium Sulfate Therapy and Normotensives: An Up-Down Sequential Allocation Dose-Response Study.",
+      "journal": "Anesth Analg",
+      "year": "2022",
+      "first_author": "Tyagi A",
+      "doi": "10.1213/ANE.0000000000005701",
+      "pmcid": "",
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Analgesics",
+        "Blood Pressure",
+        "Cesarean Section",
+        "Dose-Response Relationship, Drug",
+        "Female",
+        "Humans",
+        "Infusions, Intravenous",
+        "Magnesium Sulfate",
+        "Oxytocin",
+        "Pre-Eclampsia",
+        "Pre-Exposure Prophylaxis",
+        "Pregnancy",
+        "Prospective Studies",
+        "Treatment Outcome",
+        "Young Adult"
+      ],
+      "abstract": "BACKGROUND: Oxytocin administration during cesarean delivery is the first-line therapy for the prevention of uterine atony. Patients with preeclampsia may receive magnesium sulfate, a drug with known tocolytic effects, for seizure prophylaxis. However, no study has evaluated the minimum effective dose of oxytocin during cesarean delivery in women with preeclampsia. METHODS: This study compared the effective dose in 90% population (ED90) of oxytocin infusion for achieving satisfactory uterine tone during cesarean delivery in nonlaboring patients with preeclampsia who were receiving magnesium sulfate treatment with a control group of normotensives who were not receiving magnesium sulfate. This prospective dual-arm dose-finding study was based on a 9:1 biased sequential allocation design. Oxytocin infusion was initiated at 13 IU/h, on clamping of the umbilical cord, in the first patient of each group. Uterine tone was graded as satisfactory or unsatisfactory by the obstetrician at 4 minutes after initiation of oxytocin infusion. The dose of oxytocin infusion for subsequent patients was decided according to the response exhibited by the previous patient in the group; it was increased by 2 IU/h after unsatisfactory response or decreased by 2 IU/h or maintained at the same level after satisfactory response, in a ratio of 1:9. Oxytocin-associated side effects were also evaluated. Dose-response data for the groups were evaluated using a log-logistic function and ED90 estimates were derived from fitted equations using the delta method. RESULTS: The ED90 of oxytocin was significantly greater for the preeclampsia group (n = 27) than for the normotensive group (n = 40) (24.9 IU/h [95% confidence interval {CI}, 22.4-27.5] and 13.9 IU/h [95% CI, 12.4-15.5], respectively); the difference in dose requirement was 10.9 IU/h (95% CI, 7.9-14.0; P < .001). The number of patients with oxytocin-related hypotension, defined as a decrease in systolic blood pressure >20% from baseline or to <90 mm Hg, was significantly greater in the preeclampsia group (92.6% vs 62.5%; P = .030), while other side effects such as ST-T depression, nausea/vomiting, headache, and flushing, were not significantly different. There was no significant difference in the need for additional uterotonic or uterine massage, estimated blood loss, and need for re-exploration for uncontrolled bleeding. CONCLUSIONS: Patients with preeclampsia receiving preoperative magnesium therapy need a greater intraoperative dose of oxytocin to achieve satisfactory contraction of the uterus after fetal delivery, as compared to normotensives.",
+      "abstract_snippet": "BACKGROUND: Oxytocin administration during cesarean delivery is the first-line therapy for the prevention of uterine atony. Patients with preeclampsia may receive magnesium sulfate, a drug with known tocolytic effects, for seizure prophylaxis. However, no study has evaluated the minimum effective dose of oxytocin during cesarean delivery in women with preeclampsia. METHODS: This study compared the…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34469334/",
+      "doi_url": "https://doi.org/10.1213/ANE.0000000000005701",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 16,
+      "openalex_id": "https://openalex.org/W3196957158",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:33Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1213",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "38212208",
+      "title": "Spinal anaesthesia for caesarean section in a patient with eclampsia and posterior reversible encephalopathy syndrome.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2024",
+      "first_author": "Kielty J",
+      "doi": "10.1016/j.ijoa.2023.103971",
+      "pmcid": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "mesh_terms": [
+        "Pregnancy",
+        "Female",
+        "Humans",
+        "Eclampsia",
+        "Posterior Leukoencephalopathy Syndrome",
+        "Cesarean Section",
+        "Anesthesia, Spinal",
+        "Pre-Eclampsia",
+        "Anesthesia, Obstetrical"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38212208/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2023.103971",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W4389974976",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:35Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "35190176",
+      "title": "Prophylactic norepinephrine or phenylephrine infusion for bradycardia and post-spinal anaesthesia hypotension in patients with preeclampsia during Caesarean delivery: a randomised controlled trial.",
+      "journal": "Br J Anaesth",
+      "year": "2022",
+      "first_author": "Guo L",
+      "doi": "10.1016/j.bja.2022.01.027",
+      "pmcid": "",
+      "publication_types": [
+        "Letter",
+        "Randomized Controlled Trial"
+      ],
+      "mesh_terms": [
+        "Anesthesia, Obstetrical",
+        "Anesthesia, Spinal",
+        "Bradycardia",
+        "Cesarean Section",
+        "Female",
+        "Humans",
+        "Hypotension",
+        "Norepinephrine",
+        "Phenylephrine",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Vasoconstrictor Agents"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35190176/",
+      "doi_url": "https://doi.org/10.1016/j.bja.2022.01.027",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 32,
+      "openalex_id": "https://openalex.org/W4212882412",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1016/j.bja.2022.01.027",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:37Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "33349490",
+      "title": "Hypoxaemia during tracheal intubation in patients with hypertensive disorders of pregnancy: analysis of data from an obstetric airway management registry.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2021",
+      "first_author": "Smit MI",
+      "doi": "10.1016/j.ijoa.2020.10.012",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Airway Management",
+        "Female",
+        "Humans",
+        "Hypertension, Pregnancy-Induced",
+        "Hypoxia",
+        "Intubation, Intratracheal",
+        "Oxygen Saturation",
+        "Pregnancy",
+        "Registries"
+      ],
+      "abstract": "BACKGROUND: In South Africa, hypertensive disorders of pregnancy are the leading cause of maternal mortality. More than 50% of anaesthesia-related maternal deaths are attributed to complications of airway management. We compared the prevalence and risk factors for hypoxaemia during induction of general anaesthesia in parturients with and without hypertensive disorders of pregnancy. We hypothesised that hypertensive disorders of pregnancy are associated with desaturation during tracheal intubation. METHODS: Data from 402 cases in a multicentre obstetric airway management registry were analysed. The prevalence of peri-induction hypoxaemia (SpO2 <90%) was compared in patients with and without hypertensive disorders of pregnancy. Quantile regression of SpO2 nadir was performed to identify confounding variables associated with, and mediators of, hypoxaemia. RESULTS: In the cohort of 402 cases, hypoxaemia occurred in 19% with and 9% without hypertension (estimated risk difference, 10%; 95% CI 2% to 17%; P=0.005). Quantile regression demonstrated a lower SpO2 nadir associated with hypertensive disorders of pregnancy as body mass index increased. Room-air oxygen saturation, Mallampati grade, and number of intubation attempts were associated with the relationship. CONCLUSIONS: Clinically significant oxygen desaturation during airway management occurred twice as often in patients with hypertensive disorders of pregnancy, compounded by increasing body mass index. Intermediary factors in the pathway from hypertension to hypoxaemia were also identified.",
+      "abstract_snippet": "BACKGROUND: In South Africa, hypertensive disorders of pregnancy are the leading cause of maternal mortality. More than 50% of anaesthesia-related maternal deaths are attributed to complications of airway management. We compared the prevalence and risk factors for hypoxaemia during induction of general anaesthesia in parturients with and without hypertensive disorders of pregnancy. We hypothesised…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33349490/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2020.10.012",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 14,
+      "openalex_id": "https://openalex.org/W3097937114",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "green",
+        "pdf_url": "https://open.uct.ac.za/bitstreams/54531db1-24af-4da5-9ec3-eda832e8f418/download",
+        "landing_url": "https://open.uct.ac.za/bitstreams/54531db1-24af-4da5-9ec3-eda832e8f418/download",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:39Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "28625300",
+      "title": "Preeclampsia in 2017: Obstetric and Anaesthesia Management.",
+      "journal": "Best Pract Res Clin Anaesthesiol",
+      "year": "2017",
+      "first_author": "Hofmeyr R",
+      "doi": "10.1016/j.bpa.2016.12.002",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Anesthesia, Conduction",
+        "Anesthesia, General",
+        "Anesthesia, Obstetrical",
+        "Anesthesiologists",
+        "Female",
+        "Humans",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Resuscitation"
+      ],
+      "abstract": "In many centres, anaesthesia now incorporates perioperative medicine. Preeclampsia is a perioperative medical challenge requiring a multi-disciplinary team. New definitions stress the rapid progression of the disease and highlight the importance of early detection. Anaesthesiologists should understand the pathophysiology of the disease and develop the ultrasound skills required to assist in the assessment of disease severity. This facilitates the choice of anaesthesia method and perioperative management in complicated cases. Regional anaesthesia remains central, but there are important developments in the practice of general anaesthesia, if indicated. Appropriate haemodynamic monitoring should be established. Anaesthesiologists should also lead the resuscitation team in the management of cardiorespiratory failure and coagulopathy.",
+      "abstract_snippet": "In many centres, anaesthesia now incorporates perioperative medicine. Preeclampsia is a perioperative medical challenge requiring a multi-disciplinary team. New definitions stress the rapid progression of the disease and highlight the importance of early detection. Anaesthesiologists should understand the pathophysiology of the disease and develop the ultrasound skills required to assist in the as…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28625300/",
+      "doi_url": "https://doi.org/10.1016/j.bpa.2016.12.002",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 38,
+      "openalex_id": "https://openalex.org/W2567184185",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:41Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "31257034",
+      "title": "Epidemiology of obstetric critical illness.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2019",
+      "first_author": "Einav S",
+      "doi": "10.1016/j.ijoa.2019.05.010",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Critical Care",
+        "Critical Illness",
+        "Female",
+        "Humans",
+        "Intensive Care Units",
+        "Pregnancy",
+        "Pregnancy Complications"
+      ],
+      "abstract": "Obstetric intensive care unit (ICU) admissions comprise only a small part of severe maternal morbidity. The incidence rate of both remains relatively unclear due to inconsistent definitions across publications, although this has begun to be addressed. There is a relative paucity of information regarding disease-specific survival following obstetric ICU admission, but outcomes are clearly related to the cause of admission and the quality of care. The ratio between maternal near-miss cases (many of whom are admitted to ICUs) and maternal death may provide insight into the preventability of death. Hemorrhage and pre-eclampsia constitute the leading causes of ICU admission and have relatively low mortality rates, perhaps demonstrating the impact of informed care in managing obstetric critical illness. Obstetric sepsis, heart disease and anesthesia complications should be the focus of future research. The incidence of obstetric sepsis has been increasing in the last decade, with mortality rates remaining relatively high. The incidence of obstetric heart disease is increasing and maternal complications have been attributed to fractionated care of mothers within this category. Anesthesia complications remain a predominant cause of maternal death and likely intensive care admission. Data are lacking regarding the relative proportion of cases per disease that remain treated outside the ICU; and the outcomes of various management strategies. The only study of the health status of survivors of obstetric ICU admission revealed that six months after hospital discharge, one in five women still had a poorer health-related quality of life than those of a reference age- and sex-matched cohort.",
+      "abstract_snippet": "Obstetric intensive care unit (ICU) admissions comprise only a small part of severe maternal morbidity. The incidence rate of both remains relatively unclear due to inconsistent definitions across publications, although this has begun to be addressed. There is a relative paucity of information regarding disease-specific survival following obstetric ICU admission, but outcomes are clearly related t…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31257034/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2019.05.010",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 53,
+      "openalex_id": "https://openalex.org/W2945566172",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:43Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "29520867",
+      "title": "Randomised double-blind comparison of bolus phenylephrine or ephedrine for treatment of hypotension in women with pre-eclampsia undergoing caesarean section.",
+      "journal": "Anaesthesia",
+      "year": "2018",
+      "first_author": "Mohta M",
+      "doi": "10.1111/anae.14268",
+      "pmcid": "",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "mesh_terms": [
+        "Acid-Base Imbalance",
+        "Acidosis",
+        "Adult",
+        "Anesthesia, Obstetrical",
+        "Anesthesia, Spinal",
+        "Blood Pressure",
+        "Cesarean Section",
+        "Double-Blind Method",
+        "Ephedrine",
+        "Female",
+        "Heart Rate",
+        "Humans",
+        "Hypotension",
+        "Infant, Newborn",
+        "Phenylephrine",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Treatment Outcome",
+        "Vasoconstrictor Agents"
+      ],
+      "abstract": "Treatment of post-spinal hypotension during caesarean section assumes special concern in pre-eclamptic patients due to a compromised fetoplacental circulation and increased risk of placental hypoperfusion. Phenylephrine and ephedrine are the most commonly used vasopressors, although the best choice is still not clear. We studied 80 pre-eclamptic women with a singleton pregnancy who underwent caesarean section with spinal anaesthesia, and who developed hypotension defined as a decrease in systolic arterial pressure ≥ 20% from baseline or absolute value < 100 mmHg. Women were randomly allocated to receive phenylephrine 50 μg or ephedrine 4 mg boluses for treatment of hypotension. Blood pressure changes following vasopressor administration were similar in both groups, but heart rate remained higher after ephedrine at all time-points. The primary outcome measure of umbilical artery pH was 7.26 (0.11) in the phenylephrine group and 7.25 (0.09) in the ephedrine group (p = 0.86). The incidence of neonatal acidosis (umbilical artery pH < 7.20) was 9 (22.5%) in the phenylephrine group and 11 (27.5%) in the ephedrine group (p = 0.80). Other secondary outcome measures were comparable. In conclusion, phenylephrine 50 μg and ephedrine 4 mg, administered as intravenous boluses to treat post-spinal hypotension during caesarean section in pre-eclamptic patients, resulted in similar fetal acid-base values, were equally effective in treating hypotension and were associated with good maternal and neonatal outcome.",
+      "abstract_snippet": "Treatment of post-spinal hypotension during caesarean section assumes special concern in pre-eclamptic patients due to a compromised fetoplacental circulation and increased risk of placental hypoperfusion. Phenylephrine and ephedrine are the most commonly used vasopressors, although the best choice is still not clear. We studied 80 pre-eclamptic women with a singleton pregnancy who underwent caesa…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29520867/",
+      "doi_url": "https://doi.org/10.1111/anae.14268",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 32,
+      "openalex_id": "https://openalex.org/W2791647775",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:45Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "32805470",
+      "title": "Congenital complete heart block in the setting of severe pre-eclampsia requiring urgent cesarean section.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2020",
+      "first_author": "Preston D",
+      "doi": "10.1016/j.ijoa.2020.07.012",
+      "pmcid": "",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Anesthesia, Epidural",
+        "Anesthesia, Obstetrical",
+        "Anesthesia, Spinal",
+        "Cesarean Section",
+        "Female",
+        "Heart Block",
+        "Humans",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Pregnancy Complications, Cardiovascular"
+      ],
+      "abstract": "Congenital complete heart block is a rare phenomenon that may be discovered during pregnancy in patients who were previously asymptomatic. Peripartum management of these patients mandates a multidisciplinary approach with careful planning regarding indications for pacing, appropriate anesthetic technique, and contingency planning. Approaches to anesthetic management for congenital complete heart block have been described, but management in association with severe pre-eclampsia has not been reported. We describe the anesthetic management of a parturient with complete heart block who presented with severe pre-eclampsia requiring urgent cesarean section.",
+      "abstract_snippet": "Congenital complete heart block is a rare phenomenon that may be discovered during pregnancy in patients who were previously asymptomatic. Peripartum management of these patients mandates a multidisciplinary approach with careful planning regarding indications for pacing, appropriate anesthetic technique, and contingency planning. Approaches to anesthetic management for congenital complete heart b…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32805470/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2020.07.012",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 1,
+      "openalex_id": "https://openalex.org/W3044221146",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:47Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "35341661",
+      "title": "The venous system during pregnancy. Part 2: clinical implications.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2022",
+      "first_author": "Tsen LC",
+      "doi": "10.1016/j.ijoa.2022.103274",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Anesthesia, Obstetrical",
+        "Anesthesia, Spinal",
+        "Cesarean Section",
+        "Female",
+        "Humans",
+        "Hypotension",
+        "Pre-Eclampsia",
+        "Pregnancy"
+      ],
+      "abstract": "Maternal positioning, medications, and other modulations to the venous system can affect maternal and fetal well-being. The venous system is a dynamic reservoir for blood volume, in which a virtual point of conversion between unstressed volume (Vu) and stressed volume (Vs) exists. The anatomic and physiologic changes associated with hypotension (e.g. supine and neuraxial technique-induced), hypertension (e.g. preeclampsia), and fluid management (e.g. early recovery after cesarean delivery protocols) are opportunities to consider the important role of the venous system in pregnancy.",
+      "abstract_snippet": "Maternal positioning, medications, and other modulations to the venous system can affect maternal and fetal well-being. The venous system is a dynamic reservoir for blood volume, in which a virtual point of conversion between unstressed volume (Vu) and stressed volume (Vs) exists. The anatomic and physiologic changes associated with hypotension (e.g. supine and neuraxial technique-induced), hypert…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35341661/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2022.103274",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 6,
+      "openalex_id": "https://openalex.org/W4214595798",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:49Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "30336973",
+      "title": "What's New in Obstetric Anesthesia: a focus on maternal morbidity and mortality.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2019",
+      "first_author": "Bateman BT",
+      "doi": "10.1016/j.ijoa.2018.09.004",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Anesthesia, Obstetrical",
+        "Female",
+        "Humans",
+        "Maternal Mortality",
+        "Morbidity",
+        "Postpartum Hemorrhage",
+        "Pre-Eclampsia",
+        "Pregnancy"
+      ],
+      "abstract": "The Ostheimer lecture is given each year at the annual meeting of the Society for Obstetric Anesthesia and Perinatology. It summarizes \"What's New in Obstetric Anesthesia\" based on a systematic evaluation of the relevant literature published in the previous calendar year. In this review I consider studies published in 2016 focused on the prevalence of, and risk factors for, maternal morbidity and mortality. I also discuss novel therapeutic approaches to the prevention and treatment of major sources of maternal morbidity and mortality.",
+      "abstract_snippet": "The Ostheimer lecture is given each year at the annual meeting of the Society for Obstetric Anesthesia and Perinatology. It summarizes \"What's New in Obstetric Anesthesia\" based on a systematic evaluation of the relevant literature published in the previous calendar year. In this review I consider studies published in 2016 focused on the prevalence of, and risk factors for, maternal morbidity and …",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30336973/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2018.09.004",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 9,
+      "openalex_id": "https://openalex.org/W2890147821",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "http://www.obstetanesthesia.com/article/S0959289X1830195X/pdf",
+        "landing_url": "http://www.obstetanesthesia.com/article/S0959289X1830195X/pdf",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:50Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "33832987",
+      "title": "Neonatal and early childhood outcomes following maternal anesthesia for cesarean section: a population-based cohort study.",
+      "journal": "Reg Anesth Pain Med",
+      "year": "2021",
+      "first_author": "Kearns RJ",
+      "doi": "10.1136/rapm-2020-102441",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Anesthesia, General",
+        "Cesarean Section",
+        "Child, Preschool",
+        "Cohort Studies",
+        "Female",
+        "Gestational Age",
+        "Humans",
+        "Infant, Newborn",
+        "Pregnancy",
+        "Resuscitation",
+        "Retrospective Studies"
+      ],
+      "abstract": "BACKGROUND: The fetus is vulnerable to maternal drug exposure. We determined associations of exposure to spinal, epidural, or general anesthesia on neonatal and childhood development outcomes during the first 1000 days of life. METHODS: Population-based study of all singleton, cesarean livebirths of 24+0 to 43+6 weeks gestation between January 2007 and December 2016 in Scotland, stratified by urgency with follow-up to age 2 years. Models were adjusted for: maternal age, weight, ethnicity, socioeconomic status, smoking, drug-use, induction, parity, previous cesarean or abortion, pre-eclampsia, gestation, birth weight, and sex. RESULTS: 140 866 mothers underwent cesarean section (41.2% (57,971/140,866) elective, 58.8% (82,895/140,866) emergency) with general anesthesia used in 3.2% (1877/57,971) elective and 9.8% (8158/82,895) of emergency cases. In elective cases, general anesthesia versus spinal was associated with: neonatal resuscitation (crude event rate 16.2% vs 1.9% (adjusted RR 8.20, 95% CI 7.20 to 9.33), Apgar <7 at 5 min (4.6% vs 0.4% (adjRR 11.44, 95% CI 8.88 to 14.75)), and neonatal admission (8.6% vs 4.9% (adjRR 1.65, 95% CI 1.40 to 1.94)). Associations were similar in emergencies; resuscitation (32.2% vs 12.3% (adjRR 2.40, 95% CI 2.30 to 2.50)), Apgar <7 (12.6% vs 2.8% (adjRR 3.87, 95% CI 3.56 to 4.20), and admission (31.6% vs 19.9% (adjRR 1.20, 95% CI 1.15 to 1.25). There was a weak association between general anesthesia in emergency cases and having ≥1 concern noted in developmental assessment at 2 years (21.0% vs 16.5% (adjRR 1.08, 95% CI 1.01 to 1.16)). CONCLUSIONS: General anesthesia for cesarean section, irrespective of urgency, is associated with neonatal resuscitation, low Apgar, and neonatal unit admission. Associations were strongest in non-urgent cases and at term. Further evaluation of long-term outcomes is warranted.",
+      "abstract_snippet": "BACKGROUND: The fetus is vulnerable to maternal drug exposure. We determined associations of exposure to spinal, epidural, or general anesthesia on neonatal and childhood development outcomes during the first 1000 days of life. METHODS: Population-based study of all singleton, cesarean livebirths of 24+0 to 43+6 weeks gestation between January 2007 and December 2016 in Scotland, stratified by urge…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33832987/",
+      "doi_url": "https://doi.org/10.1136/rapm-2020-102441",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 33,
+      "openalex_id": "https://openalex.org/W3151451739",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "green",
+        "pdf_url": "http://eprints.gla.ac.uk/238521/3/238521.pdf",
+        "landing_url": "http://eprints.gla.ac.uk/238521/3/238521.pdf",
+        "license": "cc-by-sa",
+        "checked_at": "2026-09-23T06:14:52Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "BMJ",
+        "doi_prefix": "10.1136",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "36934515",
+      "title": "The use of processed electroencephalography (pEEG) in obstetric anaesthesia: a narrative review.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2023",
+      "first_author": "Corner H",
+      "doi": "10.1016/j.ijoa.2023.103650",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Female",
+        "Humans",
+        "Pregnancy",
+        "Anesthesia, General",
+        "Anesthesia, Obstetrical",
+        "Anesthesiology",
+        "Anesthetics",
+        "Electroencephalography",
+        "Intraoperative Awareness",
+        "Incidence"
+      ],
+      "abstract": "Accidental awareness under general anaesthesia (AAGA) remains a major complication of anaesthesia. The incidence of AAGA during obstetric anaesthesia is high relative to other specialities. The use of processed electroencephalography (pEEG) in the form of \"depth of anaesthesia\" monitoring has been shown to reduce the incidence of AAGA in the non-obstetric population. The evidence for using pEEG to prevent AAGA in the obstetric population is poor and requires further exploration. Furthermore, pregnancy and disease states affecting the central nervous system, such as pre-eclampsia, may alter the interpretation of pEEG waveforms although this has not been fully characterised. National guidelines exist for pEEG monitoring with total intravenous anaesthesia and for \"high-risk\" cases regardless of technique, including the obstetric population. However, none of the currently available guidelines relates specifically to obstetric anaesthesia. Using pEEG monitoring for obstetric anaesthesia may also provide additional benefits beyond a reduction in risk of AAGA. These potential benefits include reduced postoperative nausea and vomiting, reduced anaesthetic agent use, and a shorter post-anaesthetic recovery stay. In addition, pEEG acts as a surrogate marker of cerebral perfusion, and thus as an additional monitor for impending cardiovascular collapse, as seen in amniotic fluid embolism. The subtle physiological and pathological changes in EEG activity that may occur during pregnancy are an unexplored research area in the context of anaesthetic pEEG monitors. We believe that the direction of clinical practice is moving towards greater use of pEEG monitoring and individualisation of anaesthesia.",
+      "abstract_snippet": "Accidental awareness under general anaesthesia (AAGA) remains a major complication of anaesthesia. The incidence of AAGA during obstetric anaesthesia is high relative to other specialities. The use of processed electroencephalography (pEEG) in the form of \"depth of anaesthesia\" monitoring has been shown to reduce the incidence of AAGA in the non-obstetric population. The evidence for using pEEG to…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36934515/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2023.103650",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 8,
+      "openalex_id": "https://openalex.org/W4323304866",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:54Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "27871550",
+      "title": "Carbetocin for prevention of postcesarean hemorrhage in women with severe preeclampsia: a before-after cohort comparison with oxytocin.",
+      "journal": "J Clin Anesth",
+      "year": "2016",
+      "first_author": "Nucci B",
+      "doi": "10.1016/j.jclinane.2016.08.017",
+      "pmcid": "",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Anesthesia, Spinal",
+        "Cesarean Section",
+        "Drug Substitution",
+        "Female",
+        "Humans",
+        "Oxytocics",
+        "Oxytocin",
+        "Postpartum Hemorrhage",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Retrospective Studies",
+        "Treatment Outcome",
+        "Young Adult"
+      ],
+      "abstract": "STUDY OBJECTIVE: The aim of the study was to compare the incidence of the use of additional uterotonics before and after the change of carbetocin to oxytocin for the prevention of postpartum hemorrhage after cesarean delivery in women with severe preeclampsia. DESIGN: This was an observational retrospective before-and-after study. SETTING: Operating room, postoperative recovery area. PATIENTS: Sixty women with severe preeclampsia undergoing cesarean delivery under spinal anesthesia; American Society of Anesthesiologists 3. INTERVENTIONS: Observational study. MEASUREMENTS: Blood pressure, heart rate, and biological data (hemoglobin, platelets, haptoglobin, prothrombin time index, activated partial thromboplastin time ratio, blood uric acid, aspartate aminotransferase, alanine aminotransferase, serum urea, serum creatinine, and albumin). MAIN RESULTS: The incidence of additional uterotonic administration in the carbetocin and oxytocin groups was 15% and 10%, respectively (P=.70). CONCLUSIONS: As carbetocin appears to be as effective and safe as oxytocin in preeclamptic women, its advantages make it a good uterotonic option in this particular setting.",
+      "abstract_snippet": "STUDY OBJECTIVE: The aim of the study was to compare the incidence of the use of additional uterotonics before and after the change of carbetocin to oxytocin for the prevention of postpartum hemorrhage after cesarean delivery in women with severe preeclampsia. DESIGN: This was an observational retrospective before-and-after study. SETTING: Operating room, postoperative recovery area. PATIENTS: Six…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27871550/",
+      "doi_url": "https://doi.org/10.1016/j.jclinane.2016.08.017",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 8,
+      "openalex_id": "https://openalex.org/W2531650770",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:56Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "29516705",
+      "title": "Comparison of the effects of low doses of dexmedetomidine and remifentanil on the maternal hemodynamic changes during caesarean delivery in patients with severe preeclampsia: a randomized trial.",
+      "journal": "Minerva Anestesiol",
+      "year": "2018",
+      "first_author": "El-Tahan MR",
+      "doi": "10.23736/S0375-9393.18.12312-1",
+      "pmcid": "",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Analgesics, Non-Narcotic",
+        "Analgesics, Opioid",
+        "Cesarean Section",
+        "Dexmedetomidine",
+        "Double-Blind Method",
+        "Female",
+        "Hemodynamics",
+        "Humans",
+        "Hydrocortisone",
+        "Infant, Newborn",
+        "Infusions, Intravenous",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Pregnancy Outcome",
+        "Preoperative Care",
+        "Prospective Studies",
+        "Remifentanil",
+        "Severity of Illness Index"
+      ],
+      "abstract": "BACKGROUND: Preoperative remifentanil administration blunts hemodynamic responses to tracheal intubation in parturients with severe preeclampsia. We hypothesized that the preoperative administration of low doses of remifentanil or dexmedetomidine would lead to comparable maternal neurohormonal responses and neonatal outcomes in patients with severe preeclampsia. METHODS: Parturients diagnosed with severe preeclampsia undergoing caesarean delivery were randomLy allocated to receive remifentanil (0.1 µg/kg/min) or dexmedetomidine (0.4 µg/kg/h) at five min and 20 min before induction, respectively. Changes in maternal mean arterial BP(MAP), clinical recovery, cortisol level, and neonatal outcome, were recorded. RESULTS: Patients who received remifentanil had higher response in MAP at the induction (94 9.8 vs. 104 4.5; P<0.001) and emergence from anesthesia (94 6.3 vs. 98 5.1; P<0.001), but shorter times to extubation (5.1 1.6 vs. 13.5 2.8 min; P<0.001). Five (27.8%) patients in the remifentanil group received ephedrine versus none in the dexmedetomidine group (P=0.023). The maternal plasma cortisol levels, the neonatal Neurologic and Adaptative Capacity Scores and acid-base satuses were similar in the two groups. Newborns in the remifentanil group presented lower Apgar scores at 1 minute (5.11 0.8 vs. 5.68 0.8; P=0.034) and a higher incidence of respiratory depression (72.2% vs. 36.8% P=0.048). CONCLUSIONS: Compared with dexmedetomidine (0.4 µg/kg/h), the preoperative administration of remifentanil (0.1 µg/kg/min) produced a significantly higher effect on maternal hemodynamic responses to caesarean delivery in patients with severe preeclampsia, however maternal hypotension and neonatal respiratory depression were more common with the use of remifentanil.",
+      "abstract_snippet": "BACKGROUND: Preoperative remifentanil administration blunts hemodynamic responses to tracheal intubation in parturients with severe preeclampsia. We hypothesized that the preoperative administration of low doses of remifentanil or dexmedetomidine would lead to comparable maternal neurohormonal responses and neonatal outcomes in patients with severe preeclampsia. METHODS: Parturients diagnosed with…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29516705/",
+      "doi_url": "https://doi.org/10.23736/S0375-9393.18.12312-1",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 17,
+      "openalex_id": "https://openalex.org/W2898741576",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:14:58Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Edizioni Minerva Medica",
+        "doi_prefix": "10.23736",
+        "source": "crossref-cache"
+      }
+    },
+    {
+      "pmid": "32739747",
+      "title": "Anesthetic management of women with heart failure during pregnancy: a retrospective cohort study.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2020",
+      "first_author": "Jayasooriya G",
+      "doi": "10.1016/j.ijoa.2020.06.001",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Anesthesia, Obstetrical",
+        "Cohort Studies",
+        "Female",
+        "Heart Failure",
+        "Humans",
+        "Pregnancy",
+        "Pregnancy Complications, Cardiovascular",
+        "Retrospective Studies"
+      ],
+      "abstract": "BACKGROUND: The incidence of heart failure among pregnant women with pre-existing cardiac disease is quoted as 13%, with 10% requiring hospitalization. There is limited literature on heart failure in the pregnant population. The study objective was to describe the etiology and management of women hospitalized in our institution for heart failure during pregnancy. METHODS: A retrospective cohort study investigated women who presented with heart failure in pregnancy between 2004 and 2017. Hospital records were interrogated using International Classification of Diseases v10 codes for heart failure. Patient characteristics, investigations, treatment, obstetric and anesthetic management, and maternal-fetal outcome data were collected and summarized using descriptive statistics. RESULTS: One-hundred-and-twenty cases (in 93 122 deliveries) were identified across the 13-year period (antepartum heart failure 51%, postpartum heart failure 49%).The most common etiologies were pre-eclampsia (28%), cardiomyopathy (22%), and valvular heart disease (18%). Cesarean delivery occurred in 76% of cases (13% because of the maternal cardiac condition). Neuraxial techniques were used for most deliveries (cesarean 83%; vaginal 90%). For cesarean delivery, titrated epidural or general anesthesia was employed in 48% and 16%, respectively. Cardiac arrest occurred in two cases (1.7%) and 44% required coronary or intensive care unit admission. CONCLUSIONS: The incidence of heart failure was 0.13% (1:776 deliveries). Pre-eclampsia was the leading cause but may have been historically under-acknowledged. Anesthetic and obstetrical decisions were tailored by means of multidisciplinary input, with cesarean delivery and regional anesthesia used in the majority. The postpartum period warrants heightened attention for these patients.",
+      "abstract_snippet": "BACKGROUND: The incidence of heart failure among pregnant women with pre-existing cardiac disease is quoted as 13%, with 10% requiring hospitalization. There is limited literature on heart failure in the pregnant population. The study objective was to describe the etiology and management of women hospitalized in our institution for heart failure during pregnancy. METHODS: A retrospective cohort st…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32739747/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2020.06.001",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 11,
+      "openalex_id": "https://openalex.org/W3037290023",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:00Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "41529537",
+      "title": "Three initial prophylactic phenylephrine infusion rates and physician interventions in patients with preeclampsia undergoing caesarean delivery under spinal anaesthesia: a randomised double-blind trial.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2026",
+      "first_author": "Mohta M",
+      "doi": "10.1016/j.ijoa.2025.104825",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Phenylephrine",
+        "Pregnancy",
+        "Double-Blind Method",
+        "Cesarean Section",
+        "Anesthesia, Spinal",
+        "Adult",
+        "Pre-Eclampsia",
+        "Anesthesia, Obstetrical",
+        "Vasoconstrictor Agents",
+        "Hypotension",
+        "Blood Pressure"
+      ],
+      "abstract": "BACKGROUND: Patients with preeclampsia have greater sensitivity to vasopressors and require lower doses than patients without preeclampsia. The aim of the current study was to compare the number of required physician interventions using three initial prophylactic phenylephrine infusion rates titrated to maintain systolic blood pressure close to baseline values. METHODS: In this randomised, controlled, double-blind trial, 102 patients with preeclampsia undergoing caesarean delivery under spinal anaesthesia were randomised to one of three prophylactic phenylephrine infusion rates: 15 µg/min, 25 µg/min, or 35 µg/min. The rate was titrated to maintain systolic blood pressure within 10% of baseline values. The primary outcome was the number of physician interventions; secondary outcome measures included the incidence of hypertension, hypotension and bradycardia, total phenylephrine dose, neonatal outcomes, and maternal complications. RESULTS: The median [interquartile range] number of physician interventions was 6.5 [4-9], 6 [4-7.5] and 6.5 [4-9], respectively, for initial infusion rates of 15, 25, and 35 µg/min (P = 0.831). The total phenylephrine dose was greater with higher infusion doses (P < 0.001). No patient had bradycardia, and one patient had hypertension. Nineteen patients each in groups starting at 15 µg/min and 25 µg/min, and 22 patients starting at 35 µg/min developed hypotension (P = 0.695). Neonatal outcome and maternal complications were not different among groups. CONCLUSIONS: All three infusion regimens required a similar number of physician interventions to maintain systolic blood pressure close to the baseline. A starting dose of 15 µg/min may be considered in this patient population. CLINICAL TRIAL REGISTRATION NUMBER: CTRI/2023/08/055926; registered on 1st August 2023.",
+      "abstract_snippet": "BACKGROUND: Patients with preeclampsia have greater sensitivity to vasopressors and require lower doses than patients without preeclampsia. The aim of the current study was to compare the number of required physician interventions using three initial prophylactic phenylephrine infusion rates titrated to maintain systolic blood pressure close to baseline values. METHODS: In this randomised, control…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41529537/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2025.104825",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W4416930292",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:02Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "41455259",
+      "title": "Platelet parameters in preeclampsia: comparing rotational thromboelastometry and platelet aggregometry with standard laboratory tests.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2026",
+      "first_author": "Malin A",
+      "doi": "10.1016/j.ijoa.2025.104832",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Pregnancy",
+        "Thrombelastography",
+        "Pre-Eclampsia",
+        "Adult",
+        "Prospective Studies",
+        "Platelet Aggregation",
+        "Case-Control Studies",
+        "Platelet Function Tests",
+        "Platelet Count",
+        "Predictive Value of Tests",
+        "Point-of-Care Testing"
+      ],
+      "abstract": "BACKGROUND: Preeclampsia is a multisystem hypertensive disorder of pregnancy associated with coagulation abnormalities. Haemostatic testing aids decision making about mode of anaesthesia. Current UK guidelines consider the risk of neuraxial anaesthesia is increased if laboratory platelet count is < 100,000/μL. However, laboratory tests are limited by turnaround time and do not evaluate platelet function. This prospective case-control study investigated the utility of point-of-care testing with rotational thromboelastometry and platelet aggregometry to predict laboratory results in patients with preeclampsia. METHOD: Seventy-one patients with preeclampsia and 57 pregnant control patients were included. Thromboelastometry and platelet aggregometry parameters were compared with laboratory tests. Repeat tests were performed at a median of 11 h in 55 patients with preeclampsia. RESULTS: Four point of care-derived parameters were significantly lower in preeclampsia patients with platelet count < 100,000/μL than those > 100,000/μL; EXTEM A5, clot elasticity from platelets (CEplatelet), PLTEM (EXTEM A5-FIBTEM A5) and ADP-induced platelet aggregation. These parameters showed high negative but low positive predictive values for platelet count < 100,000/μL, with the highest negative predictive value of 1.0 (95% CI 0.96, 1.0; P < 0.0001) for PLTEM. Serial testing in 55 patients with preeclampsia showed reclassification of neuraxial anaesthesia risk in two cases according to platelet count. CONCLUSION: This study has identified thromboelastometry and aggregometry parameters that may be useful in rapidly ruling out a platelet count < 100,000/μL in patients with preeclampsia, a threshold associated with increased risk of neuraxial haematoma. However, a limited positive predictive ability and relatively small sample size warrants further research before routine implementation.",
+      "abstract_snippet": "BACKGROUND: Preeclampsia is a multisystem hypertensive disorder of pregnancy associated with coagulation abnormalities. Haemostatic testing aids decision making about mode of anaesthesia. Current UK guidelines consider the risk of neuraxial anaesthesia is increased if laboratory platelet count is < 100,000/μL. However, laboratory tests are limited by turnaround time and do not evaluate platelet fu…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41455259/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2025.104832",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W4417080674",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:04Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "39764814",
+      "title": "Preeclampsia and eclampsia: Enhanced detection and treatment for morbidity reduction.",
+      "journal": "Best Pract Res Clin Anaesthesiol",
+      "year": "2024",
+      "first_author": "Kovacheva VP",
+      "doi": "10.1016/j.bpa.2024.11.001",
+      "pmcid": "PMC11707392",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Pregnancy",
+        "Pre-Eclampsia",
+        "Female",
+        "Eclampsia",
+        "Perioperative Care",
+        "Morbidity",
+        "Anesthesia, Obstetrical"
+      ],
+      "abstract": "Preeclampsia is a life-threatening complication that develops in 2-8% of pregnancies. It is characterized by elevated blood pressure after 20 weeks of gestation and may progress to multiorgan dysfunction, leading to severe maternal and fetal morbidity and mortality. The only definitive treatment is delivery, and efforts are focused on early risk prediction, surveillance, and severity mitigation. Anesthesiologists, as part of the interdisciplinary team, should evaluate patients early in labor in order to optimize cardiovascular, pulmonary, and coagulation status. Neuraxial techniques are safe in the absence of coagulopathy and aid avoidance of general anesthesia, which is associated with high risk in these patients. This review aims to provide anaesthesiologists with a comprehensive update on the latest strategies and evidence-based practices for managing preeclampsia, with an emphasis on perioperative care.",
+      "abstract_snippet": "Preeclampsia is a life-threatening complication that develops in 2-8% of pregnancies. It is characterized by elevated blood pressure after 20 weeks of gestation and may progress to multiorgan dysfunction, leading to severe maternal and fetal morbidity and mortality. The only definitive treatment is delivery, and efforts are focused on early risk prediction, surveillance, and severity mitigation. A…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39764814/",
+      "doi_url": "https://doi.org/10.1016/j.bpa.2024.11.001",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 10,
+      "openalex_id": "https://openalex.org/W4404511969",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.1016/j.bpa.2024.11.001",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:06Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "32469423",
+      "title": "Clinical validation of bioreactance for the measurement of cardiac output in pregnancy.",
+      "journal": "Anaesthesia",
+      "year": "2020",
+      "first_author": "Ling HZ",
+      "doi": "10.1111/anae.15110",
+      "pmcid": "",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Cardiac Output",
+        "Echocardiography",
+        "Female",
+        "Gestational Age",
+        "Heart Rate",
+        "Humans",
+        "Monitoring, Physiologic",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Prospective Studies",
+        "Reproducibility of Results",
+        "Stroke Volume",
+        "Vascular Resistance"
+      ],
+      "abstract": "Maternal cardiac dysfunction is associated with pre-eclampsia, fetal growth restriction and haemodynamic instability during obstetric anaesthesia. There is growing interest in the use of non-invasive cardiac output monitoring to guide antihypertensive and fluid therapies in obstetrics. The aim of this study was to validate thoracic bioreactance using the NICOM® instrument against transthoracic echocardiography in pregnant women, and to assess the effects of maternal characteristics on the absolute difference of stroke volume, cardiac output and heart rate. We performed a prospective study involving women with singleton pregnancies in each trimester. We recruited 56 women who were between 11 and 14 weeks gestation, 57 between 20 and 23 weeks, and 53 between 35 and 37 weeks. Cardiac output was assessed repeatedly and simultaneously over 5 min in the left lateral position with NICOM and echocardiography. The performance of NICOM was assessed by calculating bias, 95% limits of agreement and mean percentage difference relative to echocardiography. Multivariate regression analysis evaluated the effect of maternal characteristics on the absolute difference between echocardiography and NICOM. The mean percentage difference of cardiac output measurements between the two methods was ±17%, with mean bias of -0.13 l.min-1 and limits of agreement of -1.1 to 0.84; stroke volume measurements had a mean percentage difference of ±15%, with a mean bias of -0.8 ml (-10.9 to 12.6); and heart rate measurements had a mean percentage difference of ±6%, with a mean bias of -2.4 beats.min-1 (-6.9 to 2.0). Similar results were found when the analyses were confined to each individual trimester. The absolute difference between NICOM and echocardiography was not affected by maternal age, weight, height, race, systolic or diastolic blood pressure. In conclusion, NICOM demonstrated good agreement with echocardiography, and can be used in pregnancy for the measurement of cardiac function.",
+      "abstract_snippet": "Maternal cardiac dysfunction is associated with pre-eclampsia, fetal growth restriction and haemodynamic instability during obstetric anaesthesia. There is growing interest in the use of non-invasive cardiac output monitoring to guide antihypertensive and fluid therapies in obstetrics. The aim of this study was to validate thoracic bioreactance using the NICOM® instrument against transthoracic ech…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32469423/",
+      "doi_url": "https://doi.org/10.1111/anae.15110",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 14,
+      "openalex_id": "https://openalex.org/W3032126324",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:07Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "29086911",
+      "title": "Maternal cardiac output response to colloid preload and vasopressor therapy during spinal anaesthesia for caesarean section in patients with severe pre-eclampsia: a randomised, controlled trial.",
+      "journal": "Anaesthesia",
+      "year": "2018",
+      "first_author": "Dyer RA",
+      "doi": "10.1111/anae.14040",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Anesthesia, Obstetrical",
+        "Anesthesia, Spinal",
+        "Cardiac Output",
+        "Cesarean Section",
+        "Colloids",
+        "Ephedrine",
+        "Female",
+        "Humans",
+        "Hypotension",
+        "Mothers",
+        "Phenylephrine",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Vasoconstrictor Agents"
+      ],
+      "abstract": "We examined the haemodynamic effects of colloid preload, and phenylephrine and ephedrine administered for spinal hypotension, during caesarean section in 42 women with severe early onset pre-eclampsia. Twenty patients with pre-delivery spinal hypotension were randomly allocated to receive an initial dose of either 50 μg phenylephrine or 7.5 mg ephedrine; the primary outcome was percentage change in cardiac index. After a 300-ml colloid preload, mean (SD) cardiac index increased from 4.9 (1.1) to 5.6 (1.2) l.min-1 .m-2 (p < 0.01), resulting from an increase in both heart rate, from 81.3 (17.2) to 86.3 (16.5) beats.min-1 (p = 0.2), and stroke volume, from 111.8 (19.0) to 119.8 (17.9) ml (p = 0.049). Fourteen (33%) and 23 (54.8%) patients exhibited a stroke volume response > 10% and > 5%, respectively; a significant negative correlation was found between heart rate and stroke volume changes. Spinal hypotension in 20 patients was associated with an increase from baseline in cardiac index of 0.6 l.min-1 .m-2 (mean difference 11.5%; p < 0.0001). After a median [range] dose of 50 [50-150] μg phenylephrine or 15 [7.5-37.5] mg ephedrine, the percentage change in cardiac index during the measurement period of 150 s was greater, and negative, in patients receiving phenylephrine vs. ephedrine, at -12.0 (7.3)% vs. 2.6 (6.0)%, respectively (p = 0.0001). The percentage change in heart rate after vasopressor was higher in patients receiving phenylephrine, at -9.1 (3.4)% vs. 5.3 (12.6)% (p = 0.0027), as was the change in systemic vascular resistance, at 22.3 (7.5) vs. -1.9 (10.5)% (p < 0.0001). Phenylephrine effectively reverses spinal anaesthesia-induced haemodynamic changes in severe pre-eclampsia, if left ventricular systolic function is preserved.",
+      "abstract_snippet": "We examined the haemodynamic effects of colloid preload, and phenylephrine and ephedrine administered for spinal hypotension, during caesarean section in 42 women with severe early onset pre-eclampsia. Twenty patients with pre-delivery spinal hypotension were randomly allocated to receive an initial dose of either 50 μg phenylephrine or 7.5 mg ephedrine; the primary outcome was percentage change i…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29086911/",
+      "doi_url": "https://doi.org/10.1111/anae.14040",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 39,
+      "openalex_id": "https://openalex.org/W2766666042",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:09Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "31208869",
+      "title": "Pre-eclampsia through the eyes of the obstetrician and anesthesiologist.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2019",
+      "first_author": "Siddiqui MM",
+      "doi": "10.1016/j.ijoa.2019.04.002",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "mesh_terms": [
+        "Anesthesia",
+        "Anesthesiologists",
+        "Echocardiography",
+        "Female",
+        "Humans",
+        "Lung",
+        "Obstetrics",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Ultrasonography"
+      ],
+      "abstract": "Due to the high risk of morbidity and mortality from unrecognized and untreated pre-eclampsia, clinicians should have a high index of suspicion to evaluate, treat and monitor patients presenting with signs concerning for pre-eclampsia. Early blood pressure management and seizure prophylaxis during labor are critical for maternal safety. Intrapartum, special anesthetic considerations should be employed to ensure the safety of the parturient and fetus. Patients who have pre-eclampsia should be aware that they are at high risk for the future development of cardiovascular disease.",
+      "abstract_snippet": "Due to the high risk of morbidity and mortality from unrecognized and untreated pre-eclampsia, clinicians should have a high index of suspicion to evaluate, treat and monitor patients presenting with signs concerning for pre-eclampsia. Early blood pressure management and seizure prophylaxis during labor are critical for maternal safety. Intrapartum, special anesthetic considerations should be empl…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31208869/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2019.04.002",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 15,
+      "openalex_id": "https://openalex.org/W2938801114",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:11Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "34524157",
+      "title": "A randomised double-blind comparison of phenylephrine and norepinephrine for the management of postspinal hypotension in pre-eclamptic patients undergoing caesarean section.",
+      "journal": "Eur J Anaesthesiol",
+      "year": "2021",
+      "first_author": "Mohta M",
+      "doi": "10.1097/EJA.0000000000001461",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Anesthesia, Obstetrical",
+        "Anesthesia, Spinal",
+        "Cesarean Section",
+        "Double-Blind Method",
+        "Female",
+        "Humans",
+        "Hypotension",
+        "Infant, Newborn",
+        "Infusions, Intravenous",
+        "Norepinephrine",
+        "Phenylephrine",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Vasoconstrictor Agents"
+      ],
+      "abstract": "BACKGROUND: Studies comparing phenylephrine and norepinephrine for the treatment of postspinal hypotension in pre-eclamptic patients are limited. OBJECTIVE: To compare bolus doses of phenylephrine and norepinephrine for treating hypotension in pre-eclamptic mothers undergoing caesarean section under spinal anaesthesia. It was hypothesised that norepinephrine and phenylephrine use would be associated with similar neonatal outcome. DESIGN: Randomised controlled study. SETTING: Single centre, tertiary care, university teaching hospital, from December 2018 to March 2020. PATIENTS: A total of 86 women with pre-eclampsia and a singleton pregnancy who developed postspinal hypotension during caesarean section. INTERVENTIONS: Patients received intravenous phenylephrine (50 μg) or norepinephrine (4 μg) for treatment of hypotension, defined as a fall in baseline systolic BP by ≥ 20% or an absolute value < 100 mmHg. MAIN OUTCOME MEASURES: The primary outcome was umbilical artery pH. Secondary outcomes included Apgar scores, the number of hypotensive episodes, vasopressor requirements, the incidence of tachycardia/bradycardia/arrhythmias/hypertension and maternal complications. RESULTS: Umbilical artery pH was not different between the phenylephrine and norepinephrine groups (7.26 ± 0.06 and 7.27 ± 0.06, respectively; P = 0.903). The median [IQR] number of hypotensive episodes was higher in the norepinephrine than the phenylephrine group: 2 [1 to 3] vs 1 [1 to 2], respectively; P = 0.014. Apgar scores, total number of vasopressor boluses required, systolic BP trends and the incidence of maternal complications were comparable in the two groups. Heart rate (HR) values were lower in phenylephrine group (P = 0.026), and one patient in phenylephrine group and none in the norepinephrine group developed bradycardia (HR < 50 bpm), P = 1.000. CONCLUSIONS: In women with pre-eclampsia undergoing caesarean section, bolus doses of phenylephrine (50 μg) and norepinephrine (4 μg) used to treat hypotension after spinal anaesthesia are equally effective with similar neonatal and maternal outcomes. TRIAL REGISTRATION: CTRI/2018/11/016478.",
+      "abstract_snippet": "BACKGROUND: Studies comparing phenylephrine and norepinephrine for the treatment of postspinal hypotension in pre-eclamptic patients are limited. OBJECTIVE: To compare bolus doses of phenylephrine and norepinephrine for treating hypotension in pre-eclamptic mothers undergoing caesarean section under spinal anaesthesia. It was hypothesised that norepinephrine and phenylephrine use would be associat…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34524157/",
+      "doi_url": "https://doi.org/10.1097/EJA.0000000000001461",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 36,
+      "openalex_id": "https://openalex.org/W3134749172",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:13Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1097",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "34494224",
+      "title": "Anesthesia-related adverse events in obstetric patients: a population-based study in Canada.",
+      "journal": "Can J Anaesth",
+      "year": "2022",
+      "first_author": "Baghirzada L",
+      "doi": "10.1007/s12630-021-02101-3",
+      "pmcid": "3391736",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Anesthesia, Epidural",
+        "Anesthesia, Obstetrical",
+        "Canada",
+        "Cesarean Section",
+        "Delivery, Obstetric",
+        "Female",
+        "Humans",
+        "Infant, Newborn",
+        "Pregnancy",
+        "Retrospective Studies"
+      ],
+      "abstract": "BACKGROUND: Anesthesia-related complications in obstetric patients could be catastrophic and impact the lives of both the parturient and the neonate. The objective of this study was to determine the frequency, temporal trend, and risk factors of anesthesia-related adverse events during hospitalization for delivery in Canada. METHODS: This retrospective population-based study utilized the hospitalization database of the Canadian Institute for Health Information for all parturients (gestation ≥ 20 weeks) in Canada (except Quebec) hospitalized for childbirth from April 2004 to March 2017. Complications were identified by the enhanced Canadian version of the tenth revision of the International Statistical Classification of Diseases and Related Health Problems codes. Data were summarized with descriptive statistics. Associations between hospitalizations with an anesthesia-related adverse event and patient characteristics, delivery method, and modality of anesthesia were assessed using multivariate logistic regression. RESULTS: Among 2,601,034 hospitalizations (3,194,875 interventions), 8,361 anesthesia-related adverse events occurred over a 13-year period (262 per 100,000 interventions; 95% confidence interval [CI], 256 to 267), with a significant decline over time (P < 0.001). These were two-fold and seven-fold higher per 100,000 interventions with general (488; 95% CI, 438 to 542) and general plus neuraxial (1,476; 95% CI, 1,284 to 1,689) anesthesia compared with neuraxial anesthesia alone (225; 95% CI, 219 to 230). Serious adverse events constituted 9% of all adverse events. The most common adverse event was spinal and epidural anesthesia-induced headache (6,908/8,361; 83%); the overall rate of failed or difficult intubations was low (201/8,361; 2%). Anesthesia-related events were more likely in those who had a Cesarean delivery compared with vaginal delivery (odds ratio [OR], 1.12; 95% CI, 1.06 to 1.18) and general anesthesia compared with neuraxial anesthesia (OR, 1.71; 95% CI, 1.53 to 1.93). Noteworthy associations were found between any anesthesia-related adverse events and cardiomyopathy (OR, 8.34; 95% CI, 2.59 to 26.83), eclampsia (OR, 3.11; 95% CI, 1.95 to 4.97), and obstructive sleep apnea (OR, 1.91; 95% CI, 1.66 to 2.19). CONCLUSION: The incidence of anesthesia-related adverse events in obstetric patients in Canada is low and declining. High vigilance is required in parturients undergoing Cesarean delivery, receiving general anesthesia, and those with pre-existing medical conditions.",
+      "abstract_snippet": "BACKGROUND: Anesthesia-related complications in obstetric patients could be catastrophic and impact the lives of both the parturient and the neonate. The objective of this study was to determine the frequency, temporal trend, and risk factors of anesthesia-related adverse events during hospitalization for delivery in Canada. METHODS: This retrospective population-based study utilized the hospitali…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34494224/",
+      "doi_url": "https://doi.org/10.1007/s12630-021-02101-3",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 13,
+      "openalex_id": "https://openalex.org/W3198841421",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12630-021-02101-3.pdf",
+        "landing_url": "https://link.springer.com/content/pdf/10.1007/s12630-021-02101-3.pdf",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:14Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Springer",
+        "doi_prefix": "10.1007",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "29432379",
+      "title": "Dexmedetomidine as a part of general anaesthesia for caesarean delivery in patients with pre-eclampsia: A randomised double-blinded trial.",
+      "journal": "Eur J Anaesthesiol",
+      "year": "2018",
+      "first_author": "Eskandr AM",
+      "doi": "10.1097/EJA.0000000000000776",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Adolescent",
+        "Adult",
+        "Anesthesia, General",
+        "Apgar Score",
+        "Arterial Pressure",
+        "Blood Glucose",
+        "Cesarean Section",
+        "Dexmedetomidine",
+        "Double-Blind Method",
+        "Female",
+        "Humans",
+        "Hydrocortisone",
+        "Hypnotics and Sedatives",
+        "Infant, Newborn",
+        "Middle Aged",
+        "Pain Measurement",
+        "Postoperative Pain",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Pregnancy Outcome",
+        "Young Adult"
+      ],
+      "abstract": "BACKGROUND: During general anaesthesia, endotracheal intubation of patients with pre-eclampsia causes stimulation of the sympathetic nervous system and catecholamine release, which may lead to maternal and neonatal complications. OBJECTIVE: To attenuate both the stress response and the haemodynamic response to tracheal intubation in patients with pre-eclampsia. DESIGN: A randomised, double-blind, controlled study. SETTING: Single University Hospital. PATIENTS: Sixty patients aged 18 to 45 years with pre-eclampsia receiving general anaesthesia for caesarean section. INTERVENTIONS: The patients were randomly allocated to three groups. Groups D1and D2 received an infusion of dexmedetomidine 1 μg kg over the 10 min before induction of general anaesthesia, then 0.4 and 0.6 μg kg h dexmedetomidine, respectively. Group C received equivalent volumes of 0.9% saline. MAIN OUTCOME MEASURES: The primary outcome was the effect of dexmedetomidine on mean arterial blood pressure measured before induction of general anaesthesia at 1 and 5 min after intubation, and then every 5 min until 10 min after extubation. The secondary outcomes were blood glucose and serum cortisol (measured before induction of general anaesthesia, and at 1 and 5 min after intubation), postoperative visual analogue pain scores, time to first request for analgesia, the total consumption of analgesia, Ramsay sedation score, maternal and placental vein blood serum levels of dexmedetomidine and neonatal Apgar score at 1 and 5 min. RESULTS: At all assessment times, the mean arterial pressures were significantly lower in the dexmedetomidine groups than in the control group. Compared with group C, the heart rate was significantly lower in both groups D1 and D2. In group D2, the heart rate was lower than in group D1. Serum glucose and cortisol were significantly higher in the controls than in either group D1 or D2. Group D2 patients were significantly more sedated on arrival in the recovery room followed by D1. Time to first analgesia was significantly longer in groups D2 and D1 than in group C, and the visual analogue pain scores were significantly lower in groups D1 and D2 than in group C at 1, 2, 3 and 5 h. Total morphine consumption was significantly lower in groups D1 and D2 than in the control group. There was no difference in Apgar scores across the three groups despite significantly higher dexmedetomidine concentrations in group D2 (both maternal and placental vein) than in group D1. CONCLUSION: Administration of dexmedetomidine in doses 0.4 and 0.6 μg kg h was associated with haemodynamic and hormonal stability, without causing significant adverse neonatal outcome. TRIAL REGISTRATION: Pan African Clinical Trial Registry (PACTR201706002303170), (www.pactr.org).",
+      "abstract_snippet": "BACKGROUND: During general anaesthesia, endotracheal intubation of patients with pre-eclampsia causes stimulation of the sympathetic nervous system and catecholamine release, which may lead to maternal and neonatal complications. OBJECTIVE: To attenuate both the stress response and the haemodynamic response to tracheal intubation in patients with pre-eclampsia. DESIGN: A randomised, double-blind, …",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29432379/",
+      "doi_url": "https://doi.org/10.1097/EJA.0000000000000776",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 22,
+      "openalex_id": "https://openalex.org/W2990096631",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:16Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1097",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "36947464",
+      "title": "Opioid-Sparing Multimodal Analgesia Use After Cesarean Delivery Under General Anesthesia: A Retrospective Cohort Study in 729 US Hospitals.",
+      "journal": "Anesth Analg",
+      "year": "2023",
+      "first_author": "Zanolli NC",
+      "doi": "10.1213/ANE.0000000000006428",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Female",
+        "Humans",
+        "Pregnancy",
+        "Analgesia",
+        "Analgesics, Opioid",
+        "Anesthesia, General",
+        "Anesthetics, Local",
+        "Hospitals",
+        "Opioid-Related Disorders",
+        "Postoperative Pain",
+        "Retrospective Studies",
+        "Pre-Eclampsia"
+      ],
+      "abstract": "BACKGROUND: Optimizing analgesia after cesarean delivery is essential to quality of patient recovery. The American Society of Anesthesiologists and the Society for Obstetric Anesthesia and Perinatology recommend multimodal analgesia (MMA). However, little is known about clinical implementation of these guidelines after cesarean delivery under general anesthesia (GA). We performed this study to describe the use of MMA after cesarean delivery under GA in the United States and determine factors associated with use of MMA, variation in analgesia practice across hospitals, and trends in MMA use over time. METHODS: A retrospective cohort study of women over 18 years who had a cesarean delivery under GA between 2008 and 2018 was conducted using the Premier Healthcare database (Premier Inc). The primary outcome was utilization of opioid-sparing MMA (osMMA), defined as receipt of nonsteroidal anti-inflammatory drugs (NSAIDs) and acetaminophen with or without opioids and without the use of an opioid-combination drug. Any use of either agent within a combination preparation was not considered osMMA. The secondary outcome was use of optimal opioid-sparing MMA (OosMMA), defined as use of a local anesthetic technique such as truncal block or local anesthetic infiltration in addition to osMMA. Mixed-effects logistic regression models were used to examine factors associated with use of osMMA, as well as variation across hospitals. RESULTS: A total of 130,946 patients were included in analysis. osMMA regimens were used in 11,133 patients (8.5%). Use of osMMA increased from 2.0% in 2008 to 18.8% in 2018. Black race (7.9% vs 9.3%; odds ratio [OR] [95% confidence interval {CI}] 0.87 [0.81-0.94]) and Hispanic ethnicity (8.6% vs 10.0%; OR, 0.86 [0.79-0.950]) were associated with less receipt of osMMA compared to White and non-Hispanic counterparts. Medical comorbidities were generally not associated with receipt of osMMA, although patients with preeclampsia were less likely to receive osMMA (9.0%; OR, 0.91 [0.85-0.98]), while those with a history of drug abuse (12.5%; OR, 1.42 [1.27-1.58]) were more likely to receive osMMA. There was moderate interhospital variability in the use of osMMA (intraclass correlation coefficient = 38%). OosMMA was used in 2122 (1.6%) patients, and utilization increased from 0.8% in 2008 to 4.1% in 2018. CONCLUSIONS: Variation in osMMA utilization was observed after cesarean delivery under GA in this cohort of US hospitals. While increasing trends in utilization of osMMA and OosMMA are encouraging, there is need for increased attention to postoperative analgesia practices after GA for cesarean delivery given low percentage of patients receiving osMMA and OosMMA.",
+      "abstract_snippet": "BACKGROUND: Optimizing analgesia after cesarean delivery is essential to quality of patient recovery. The American Society of Anesthesiologists and the Society for Obstetric Anesthesia and Perinatology recommend multimodal analgesia (MMA). However, little is known about clinical implementation of these guidelines after cesarean delivery under general anesthesia (GA). We performed this study to des…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36947464/",
+      "doi_url": "https://doi.org/10.1213/ANE.0000000000006428",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 12,
+      "openalex_id": "https://openalex.org/W4353014872",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:18Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1213",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "38950931",
+      "title": "Effect of epidural anesthesia on the optic nerve sheath diameter in patients with pre-eclampsia: a prospective observational study.",
+      "journal": "Reg Anesth Pain Med",
+      "year": "2025",
+      "first_author": "Park SK",
+      "doi": "10.1136/rapm-2024-105444",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Pregnancy",
+        "Pre-Eclampsia",
+        "Adult",
+        "Prospective Studies",
+        "Anesthesia, Epidural",
+        "Optic Nerve",
+        "Cesarean Section",
+        "Anesthesia, Obstetrical",
+        "Anesthetics, Local",
+        "Lidocaine"
+      ],
+      "abstract": "INTRODUCTION: Optic nerve sheath diameter (ONSD) reflects intracranial pressure and is increased in pre-eclampsia. Administrating a significant volume of epidural solution into the epidural space can potentially increase ONSD. We investigated the impact of epidural local anesthetic injection on ONSD in patients with pre-eclampsia. METHODS: Patients with pre-eclampsia (n=11) and normotensive pregnant women (n=11) received de novo epidural anesthesia for cesarean delivery. We administered 21 mL of an epidural solution containing 2% lidocaine and 50 μg fentanyl into the lumbar epidural space in incremental doses. ONSD was measured at baseline, 3, 10, and 20 min after completing the epidural injection, after delivery, and at the end of surgery. Primary outcome was the change in ONSD from baseline to 3 min after epidural injection in patients with pre-eclampsia and normotensive pregnant women. Serial changes in the ONSD were analyzed using a linear mixed model. RESULTS: At baseline and 3 min after epidural drug injection, ONSD was significantly larger in patients with pre-eclampsia than in normotensive mothers (5.7 vs 4.1 mm, p=0.001 and 5.4 vs 4.1 mm, p<0.001, respectively). However, there were no significant changes in ONSD at 3 min after injection from baseline in either group (p>0.999). Linear mixed model demonstrated that ONSD did not change after epidural anesthesia in either group (p=0.279 and p=0.347, respectively). CONCLUSIONS: Despite a higher baseline ONSD in pre-eclampsia, epidural anesthesia did not further increase ONSD. Our findings indicate that epidural anesthesia can be safely administered in patients with pre-eclampsia at risk of increased intracranial pressure, without other intracranial pathology. TRIAL REGISTRATION NUMBER: NCT04095832.",
+      "abstract_snippet": "INTRODUCTION: Optic nerve sheath diameter (ONSD) reflects intracranial pressure and is increased in pre-eclampsia. Administrating a significant volume of epidural solution into the epidural space can potentially increase ONSD. We investigated the impact of epidural local anesthetic injection on ONSD in patients with pre-eclampsia. METHODS: Patients with pre-eclampsia (n=11) and normotensive pregna…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38950931/",
+      "doi_url": "https://doi.org/10.1136/rapm-2024-105444",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:20Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "BMJ",
+        "doi_prefix": "10.1136",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "28953494",
+      "title": "The Effect of Prophylactic Phenylephrine and Ephedrine Infusions on Umbilical Artery Blood pH in Women With Preeclampsia Undergoing Cesarean Delivery With Spinal Anesthesia: A Randomized, Double-Blind Trial.",
+      "journal": "Anesth Analg",
+      "year": "2018",
+      "first_author": "Higgins N",
+      "doi": "10.1213/ANE.0000000000002524",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Anesthesia, Spinal",
+        "Blood Gas Analysis",
+        "Cesarean Section",
+        "Double-Blind Method",
+        "Ephedrine",
+        "Female",
+        "Humans",
+        "Hydrogen-Ion Concentration",
+        "Infusions, Intravenous",
+        "Phenylephrine",
+        "Pre-Eclampsia",
+        "Pre-Exposure Prophylaxis",
+        "Pregnancy",
+        "Treatment Outcome",
+        "Umbilical Arteries"
+      ],
+      "abstract": "BACKGROUND: Spinal anesthesia for cesarean delivery is associated with a high incidence of hypotension. Phenylephrine results in higher umbilical artery pH than ephedrine when used to prevent or treat hypotension in healthy women. We hypothesized that phenylephrine compared to ephedrine would result in higher umbilical artery pH in women with preeclampsia undergoing cesarean delivery with spinal anesthesia. METHODS: This study was a randomized double-blind clinical trial. Nonlaboring women with preeclampsia scheduled for cesarean delivery with spinal anesthesia at Prentice Women's Hospital of Northwestern Medicine were randomized to receive prophylactic infusions of phenylephrine or ephedrine titrated to maintain systolic blood pressure >80% of baseline. Spinal anesthesia consisted of hyperbaric 0.75% bupivacaine 12 mg, fentanyl 15 µg, and morphine 150 µg. The primary outcome was umbilical arterial blood pH and the secondary outcome was umbilical artery base excess. RESULTS: One hundred ten women were enrolled in the study and 54 per group were included in the analysis. There were 74 and 72 infants delivered in the ephedrine and phenylephrine groups, respectively. The phenylephrine:ephedrine ratio for umbilical artery pH was 1.002 (95% confidence interval [CI], 0.997-1.007). Mean [standard deviation] umbilical artery pH was not different between the ephedrine 7.20 [0.10] and phenylephrine 7.22 [0.07] groups (mean difference -0.02, 95% CI of the difference -0.06 to 0.07; P = .38). Median (first, third quartiles) umbilical artery base excess was -3.4 mEq/L (-5.7 to -2.0 mEq/L) in the ephedrine group and -2.8 mEq/L (-4.6 to -2.2mEq/L) in the phenylephrine group (difference -0.6 mEq/L, 95% CI of the difference -1.6 to 0.3 mEq/L; P = .10). When adjusted for gestational age and infant gender, umbilical artery pH did not differ between groups. There were also no differences in the umbilical artery pH stratified by magnesium therapy or by the severity of preeclampsia. CONCLUSIONS: We were unable to demonstrate a beneficial effect of phenylephrine on umbilical artery pH compared with ephedrine. Our findings suggest that phenylephrine may not have a clinically important advantage compared with ephedrine with regard to improved neonatal acid-base status when used to prevent spinal anesthesia-induced hypotension in women with preeclampsia undergoing cesarean delivery.",
+      "abstract_snippet": "BACKGROUND: Spinal anesthesia for cesarean delivery is associated with a high incidence of hypotension. Phenylephrine results in higher umbilical artery pH than ephedrine when used to prevent or treat hypotension in healthy women. We hypothesized that phenylephrine compared to ephedrine would result in higher umbilical artery pH in women with preeclampsia undergoing cesarean delivery with spinal a…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28953494/",
+      "doi_url": "https://doi.org/10.1213/ANE.0000000000002524",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 40,
+      "openalex_id": "https://openalex.org/W2758003557",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:21Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1213",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "36731022",
+      "title": "General Anesthesia for Cesarean Delivery for Thrombocytopenia in Hypertensive Disorders of Pregnancy: Findings From the Obstetric Airway Management Registry.",
+      "journal": "Anesth Analg",
+      "year": "2023",
+      "first_author": "Seymour LM",
+      "doi": "10.1213/ANE.0000000000006217",
+      "pmcid": "",
+      "publication_types": [
+        "Multicenter Study",
+        "Observational Study",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Pregnancy",
+        "Humans",
+        "Female",
+        "Hypertension, Pregnancy-Induced",
+        "Pre-Eclampsia",
+        "Retrospective Studies",
+        "Thrombocytopenia",
+        "Anesthesia, General",
+        "Delivery, Obstetric"
+      ],
+      "abstract": "BACKGROUND: In resource-limited environments, spinal anesthesia (SA) is preferred for cesarean delivery. In women at risk of spinal epidural hematoma, particularly those with hypertensive disorders of pregnancy, thrombocytopenia should be excluded before neuraxial blockade. In the context of emergency surgery for fetal distress, this investigation may be hampered by laboratory services being unavailable or off-site. METHODS: The Obstetric Airway Management Registry (ObAMR) is currently active across all anesthesia training institutions affiliated with the University of Cape Town. This multicenter observational study aimed to estimate the proportion of patients receiving general anesthesia (GA) for either confirmed or suspected thrombocytopenia, which was not excluded due to unavailability of laboratory results. To establish the number of GA uses that may have been avoided if platelet counts were available, we retrospectively searched for subsequent platelet counts in patients for whom thrombocytopenia was suspected. An algorithm was proposed, including a simple decision aid for estimating risk versus benefit of SA versus GA, to be followed in the setting of hypertensive disorders of pregnancy and thrombocytopenia. RESULTS: Thrombocytopenia was the indication for GA in 100 of 591 patients (16.9%) captured in the registry. In total, 48 of 591 (8.1%) had confirmed thrombocytopenia, and 52 of 591 (8.8%) had suspected thrombocytopenia. Of these patients, 91 of 100 had a hypertensive disorder of pregnancy. In the confirmed thrombocytopenia group, the indication for GA was a platelet count <75 × 10 9 /L. In the suspected thrombocytopenia group, 46 of 52 (88.5%) platelet counts could be retrospectively traced. The median (interquartile range) platelet count was 178 × 10 9 /L (93 - 233 × 10 9 /L), and platelets exceeded 75 × 10 9 /L in 41 of 46 patients (89.1%). In the 5 of 46 patients with retrospectively confirmed thrombocytopenia, 2 had hemolysis, elevated liver enzymes, and low platelets (HELLP) syndrome, 2 had antepartum hemorrhage with preeclampsia, and 1 had isolated thrombocytopenia with preeclampsia. CONCLUSIONS: In 17% of patients, the indication for GA was thrombocytopenia. Of these, 52 of 100, or nearly 9% of the total of 591, received GA because a platelet count was unavailable at the time of surgery. The importance of early laboratory assessment, when available, should be emphasized. Overall, 41 of 591 (6.9%) had a platelet count >75 × 10 9 /L and would not have needed GA if their platelet count had been known. After following the constructed algorithm and applying the decision aid to assess risk and benefit, there may be circumstances in which the clinician justifiably opts for SA when a platelet count is indicated but unavailable.",
+      "abstract_snippet": "BACKGROUND: In resource-limited environments, spinal anesthesia (SA) is preferred for cesarean delivery. In women at risk of spinal epidural hematoma, particularly those with hypertensive disorders of pregnancy, thrombocytopenia should be excluded before neuraxial blockade. In the context of emergency surgery for fetal distress, this investigation may be hampered by laboratory services being unava…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36731022/",
+      "doi_url": "https://doi.org/10.1213/ANE.0000000000006217",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 8,
+      "openalex_id": "https://openalex.org/W4318965995",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:23Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1213",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "40646380",
+      "title": "Minimum effective dose of carbetocin for preventing uterine atony during Cesarean delivery in patients with and without preeclampsia: a biased sequential allocation study.",
+      "journal": "Can J Anaesth",
+      "year": "2025",
+      "first_author": "Tyagi A",
+      "doi": "10.1007/s12630-025-03005-2",
+      "pmcid": "10363363",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Pregnancy",
+        "Pre-Eclampsia",
+        "Cesarean Section",
+        "Oxytocics",
+        "Adult",
+        "Oxytocin",
+        "Dose-Response Relationship, Drug",
+        "Uterine Inertia",
+        "Anesthesia, Spinal",
+        "Young Adult"
+      ],
+      "abstract": "PURPOSE: The aggregate data for successful use of carbetocin in patients at high risk of postpartum hemorrhage is fairly large. Nevertheless, there are scant data evaluating carbetocin in patients with preeclampsia and no established optimal dose. Therefore, we aimed to determine the minimum effective dose (the dose effective in 90% of the studied population [ED90]) of carbetocin to prevent intraoperative uterine atony in patients with preeclampsia undergoing Cesarean delivery. METHODS: We based this nonrandomized triple-blinded dose finding study on biased coin sequential allocation design. We enrolled all consenting nonlabouring parturients aged > 18 yr with singleton pregnancy posted for Cesarean delivery under spinal anesthesia (with and without preeclampsia). Doses of carbetocin included 10 μg, 20 μg, 40 μg, 60 μg, 80 μg, 100 μg, or 120 μg, with 20 μg for the first patient of either group and then successively decided by response to the bolus in the previous patient in the respective group. After a \"failed\" dose of carbetocin bolus, the subsequent patient in that group received the next highest dose. In the case of a \"successful\" dose, we decreased it to the lower dose with a probability of 1/9; otherwise, it remained unchanged. The determinant of a successful dose was satisfactory uterine tone at 2 min after carbetocin, along with no need for any additional uterotonic intraoperatively. RESULTS: The ED90 of carbetocin for patients with and without preeclampsia was 96 µg (95% confidence interval [CI], 59 to 114) vs 68 µg (95% CI, 46 to 76). CONCLUSION: The dose requirement of carbetocin to prevent intraoperative uterine atony in patients with preeclampsia is 1.5 times greater than in those without the disease.",
+      "abstract_snippet": "PURPOSE: The aggregate data for successful use of carbetocin in patients at high risk of postpartum hemorrhage is fairly large. Nevertheless, there are scant data evaluating carbetocin in patients with preeclampsia and no established optimal dose. Therefore, we aimed to determine the minimum effective dose (the dose effective in 90% of the studied population [ED90]) of carbetocin to prevent intrao…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40646380/",
+      "doi_url": "https://doi.org/10.1007/s12630-025-03005-2",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 1,
+      "openalex_id": "https://openalex.org/W4412204064",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:25Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Springer",
+        "doi_prefix": "10.1007",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "39083680",
+      "title": "Re-exploration following caesarean birth: a prospective national case-control study using the United Kingdom Obstetric Surveillance System (UKOSS) data collection system.",
+      "journal": "Anaesthesia",
+      "year": "2024",
+      "first_author": "Bhatia K",
+      "doi": "10.1111/anae.16392",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Case-Control Studies",
+        "Prospective Studies",
+        "United Kingdom",
+        "Cesarean Section",
+        "Pregnancy",
+        "Adult",
+        "Risk Factors",
+        "Postpartum Hemorrhage",
+        "Incidence",
+        "Sepsis"
+      ],
+      "abstract": "BACKGROUND: Re-exploration following caesarean birth and the associated maternal morbidity has not been investigated in the UK. Our aims were to determine the national incidence and identify the associated risk factors. METHODS: We conducted a prospective observational case-control study across 194 UK consultant-led maternity units in women whose caesarean birth was complicated by a re-exploration. Independent factors for re-exploration were analysed using multivariable multi-level mixed effects logistic regression. RESULTS: Over the study period (1 June 2021 and 31 May 2022) 238,423 caesarean births were recorded across the UK of which 187 women underwent re-exploration, giving an incidence of one re-exploration per 1282 caesarean births (95%CI 1:1099-1:1471). Haemorrhage (124/187, 66.3%) and sepsis (31/187, 16.6%) were the most common findings at re-exploration. Median (IQR [range]) time interval to re-exploration following the caesarean birth was 1 (0-4 [0-28]) day. Mechanical ventilation was required in 34 (18.6%) women, cardiac arrest was reported in 5 (2.7%) and 3 (1.6%) women died. Independent preceding factors associated with a re-exploration included: receipt of blood transfusion (adjusted OR (95%CI) 8.25 (2.66-25.61)); use of a general anaesthetic (adjusted OR (95%CI) 3.33 (1.61-6.88)); pre-eclampsia (adjusted OR (95%CI) 3.27 (1.55-6.91)); black ethnicity (adjusted OR (95%CI) 3.14 (1.39-7.11)); postpartum haemorrhage (adjusted OR (95%CI) 2.82 (1.81-4.37)); use of anticoagulants or antiplatelet drugs pre-caesarean birth (adjusted OR (95%CI) 2.26 (1.35-3.81)); and emergency caesarean birth (adjusted OR (95%CI) 1.89 (1.01-3.57)). CONCLUSION: Re-exploration following caesarean birth in the UK is uncommon but is associated with significant maternal morbidity and mortality. These study findings will help guide informed consent and encourage appropriate surveillance of high-risk women postpartum.",
+      "abstract_snippet": "BACKGROUND: Re-exploration following caesarean birth and the associated maternal morbidity has not been investigated in the UK. Our aims were to determine the national incidence and identify the associated risk factors. METHODS: We conducted a prospective observational case-control study across 194 UK consultant-led maternity units in women whose caesarean birth was complicated by a re-exploration…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39083680/",
+      "doi_url": "https://doi.org/10.1111/anae.16392",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 4,
+      "openalex_id": "https://openalex.org/W4401167147",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:27Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "37826881",
+      "title": "Calculation of effective dose of phenylephrine bolus for treatment of post-spinal hypotension in pre-eclamptic patients undergoing caesarean section - a non-randomised controlled trial.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2023",
+      "first_author": "Mohta M",
+      "doi": "10.1016/j.ijoa.2023.103929",
+      "pmcid": "",
+      "publication_types": [
+        "Controlled Clinical Trial",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Pregnancy",
+        "Phenylephrine",
+        "Pre-Eclampsia",
+        "Cesarean Section",
+        "Anesthesia, Obstetrical",
+        "Hypotension",
+        "Vasoconstrictor Agents",
+        "Anesthesia, Spinal",
+        "Double-Blind Method"
+      ],
+      "abstract": "BACKGROUND: Patients with pre-eclampsia require smaller vasopressor doses compared with those with normotension for management of post-spinal hypotension during caesarean section. However, the literature has little evidence as to the phenylephrine dose required for patients with pre-eclampsia. METHODS: Fifty patients, with either pre-eclampsia or normotension, and developing post-spinal hypotension during caesarean section under spinal anaesthesia, were studied. Women in both groups did not receive prophylactic vasopressors. The first patient in each group received phenylephrine 50 µg to treat the first episode of hypotension, defined as fall of systolic blood pressure ≥20% from baseline or an absolute value <100 mmHg. If hypotension was corrected within one minute it was considered a 'success'. The doses for the subsequent patients were determined by responses to all previous patients, according to a variation of Narayana's rule for the up-down sequential allocation method. RESULTS: The 95% effective dose (ED95) and 50% effective dose (ED50) of phenylephrine was 41.7 µg (95% CI 33.8 to 49.6 µg) and 29.1 µg (95% CI 26.0 to 32.2 µg) respectively in the pre-eclampsia group, and 64.9 µg (95% CI 54.1 to 75.7 µg) and 47.3 µg (95% CI 39.7 to 54.9 µg) respectively in the normotensive group. The proportionate reduction in phenylephrine dose ranged from 33% (95% CI 18 to 44%) to 40% (95% CI 19 to 52%). CONCLUSION: Patients with pre-eclampsia may need a 33% to 40% reduction in the first phenylephrine bolus dose, compared with patients with normotension, for the treatment of the first episode of post-spinal hypotension.",
+      "abstract_snippet": "BACKGROUND: Patients with pre-eclampsia require smaller vasopressor doses compared with those with normotension for management of post-spinal hypotension during caesarean section. However, the literature has little evidence as to the phenylephrine dose required for patients with pre-eclampsia. METHODS: Fifty patients, with either pre-eclampsia or normotension, and developing post-spinal hypotensio…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37826881/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2023.103929",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 7,
+      "openalex_id": "https://openalex.org/W4386761209",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:28Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "39952017",
+      "title": "Point-of-care-ultrasonnography (POCUS) and preeclampsia: bedside echocardiography to guide resuscitation in cardiogenic shock with preeclampsia with severe features - a case report from a low and middle income country.",
+      "journal": "Int J Obstet Anesth",
+      "year": "2025",
+      "first_author": "Schram M",
+      "doi": "10.1016/j.ijoa.2025.104342",
+      "pmcid": "",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Pregnancy",
+        "Shock, Cardiogenic",
+        "Pre-Eclampsia",
+        "Adult",
+        "Point-of-Care Systems",
+        "Echocardiography",
+        "Resuscitation",
+        "Developing Countries"
+      ],
+      "abstract": "Preeclampsia is the second leading cause of maternal mortality worldwide, with over 99% of deaths occurring in low and middle income countries (LMICs). In South Africa, preeclampsia and obstetric haemorrhage are among the three primary causes of maternal mortality. These conditions pose significant challenges for even the most experienced healthcare providers with regular exposure to obstetric patients. Preeclampsia with severe features, in its most extreme form, can present with diastolic and systolic dysfunction and cardiogenic shock. This, in combination with a hypocoagulable state and hypovolemic shock from postpartum haemorrhage (PPH), can present a resuscitation conundrum for the anaesthetist. Point-of-care-ultrasonography (POCUS) is a useful tool to guide management of these complicated obstetric resuscitations.",
+      "abstract_snippet": "Preeclampsia is the second leading cause of maternal mortality worldwide, with over 99% of deaths occurring in low and middle income countries (LMICs). In South Africa, preeclampsia and obstetric haemorrhage are among the three primary causes of maternal mortality. These conditions pose significant challenges for even the most experienced healthcare providers with regular exposure to obstetric pat…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39952017/",
+      "doi_url": "https://doi.org/10.1016/j.ijoa.2025.104342",
+      "strands": [
+        "tierA"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:12Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 1,
+      "openalex_id": "https://openalex.org/W4407352575",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "pdf_url": "https://www.obstetanesthesia.com/article/S0959-289X(25)00014-7/pdf",
+        "landing_url": "https://www.obstetanesthesia.com/article/S0959-289X(25)00014-7/pdf",
+        "license": "cc-by",
+        "checked_at": "2026-09-23T06:15:30Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "29181841",
+      "title": "Epidural therapy for the treatment of severe pre-eclampsia in non labouring women.",
+      "journal": "Cochrane Database Syst Rev",
+      "year": "2017",
+      "first_author": "Ray A",
+      "doi": "10.1002/14651858.CD009540.pub2",
+      "pmcid": "PMC6486199",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "mesh_terms": [
+        "Adrenal Cortex Hormones",
+        "Anesthesia, Epidural",
+        "Anesthesia, Obstetrical",
+        "Anesthetics, Local",
+        "Anticonvulsants",
+        "Antihypertensive Agents",
+        "Bupivacaine",
+        "Dipyridamole",
+        "Female",
+        "Humans",
+        "Plasma Substitutes",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Vasodilator Agents"
+      ],
+      "abstract": "BACKGROUND: Pre-eclampsia is a pregnancy-specific multi-organ disorder, which is characterised by hypertension and multisystem organ involvement and which has significant maternal and fetal morbidity and mortality. Failure of the placental vascular remodelling and reduced uteroplacental flow form the etiopathological basis of pre-eclampsia. There are several established therapies for pre-eclampsia including antihypertensives and anticonvulsants. Most of these therapies aim at controlling the blood pressure or preventing complications of elevated blood pressure, or both. Epidural therapy aims at blocking the vasomotor tone of the arteries, thereby increasing uteroplacental blood flow. This review was aimed at evaluating the available evidence about the possible benefits and risks of epidural therapy in the management of severe pre-eclampsia, to define the current evidence level of this therapy, and to determine what (if any) further evidence is required. OBJECTIVES: To assess the effectiveness, safety and cost of the extended use of epidural therapy for treating severe pre-eclampsia in non-labouring women. This review aims to compare the use of extended epidural therapy with other methods, which include intravenous magnesium sulphate, anticonvulsants other than magnesium sulphate, with or without use of the antihypertensive drugs and adjuncts in the treatment of severe pre-eclampsia.This review only considered the use of epidural anaesthesia in the management of severe pre-eclampsia in the antepartum period and not as pain relief in labour. SEARCH METHODS: We searched Cochrane Pregnancy and Childbirth's Trials Register, ClinicalTrials.gov and the WHO International Clinical Trials Registry Platform (ICTRP) (13 July 2017) and reference lists of retrieved studies. SELECTION CRITERIA: Randomised controlled trials (RCTs) or quasi-RCTs comparing epidural therapy versus traditional therapy for pre-eclampsia in the form of antihypertensives, anticonvulsants, magnesium sulphate, low-dose dopamine, corticosteroids or a combination of these, were eligible for inclusion. Trials using a cluster design, and studies published in abstract form only are also eligible for inclusion in this review. Cross-over trials were not eligible for inclusion in this review. DATA COLLECTION AND ANALYSIS: The two review authors independently assessed trials for inclusion and trial quality. There were no relevant data available for extraction. MAIN RESULTS: We included one small study (involving 24 women). The study was a single-centre randomised trial conducted in Mexico. This study compared a control group who received antihypertensive therapy, anticonvulsant therapy, plasma expanders, corticosteroids and dypyridamole with an intervention group that received epidural block instead of the antihypertensives, as well as all the other four drugs. Lumbar epidural block was given using 0.25% bupivacaine, 10 mg bolus and 5 mg each hour on continuous epidural infusion for six hours. This study was at low risk of bias in three domains but was assessed to be high risk of bias in two domains due to lack of allocation concealment and blinding of women and staff, and unclear for random sequence generation and outcome assessor blinding.The included study did not report on any of this review's important outcomes. Meta-analysis was not possible.For the mother, these were: maternal death (death during pregnancy or up to 42 days after the end of the pregnancy, or death more than 42 days after the end of the pregnancy); development of eclampsia or recurrence of seizures; stroke; any serious morbidity: defined as at least one of stroke, kidney failure, liver failure, HELLP syndrome (haemolysis, elevated liver enzymes and low platelets), disseminated intravascular coagulation, pulmonary oedema.For the baby, these were: death: stillbirths (death in utero at or after 20 weeks' gestation), perinatal deaths (stillbirths plus deaths in the first week of life), death before discharge from the hospital, neonatal deaths (death within the first 28 days after birth), deaths after the first 28 days; preterm birth (defined as the birth before 37 completed weeks' gestation); and side effects of the intervention. Reported outcomesThe included study only reported on a single secondary outcome of interest to this review: the Apgar score of the baby at birth and after five minutes and there was no clear difference between the intervention and control groups.The included study also reported a reduction in maternal diastolic arterial pressure. However, the change in maternal mean arterial pressure and systolic arterial pressure, which were the other reported outcomes of this trial, were not significantly different between the two groups. AUTHORS' CONCLUSIONS: Currently, there is insufficient evidence from randomised controlled trials to evaluate the effectiveness, safety or cost of using epidural therapy for treating severe pre-eclampsia in non-labouring women.High-quality randomised controlled trials are needed to evaluate the use of epidural agents as therapy for treatment of severe pre-eclampsia. The rationale for the use of epidural is well-founded. However there is insufficient evidence from randomised controlled trials to show that the effect of epidural translates into improved maternal and fetal outcomes. Thus, there is a need for larger, well-designed studies to come to an evidence-based conclusion as to whether the lowering of vasomotor tone by epidural therapy results in better maternal and fetal outcomes and for how long that could be maintained. Another important question that needs to be answered is how long should extended epidural be used to ensure any potential clinical benefits and what could be the associated side effects and costs. Interactions with other modalities of treatment and women's satisfaction could represent other avenues of research.",
+      "abstract_snippet": "BACKGROUND: Pre-eclampsia is a pregnancy-specific multi-organ disorder, which is characterised by hypertension and multisystem organ involvement and which has significant maternal and fetal morbidity and mortality. Failure of the placental vascular remodelling and reduced uteroplacental flow form the etiopathological basis of pre-eclampsia. There are several established therapies for pre-eclampsia…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29181841/",
+      "doi_url": "https://doi.org/10.1002/14651858.CD009540.pub2",
+      "strands": [
+        "tierB"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:14Z",
+      "tier": "B",
+      "nominated_journal": false,
+      "cited_by_count": 12,
+      "openalex_id": "https://openalex.org/W2101044543",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD009540.pub2/pdf/full",
+        "landing_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD009540.pub2/pdf/full",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:32Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley (Cochrane)",
+        "doi_prefix": "10.1002",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "37798853",
+      "title": "Severe maternal morbidity surveillance, temporal trends and regional variation: A population-based cohort study.",
+      "journal": "BJOG",
+      "year": "2024",
+      "first_author": "Tsamantioti E",
+      "doi": "10.1111/1471-0528.17686",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Pregnancy",
+        "Female",
+        "Humans",
+        "Cohort Studies",
+        "Disseminated Intravascular Coagulation",
+        "Sepsis",
+        "Embolism",
+        "Hemorrhage",
+        "Morbidity",
+        "Pregnancy Complications",
+        "Retrospective Studies"
+      ],
+      "abstract": "OBJECTIVE: To quantify temporal trends and regional variation in severe maternal morbidity (SMM) in Sweden. DESIGN: Cohort study. POPULATION: Live birth and stillbirth deliveries in Sweden, 1999-2019. METHODS: Types and subtypes of SMM were identified, based on a standard list (modified for Swedish clinical setting after considering the frequency and validity of each indicator) using diagnoses and procedure codes, among all deliveries at ≥22 weeks of gestation (including complications within 42 days of delivery). Contrasts between regions were quantified using rate ratios (RRs) and 95% confidence intervals (95% CIs). Temporal changes in SMM types and subtypes were described. MAIN OUTCOME MEASURES: Types and subtypes of SMM. RESULTS: There were 59 789 SMM cases among 2 212 576 deliveries, corresponding to 270.2 (95% CI 268.1-272.4) per 10 000 deliveries. Composite SMM rates increased from 236.6 per 10 000 deliveries in 1999 to 307.3 per 10 000 deliveries in 2006, before declining to 253.8 per 10 000 deliveries in 2019. Changes in composite SMM corresponded with temporal changes in severe haemorrhage rates, which increased from 94.9 per 10 000 deliveries in 1999 to 169.3 per 10 000 deliveries in 2006, before declining to 111.2 per 10 000 deliveries in 2019. Severe pre-eclampsia, eclampsia and HELLP (haemolysis, elevated liver enzymes and low platelet count) syndrome (103.8 per 10 000 deliveries), severe haemorrhage (133.7 per 10 000 deliveries), sepsis, embolism, disseminated intravascular coagulation, shock and severe mental health disorders were the most common SMM types. Rates of embolism, disseminated intravascular coagulation and shock, acute renal failure, cardiac complications, sepsis and assisted ventilation increased, whereas rates of surgical complications, severe uterine rupture and anaesthesia complications declined. CONCLUSIONS: The observed spatiotemporal variations in composite SMM and SMM types provide substantive insights and highlight regional priorities for improving maternal health.",
+      "abstract_snippet": "OBJECTIVE: To quantify temporal trends and regional variation in severe maternal morbidity (SMM) in Sweden. DESIGN: Cohort study. POPULATION: Live birth and stillbirth deliveries in Sweden, 1999-2019. METHODS: Types and subtypes of SMM were identified, based on a standard list (modified for Swedish clinical setting after considering the frequency and validity of each indicator) using diagnoses and…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37798853/",
+      "doi_url": "https://doi.org/10.1111/1471-0528.17686",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:17Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 16,
+      "openalex_id": "https://openalex.org/W4387392155",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1471-0528.17686",
+        "landing_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1471-0528.17686",
+        "license": "cc-by-nc",
+        "checked_at": "2026-09-23T06:15:34Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.1111",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "37852521",
+      "title": "The impact of increasing body mass index on in vitro fertilization treatment, obstetrical, and neonatal outcomes.",
+      "journal": "Am J Obstet Gynecol",
+      "year": "2024",
+      "first_author": "George JS",
+      "doi": "10.1016/j.ajog.2023.10.018",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Pregnancy",
+        "Infant, Newborn",
+        "Female",
+        "Humans",
+        "Male",
+        "Abortion, Spontaneous",
+        "Retrospective Studies",
+        "Premature Birth",
+        "Pre-Eclampsia",
+        "Diabetes, Gestational",
+        "Body Mass Index",
+        "Semen",
+        "Fertilization in Vitro",
+        "Birth Weight",
+        "Obesity",
+        "Pregnancy Rate"
+      ],
+      "abstract": "BACKGROUND: Citing the risks of administering anesthesia to patients with obesity, few fertility centers offer in vitro fertilization as a treatment modality for patients with body mass indexes ≥40 kg/m2. Although previous studies have assessed clinical pregnancy and cumulative live birth rates in patients who spontaneously conceive with body mass indexes ≥50 kg/m2, there is a paucity of in vitro fertilization, obstetrical, and neonatal outcome data in patients with severe obesity who conceive after in vitro fertilization. OBJECTIVE: This study aimed to evaluate the impact of increasing body mass index on in vitro fertilization, obstetrical, and neonatal outcomes in patients with obesity undergoing in vitro fertilization. STUDY DESIGN: This was a retrospective cohort study within an academic fertility center including 2069 fresh in vitro fertilization/intracytoplasmic sperm injection and frozen embryo transfer cycles from January 1, 2012 to April 30, 2020; this cohort was used to determine in vitro fertilization treatment outcomes. A second embedded cohort of 867 fresh in vitro fertilization/intracytoplasmic sperm injection and frozen embryo transfer cycles that resulted in ongoing clinical pregnancies and deliveries within a single tertiary hospital system was used to determine pregnancy, maternal, and neonatal outcomes. All patients with a body mass index ≥40 kg/m2 underwent consultation with a maternal-fetal medicine specialist before starting treatment and a preoperative evaluation with an anesthesiologist before oocyte retrieval. Cycles were grouped by body mass index at cycle start (30-34.9, 35-39.9, 40-44.9, 45-49.9, and ≥50 kg/m2). Log-binomial regression and Poisson regression with an offset were fitted with body mass index of 30 to 34.9 kg/m2 as the reference group, adjusting for potential confounders including oocyte age, patient age, embryo quality, transfer type, and coexisting comorbidities. The primary outcome was live birth rate. Secondary outcomes included fertilization rate, blastulation rate, miscarriage rate, incidence of preeclampsia with severe features, gestational diabetes, labor induction, cesarean delivery, preterm delivery, and birthweight. RESULTS: There were 2069 fresh in vitro fertilization/intracytoplasmic sperm injection and frozen embryo transfer cycle starts from January 1, 2012 to April 30, 2020. Of these, 1008 cycles were in the 30 to 34.9 kg/m2 group, 547 in the 35 to 39.9 kg/m2 group, 277 in the 40 to 44.9 kg/m2 group, 161 in the 45 to 49.9 kg/m2 group, and 76 in the ≥50 kg/m2 body mass index group. Live birth rate was not significantly different between groups. The body mass index ≥50 kg/m2 group was significantly more likely to experience preeclampsia with severe features when compared with the 30 to 34.9 kg/m2 body mass index group (absolute risk reduction, 2.75; 95% confidence interval, 1.13-6.67). Fertilization rate, blastulation rate, miscarriage rate, incidence of gestational diabetes, labor induction, cesarean delivery, preterm delivery, and neonatal birthweights were not significantly different between groups. CONCLUSION: Among patients with body mass indexes from 30 to 60 kg/m2 who conceived via in vitro fertilization and received comprehensive prenatal care at a tertiary care hospital, in vitro fertilization, obstetrical, and neonatal outcomes were largely comparable. These data support a collaborative care approach with maternal-fetal medicine specialists and skilled anesthesiologists, reinforcing the notion that in vitro fertilization should not be withheld as a treatment modality from patients with obesity.",
+      "abstract_snippet": "BACKGROUND: Citing the risks of administering anesthesia to patients with obesity, few fertility centers offer in vitro fertilization as a treatment modality for patients with body mass indexes ≥40 kg/m2. Although previous studies have assessed clinical pregnancy and cumulative live birth rates in patients who spontaneously conceive with body mass indexes ≥50 kg/m2, there is a paucity of in vitro …",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37852521/",
+      "doi_url": "https://doi.org/10.1016/j.ajog.2023.10.018",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:17Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 10,
+      "openalex_id": "https://openalex.org/W4387674747",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "pdf_url": "http://www.ajog.org/article/S0002937823007482/pdf",
+        "landing_url": "http://www.ajog.org/article/S0002937823007482/pdf",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:36Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "31229428",
+      "title": "Assessment of blood-brain barrier integrity and neuroinflammation in preeclampsia.",
+      "journal": "Am J Obstet Gynecol",
+      "year": "2019",
+      "first_author": "Burwick RM",
+      "doi": "10.1016/j.ajog.2019.06.024",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Albumins",
+        "Biomarkers",
+        "Blood-Brain Barrier",
+        "Case-Control Studies",
+        "Complement System Proteins",
+        "Cytokines",
+        "Female",
+        "Humans",
+        "Inflammation",
+        "Pre-Eclampsia",
+        "Pregnancy"
+      ],
+      "abstract": "BACKGROUND: Although blood-brain barrier integrity is intact under normal pregnancy conditions, animal studies suggest that blood-brain barrier impairment occurs in preeclampsia. Yet, human data are limited, and the integrity of the blood-brain barrier has not been assessed in women with preeclampsia. OBJECTIVE: We sought to test the hypothesis that the integrity of the blood-brain barrier is impaired and that neuroinflammation is increased in women with preeclampsia. STUDY DESIGN: We performed an observational case-control study in pregnant women >24 weeks gestation who underwent spinal anesthesia for elective cesarean delivery or combined spinal epidural analgesia for labor. Cases were women with preeclampsia, and control subjects were women with either healthy pregnancy, chronic hypertension, or gestational hypertension. Paired samples of blood, urine, and cerebrospinal fluid were collected from each subject before delivery. We measured albumin, C5a, C5b-9, tumor necrosis factor-α, and interleukin-6 concentrations in plasma and cerebrospinal fluid, and albumin, C5a, and C5b-9 concentrations in urine, using colorimetric or enzyme-linked immunosorbent assays. The ratio of albumin in cerebrospinal fluid to plasma (Qalb) was used as a surrogate for maternal blood-brain barrier integrity. Cerebrospinal fluid concentrations of C5a, C5b-9, tumor necrosis factor-α, and interleukin-6 were used as surrogate markers of neuroinflammation. Differences in Qalb and cerebrospinal fluid protein concentrations between groups were assessed by nonparametric test of medians. RESULTS: Forty-eight subjects were enrolled, which included 16 cases with preeclampsia, 16 control subjects with healthy pregnancy, and 16 control subjects with either chronic or gestational hypertension. Qalb values were not increased in preeclampsia cases compared with healthy or hypertensive control subjects (Qalb median, 3.5 [interquartile range, 2.9-5.1] vs 3.9 [interquartile range, 3.0-4.8] vs 3.9 [interquartile range, 3.0-4.8]; P=.78]. Moreover, Qalb values were not increased in the subset of women with preeclampsia with severe features (n=8) compared with those without severe features (n=8; Qalb median, 3.5 [interquartile range, 3.3-4.9] vs 3.7 [interquartile range, 2.3-5.5]; P=.62]. Cerebrospinal fluid concentrations of C5a, C5b-9, tumor necrosis factor-α and interleukin-6 were not increased in cases of preeclampsia, compared with control subjects with either healthy pregnancy, chronic hypertension, or gestational hypertension (P>.05, all comparisons). In contrast to the negative findings in cerebrospinal fluid, plasma concentrations of both C5b-9 and interleukin-6 and urine concentrations of C5a and C5b-9 were increased in cases of preeclampsia. CONCLUSION: Through measurements of albumin, complement proteins, and cytokines in paired samples of blood and cerebrospinal fluid at the time of delivery, we found no evidence of blood-brain barrier impairment or neuroinflammation in preeclampsia. Larger studies that will investigate a wider range of proteins are suggested to validate our findings.",
+      "abstract_snippet": "BACKGROUND: Although blood-brain barrier integrity is intact under normal pregnancy conditions, animal studies suggest that blood-brain barrier impairment occurs in preeclampsia. Yet, human data are limited, and the integrity of the blood-brain barrier has not been assessed in women with preeclampsia. OBJECTIVE: We sought to test the hypothesis that the integrity of the blood-brain barrier is impa…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31229428/",
+      "doi_url": "https://doi.org/10.1016/j.ajog.2019.06.024",
+      "strands": [
+        "nominated"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:17Z",
+      "tier": "other",
+      "nominated_journal": true,
+      "cited_by_count": 35,
+      "openalex_id": "https://openalex.org/W2906273745",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:38Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "23747212",
+      "title": "[Guidelines for perioperative haemodynamic optimization. Socie´te´ franc¸aise d’anesthe´sie et de re´animation].",
+      "journal": "Ann Fr Anesth Reanim",
+      "year": "2013",
+      "first_author": "Vallet B",
+      "doi": "10.1016/j.annfar.2013.04.013",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "mesh_terms": [
+        "Adult",
+        "Anesthesia, Obstetrical",
+        "Anesthesia, Spinal",
+        "Blood Coagulation Disorders",
+        "Cesarean Section",
+        "Child",
+        "Colloids",
+        "Combined Modality Therapy",
+        "Crystalloid Solutions",
+        "Dehydration",
+        "Female",
+        "Fluid Therapy",
+        "Hemodynamics",
+        "Humans",
+        "Hydroxyethyl Starch Derivatives",
+        "Hypotension",
+        "Hypovolemia",
+        "Infant, Newborn",
+        "Infusions, Intravenous",
+        "Intraoperative Complications",
+        "Isotonic Solutions",
+        "Patient Positioning",
+        "Perioperative Care",
+        "Photoplethysmography",
+        "Plasma Substitutes",
+        "Postoperative Complications",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Vasoconstrictor Agents",
+        "Water-Electrolyte Imbalance"
+      ],
+      "abstract": "",
+      "abstract_snippet": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/23747212/",
+      "doi_url": "https://doi.org/10.1016/j.annfar.2013.04.013",
+      "strands": [
+        "guideline"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:20Z",
+      "tier": "other",
+      "nominated_journal": false,
+      "cited_by_count": 72,
+      "openalex_id": "https://openalex.org/W2319778350",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:39Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "35066406",
+      "title": "The 2021 International Society for the Study of Hypertension in Pregnancy classification, diagnosis & management recommendations for international practice.",
+      "journal": "Pregnancy Hypertens",
+      "year": "2022",
+      "first_author": "Magee LA",
+      "doi": "10.1016/j.preghy.2021.09.008",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "mesh_terms": [
+        "Antihypertensive Agents",
+        "Blood Pressure Determination",
+        "Exercise",
+        "Female",
+        "Humans",
+        "Postnatal Care",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Proteinuria",
+        "Risk Factors",
+        "Societies, Medical"
+      ],
+      "abstract": "All units managing hypertensive pregnant women should maintain and review uniform departmental management protocols and conduct regular audits of maternal & fetal outcomes. The cause(s) of pre-eclampsia and the optimal clinical management of the hypertensive disorders of pregnancy remain uncertain; therefore, we recommend that every hypertensive pregnant woman be offered an opportunity to participate in research, clinical trials and follow-up studies.",
+      "abstract_snippet": "All units managing hypertensive pregnant women should maintain and review uniform departmental management protocols and conduct regular audits of maternal & fetal outcomes. The cause(s) of pre-eclampsia and the optimal clinical management of the hypertensive disorders of pregnancy remain uncertain; therefore, we recommend that every hypertensive pregnant woman be offered an opportunity to particip…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35066406/",
+      "doi_url": "https://doi.org/10.1016/j.preghy.2021.09.008",
+      "strands": [
+        "seed"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:21Z",
+      "tier": "other",
+      "nominated_journal": false,
+      "cited_by_count": 1081,
+      "openalex_id": "https://openalex.org/W3207420069",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "green",
+        "pdf_url": "",
+        "landing_url": "https://kclpure.kcl.ac.uk/portal/en/publications/e7e17891-a831-4e3f-b86d-2765ac0a183b",
+        "license": "other-oa",
+        "checked_at": "2026-09-23T06:15:41Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "38763516",
+      "title": "A summary of the 2023 Society of Obstetric Medicine of Australia and New Zealand (SOMANZ) hypertension in pregnancy guideline.",
+      "journal": "Med J Aust",
+      "year": "2024",
+      "first_author": "Shanmugalingam R",
+      "doi": "10.5694/mja2.52312",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Pregnancy",
+        "Female",
+        "Australia",
+        "New Zealand",
+        "Hypertension, Pregnancy-Induced",
+        "Pre-Eclampsia",
+        "Societies, Medical",
+        "Obstetrics",
+        "Antihypertensive Agents"
+      ],
+      "abstract": "INTRODUCTION: Hypertensive disorders of pregnancy (HDP) affect up to 10% of all pregnancies annually and are associated with an increased risk of maternal and fetal morbidity and mortality. This guideline represents an update of the Society of Obstetric Medicine of Australia and New Zealand (SOMANZ) guidelines for the management of hypertensive disorders of pregnancy 2014 and has been approved by the National Health and Medical Research Council (NHMRC) under section 14A of the National Health and Medical Research Council Act 1992. In approving the guideline recommendations, NHMRC considers that the guideline meets NHMRC's standard for clinical practice guidelines. MAIN RECOMMENDATIONS: A total of 39 recommendations on screening, preventing, diagnosing and managing HDP, especially preeclampsia, are presented in this guideline. Recommendations are presented as either evidence-based recommendations or practice points. Evidence-based recommendations are presented with the strength of recommendation and quality of evidence. Practice points were generated where there was inadequate evidence to develop specific recommendations and are based on the expertise of the working group. CHANGES IN MANAGEMENT RESULTING FROM THE GUIDELINE: This version of the SOMANZ guideline was developed in an academically robust and rigorous manner and includes recommendations on the use of combined first trimester screening to identify women at risk of developing preeclampsia, 14 pharmacological and two non-pharmacological preventive interventions, clinical use of angiogenic biomarkers and the long term care of women who experience HDP. The guideline also includes six multilingual patient infographics which can be accessed through the main website of the guideline. All measures were taken to ensure that this guideline is applicable and relevant to clinicians and multicultural women in regional and metropolitan settings in Australia and New Zealand.",
+      "abstract_snippet": "INTRODUCTION: Hypertensive disorders of pregnancy (HDP) affect up to 10% of all pregnancies annually and are associated with an increased risk of maternal and fetal morbidity and mortality. This guideline represents an update of the Society of Obstetric Medicine of Australia and New Zealand (SOMANZ) guidelines for the management of hypertensive disorders of pregnancy 2014 and has been approved by …",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38763516/",
+      "doi_url": "https://doi.org/10.5694/mja2.52312",
+      "strands": [
+        "seed"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:21Z",
+      "tier": "other",
+      "nominated_journal": false,
+      "cited_by_count": 45,
+      "openalex_id": "https://openalex.org/W4397293972",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "pdf_url": "",
+        "landing_url": "https://doi.org/10.5694/mja2.52312",
+        "license": "cc-by-nc-nd",
+        "checked_at": "2026-09-23T06:15:43Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wiley",
+        "doi_prefix": "10.5694",
+        "source": "crossref"
+      }
+    },
+    {
+      "pmid": "32443079",
+      "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222.",
+      "journal": "Obstet Gynecol",
+      "year": "2020",
+      "first_author": "",
+      "doi": "10.1097/AOG.0000000000003891",
+      "pmcid": "",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "mesh_terms": [
+        "Female",
+        "Humans",
+        "Hypertension, Pregnancy-Induced",
+        "Obstetrics",
+        "Perinatal Care",
+        "Pre-Eclampsia",
+        "Pregnancy",
+        "Prenatal Diagnosis",
+        "Societies, Medical",
+        "United States"
+      ],
+      "abstract": "Hypertensive disorders of pregnancy constitute one of the leading causes of maternal and perinatal mortality worldwide. It has been estimated that preeclampsia complicates 2-8% of pregnancies globally (). In Latin America and the Caribbean, hypertensive disorders are responsible for almost 26% of maternal deaths, whereas in Africa and Asia they contribute to 9% of deaths. Although maternal mortality is much lower in high-income countries than in developing countries, 16% of maternal deaths can be attributed to hypertensive disorders (). In the United States, the rate of preeclampsia increased by 25% between 1987 and 2004 (). Moreover, in comparison with women giving birth in 1980, those giving birth in 2003 were at 6.7-fold increased risk of severe preeclampsia (). This complication is costly: one study reported that in 2012 in the United States, the estimated cost of preeclampsia within the first 12 months of delivery was $2.18 billion ($1.03 billion for women and $1.15 billion for infants), which was disproportionately borne by premature births (). This Practice Bulletin will provide guidelines for the diagnosis and management of gestational hypertension and preeclampsia.",
+      "abstract_snippet": "Hypertensive disorders of pregnancy constitute one of the leading causes of maternal and perinatal mortality worldwide. It has been estimated that preeclampsia complicates 2-8% of pregnancies globally (). In Latin America and the Caribbean, hypertensive disorders are responsible for almost 26% of maternal deaths, whereas in Africa and Asia they contribute to 9% of deaths. Although maternal mortali…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32443079/",
+      "doi_url": "https://doi.org/10.1097/AOG.0000000000003891",
+      "strands": [
+        "seed"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:21Z",
+      "tier": "other",
+      "nominated_journal": false,
+      "cited_by_count": 2892,
+      "openalex_id": "https://openalex.org/W4211032164",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:46Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1097",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "34602381",
+      "title": "Guidelines for the management of women with severe pre-eclampsia.",
+      "journal": "Anaesth Crit Care Pain Med",
+      "year": "2021",
+      "first_author": "Bonnet MP",
+      "doi": "10.1016/j.accpm.2021.100901",
+      "pmcid": "",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Female",
+        "Humans",
+        "Infant, Newborn",
+        "Pre-Eclampsia",
+        "Pregnancy"
+      ],
+      "abstract": "OBJECTIVE: To provide national guidelines for the management of women with severe pre-eclampsia. DESIGN: A consensus committee of 26 experts was formed. A formal conflict-of-interest (COI) policy was developed at the onset of the process and enforced throughout. The entire guidelines process was conducted independently of any industrial funding. The authors were advised to follow the principles of the Grading of Recommendations Assessment, Development and Evaluation (GRADE®) system to guide assessment of quality of evidence. The potential drawbacks of making strong recommendations in the presence of low-quality evidence were emphasised. METHODS: The last SFAR and CNGOF guidelines on the management of women with severe pre-eclampsia were published in 2009. The literature is now sufficient for an update. The aim of this expert panel guidelines is to evaluate the impact of different aspects of the management of women with severe preeclampsia on maternal and neonatal morbidities separately. The experts studied questions within 7 domains. Each question was formulated according to the PICO (Patients Intervention Comparison Outcome) model and the evidence profiles were produced. An extensive literature review and recommendations were carried out and analysed according to the GRADE® methodology. RESULTS: The SFAR/CNGOF experts panel provided 25 recommendations: 8 have a high level of evidence (GRADE 1+/-), 9 have a moderate level of evidence (GRADE 2+/-), and for 7 recommendations, the GRADE method could not be applied, resulting in expert opinions. No recommendation was provided for 3 questions. After one scoring round, strong agreement was reached between the experts for all the recommendations. CONCLUSIONS: There was strong agreement among experts who made 25 recommendations to improve practices for the management of women with severe pre-eclampsia.",
+      "abstract_snippet": "OBJECTIVE: To provide national guidelines for the management of women with severe pre-eclampsia. DESIGN: A consensus committee of 26 experts was formed. A formal conflict-of-interest (COI) policy was developed at the onset of the process and enforced throughout. The entire guidelines process was conducted independently of any industrial funding. The authors were advised to follow the principles of…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34602381/",
+      "doi_url": "https://doi.org/10.1016/j.accpm.2021.100901",
+      "strands": [
+        "seed"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:21Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 51,
+      "openalex_id": "https://openalex.org/W3204895476",
+      "oa": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "pdf_url": "",
+        "landing_url": "",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:48Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Elsevier",
+        "doi_prefix": "10.1016",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "pmid": "33861047",
+      "title": "The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on Neuraxial Procedures in Obstetric Patients With Thrombocytopenia.",
+      "journal": "Anesth Analg",
+      "year": "2021",
+      "first_author": "Bauer ME",
+      "doi": "10.1213/ANE.0000000000005355",
+      "pmcid": "PMC13109829",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review",
+        "Consensus Statement"
+      ],
+      "mesh_terms": [
+        "Advisory Committees",
+        "Anesthesia, Obstetrical",
+        "Female",
+        "Humans",
+        "Perinatology",
+        "Pregnancy",
+        "Societies, Medical",
+        "Thrombocytopenia"
+      ],
+      "abstract": "Because up to 12% of obstetric patients meet criteria for the diagnosis of thrombocytopenia in pregnancy, it is not infrequent that the anesthesiologist must decide whether to proceed with a neuraxial procedure in an affected patient. Given the potential morbidity associated with general anesthesia for cesarean delivery, thoughtful consideration of which patients with thrombocytopenia are likely to have an increased risk of spinal epidural hematoma with neuraxial procedures, and when these risks outweigh the relative benefits is important to consider and to inform shared decision making with patients. Because there are substantial risks associated with withholding a neuraxial analgesic/anesthetic procedure in obstetric patients, every effort should be made to perform a bleeding history assessment and determine the thrombocytopenia etiology before admission for delivery. Whereas multiple other professional societies (obstetric, interventional pain, and hematologic) have published guidelines addressing platelet thresholds for safe neuraxial procedures, the US anesthesia professional societies have been silent on this topic. Despite a paucity of high-quality data, there are now meta-analyses that provide better estimations of risks. An interdisciplinary taskforce was convened to unite the relevant professional societies, synthesize the data, and provide a practical decision algorithm to help inform risk-benefit discussions and shared decision making with patients. Through a systematic review and modified Delphi process, the taskforce concluded that the best available evidence indicates the risk of spinal epidural hematoma associated with a platelet count ≥70,000 × 106/L is likely to be very low in obstetric patients with thrombocytopenia secondary to gestational thrombocytopenia, immune thrombocytopenia (ITP), and hypertensive disorders of pregnancy in the absence of other risk factors. Ultimately, the decision of whether to proceed with a neuraxial procedure in an obstetric patient with thrombocytopenia occurs within a clinical context. Potentially relevant factors include, but are not limited to, patient comorbidities, obstetric risk factors, airway examination, available airway equipment, risk of general anesthesia, and patient preference.",
+      "abstract_snippet": "Because up to 12% of obstetric patients meet criteria for the diagnosis of thrombocytopenia in pregnancy, it is not infrequent that the anesthesiologist must decide whether to proceed with a neuraxial procedure in an affected patient. Given the potential morbidity associated with general anesthesia for cesarean delivery, thoughtful consideration of which patients with thrombocytopenia are likely t…",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33861047/",
+      "doi_url": "https://doi.org/10.1213/ANE.0000000000005355",
+      "strands": [
+        "seed"
+      ],
+      "source": "pubmed",
+      "fetched_at": "2026-09-23T06:14:21Z",
+      "tier": "A",
+      "nominated_journal": false,
+      "cited_by_count": 164,
+      "openalex_id": "https://openalex.org/W3131830035",
+      "oa": {
+        "is_oa": true,
+        "oa_status": "green",
+        "pdf_url": "",
+        "landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109829/",
+        "license": "",
+        "checked_at": "2026-09-23T06:15:50Z",
+        "source": "unpaywall"
+      },
+      "publisher": {
+        "name": "Wolters Kluwer (Lippincott)",
+        "doi_prefix": "10.1213",
+        "source": "prefix-map"
+      }
+    },
+    {
+      "source": "anzca",
+      "tier": "C",
+      "strands": [
+        "tierC"
+      ],
+      "pmid": "",
+      "catalogue_id": "pbm-guidelines-module-5-obstetrics-and-maternity",
+      "doc_code": "",
+      "title": "PBM Guidelines Module 5 Obstetrics and Maternity",
+      "year": "",
+      "path": "ANZCA Standards of Practice/Endorsed Guidelines and Joint Statements/PBM-Guidelines-Module-5-Obstetrics-and-Maternity.pdf",
+      "extracted": "extracted/ANZCA Standards of Practice/Endorsed Guidelines and Joint Statements/PBM-Guidelines-Module-5-Obstetrics-and-Maternity.md",
+      "url": "",
+      "collection": "Endorsed Guidelines and Joint Statements",
+      "status": "current",
+      "score": 6.31,
+      "matched_terms": [
+        "eclampsia",
+        "pre eclampsia"
+      ],
+      "hits": [
+        {
+          "page": 74,
+          "hits": 3,
+          "snippet": "ntal abruption, placenta previa, multiple pregnancy and pre‑eclampsia. Those that usually become apparent during labour and birth"
+        },
+        {
+          "page": 71,
+          "hits": 2,
+          "snippet": "as, haemolytic states (sickle cell disease, malaria and pre-eclampsia), helminthic infection and underlying malignancy or chronic"
+        }
+      ],
+      "background_paper_id": "",
+      "journal": "ANZCA",
+      "first_author": "ANZCA",
+      "doi": "",
+      "abstract": "",
+      "abstract_snippet": "ntal abruption, placenta previa, multiple pregnancy and pre‑eclampsia. Those that usually become apparent during labour and birth"
+    }
+  ],
+  "excluded": []
+}

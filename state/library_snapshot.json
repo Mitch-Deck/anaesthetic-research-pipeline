@@ -1,0 +1,3571 @@
+{
+  "folders": {
+    "Medical Research/Complications/Airway & Respiratory/Laryngospasm": {
+      "category": "Airway & Respiratory",
+      "domain": "complications",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Laryngospasm",
+      "manifest": [
+        {
+          "filename": "2005_Hagberg_BPRCA_Complications-of-managing-the-airway.pdf",
+          "pmid": "16408539",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2012_Orliaguet_Anesthesiology_Case-scenario-perianesthetic-management-of-laryngospasm-in.pdf",
+          "pmid": "22222477",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2013_Cavallone_AnesthAnalg_Review-article-Extubation-of-the-difficult-airway-and.pdf",
+          "pmid": "23302983",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2020_Yang_BJA_Intravenous-lidocaine-to-prevent-postoperative-airway.pdf",
+          "pmid": "32000978",
+          "source": "libkey:template",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2020_Endlich_AIC_A-prospective-six-month-audit-of-airway-incidents-during.pdf",
+          "pmid": "33104443",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Cook_Anaesthesia_Airway-and-respiratory-complications-during-anaesthesia-and.pdf",
+          "pmid": "38031494",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Rasheed_ACCPM_The-efficacy-of-magnesium-sulphate-in-preventing.pdf",
+          "pmid": "39089452",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Kapoor_AIC_The-effect-of-deep-versus-awake-removal-of-the-laryngeal.pdf",
+          "pmid": "39415757",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Evans_ACCPM_Performance-of-published-scoring-tools-for-predicting-the.pdf",
+          "pmid": "41713686",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Senbruna_JCA_An-endotracheal-tube-inserted-to-the-level-of-the.pdf",
+          "pmid": "42632161",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "PG09(G)-Sedation-2023.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 208687,
+          "mtime": "2026-10-22T22:57:06Z",
+          "name": "2005_Hagberg_BPRCA_Complications-of-managing-the-airway.pdf"
+        },
+        {
+          "bytes": 1144481,
+          "mtime": "2026-09-24T08:07:08Z",
+          "name": "2012_Orliaguet_Anesthesiology_Case-scenario-perianesthetic-management-of-laryngospasm-in.pdf"
+        },
+        {
+          "bytes": 544890,
+          "mtime": "2026-09-24T06:57:05Z",
+          "name": "2013_Cavallone_AnesthAnalg_Review-article-Extubation-of-the-difficult-airway-and.pdf"
+        },
+        {
+          "bytes": 247255,
+          "mtime": "2026-09-24T06:57:54Z",
+          "name": "2020_Endlich_AIC_A-prospective-six-month-audit-of-airway-incidents-during.pdf"
+        },
+        {
+          "bytes": 1198808,
+          "mtime": "2026-09-24T06:57:38Z",
+          "name": "2020_Yang_BJA_Intravenous-lidocaine-to-prevent-postoperative-airway.pdf"
+        },
+        {
+          "bytes": 766835,
+          "mtime": "2026-09-24T06:43:07Z",
+          "name": "2024_Cook_Anaesthesia_Airway-and-respiratory-complications-during-anaesthesia-and.pdf"
+        },
+        {
+          "bytes": 1947395,
+          "mtime": "2026-09-24T06:58:17Z",
+          "name": "2024_Rasheed_ACCPM_The-efficacy-of-magnesium-sulphate-in-preventing.pdf"
+        },
+        {
+          "bytes": 500930,
+          "mtime": "2026-09-24T06:58:33Z",
+          "name": "2025_Kapoor_AIC_The-effect-of-deep-versus-awake-removal-of-the-laryngeal.pdf"
+        },
+        {
+          "bytes": 849590,
+          "mtime": "2026-09-24T06:58:56Z",
+          "name": "2026_Evans_ACCPM_Performance-of-published-scoring-tools-for-predicting-the.pdf"
+        },
+        {
+          "bytes": 1540343,
+          "mtime": "2026-09-24T06:45:10Z",
+          "name": "2026_Senbruna_JCA_An-endotracheal-tube-inserted-to-the-level-of-the.pdf"
+        },
+        {
+          "bytes": 1012826,
+          "mtime": "2026-07-11T05:11:15Z",
+          "name": "PG09(G)-Sedation-2023.pdf"
+        },
+        {
+          "bytes": 1347186,
+          "mtime": "2026-09-24T11:36:04Z",
+          "name": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf"
+        }
+      ]
+    },
+    "Medical Research/Complications/Cardiovascular/Venous Air Embolus": {
+      "category": "Cardiovascular",
+      "domain": "complications",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Venous Air Embolus",
+      "manifest": [
+        {
+          "filename": "2002_Mushambi_BPRCA_Anaesthetic-considerations-for-hysteroscopic-surgery.pdf",
+          "pmid": "12491542",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2005_Domaingue_AIC_Anaesthesia-for-neurosurgery-in-the-sitting-position-a.pdf",
+          "pmid": "15973914",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Afreen_AnesthAnalg_Incidence-of-Venous-Air-Embolism-During-Endoscopic.pdf",
+          "pmid": "29933275",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Kapurch_JCA_The-relationship-between-end-expired-carbon-dioxide-tension.pdf",
+          "pmid": "30096518",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_White-Dzuro_JNA_Detection-of-Venous-Air-Embolism-in-Nonsitting-Craniotomy.pdf",
+          "pmid": "40742202",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Cao_Circulation_Part-10-Adult-and-Pediatric-Special-Circumstances-of.pdf",
+          "pmid": "41122889",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 201623,
+          "mtime": "2026-10-22T22:57:27Z",
+          "name": "2002_Mushambi_BPRCA_Anaesthetic-considerations-for-hysteroscopic-surgery.pdf"
+        },
+        {
+          "bytes": 113487,
+          "mtime": "2026-09-24T07:00:32Z",
+          "name": "2005_Domaingue_AIC_Anaesthesia-for-neurosurgery-in-the-sitting-position-a.pdf"
+        },
+        {
+          "bytes": 94032,
+          "mtime": "2026-09-24T07:09:52Z",
+          "name": "2018_Afreen_AnesthAnalg_Incidence-of-Venous-Air-Embolism-During-Endoscopic.pdf"
+        },
+        {
+          "bytes": 311746,
+          "mtime": "2026-09-24T07:10:17Z",
+          "name": "2018_Kapurch_JCA_The-relationship-between-end-expired-carbon-dioxide-tension.pdf"
+        },
+        {
+          "bytes": 8182132,
+          "mtime": "2026-10-22T23:25:00Z",
+          "name": "2025_Cao_Circulation_Part-10-Adult-and-Pediatric-Special-Circumstances-of.pdf"
+        },
+        {
+          "bytes": 233177,
+          "mtime": "2026-09-24T07:10:39Z",
+          "name": "2026_White-Dzuro_JNA_Detection-of-Venous-Air-Embolism-in-Nonsitting-Craniotomy.pdf"
+        },
+        {
+          "bytes": 1347186,
+          "mtime": "2026-09-24T11:36:04Z",
+          "name": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf"
+        }
+      ]
+    },
+    "Medical Research/Complications/Drug & Allergy/Anaphylaxis": {
+      "category": "Drug & Allergy",
+      "domain": "complications",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Anaphylaxis",
+      "manifest": [
+        {
+          "filename": "2017_Scolaro_AIC_Australian-and-New-Zealand-Anaesthetic-Allergy-Group.pdf",
+          "pmid": "28911283",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Harper_BJA_Anaesthesia-surgery-and-life-threatening-allergic-reactions.pdf",
+          "pmid": "29935567",
+          "source": "openalex",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2019_Dewachter_BJA_Anaesthetic-management-of-patients-with-pre-existing.pdf",
+          "pmid": "30916009",
+          "source": "libkey:template",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2019_Dewachter_BJAEd_Perioperative-anaphylaxis-pathophysiology-clinical.pdf",
+          "pmid": "33456852",
+          "source": "libkey:template",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_van_BPRCA_Perioperative-approach-of-allergic-patients.pdf",
+          "pmid": "33742571",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Gouel-Cheron_EJA_Clinical-reasoning-in-anaphylactic-shock-addressing-the.pdf",
+          "pmid": "33973926",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Tacquard_Anesthesiology_Perioperative-Anaphylaxis.pdf",
+          "pmid": "36413685",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Bright_AIC_Adult-perioperative-cardiac-arrest-An-overview-of-684-cases.pdf",
+          "pmid": "37802486",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Murphy_JCA_Examining-cefazolin-utilization-and-perioperative.pdf",
+          "pmid": "38241788",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Tran_AIC_Australian-and-New-Zealand-Anaesthetic-Allergy-Group.pdf",
+          "pmid": "38587791",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Crimmins_BJA_Sugammadex-hypersensitivity-a-multicentre-retrospective.pdf",
+          "pmid": "39406570",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Ma_CJA_Perioperative-anaphylaxis-an-update-on-pathophysiology.pdf",
+          "pmid": "40244358",
+          "source": "crossref",
+          "status": "downloaded"
+        },
+        {
+          "filename": "Anaphylaxis-guideline-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Anaphylaxis-guideline-BP-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Acute-Anaphylaxis-Clinical-Care-Standard-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Anaphylaxis-Card-1-Adult-Immediate-Management-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Anaphylaxis-Card-2-Paediatric-Immediate-Management-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Anaphylaxis-Card-3-Adult-Refractory-Management-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Anaphylaxis-Card-5-Differential-Diagnosis-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Anaphylaxis-Card-6-Post-Crisis-Management-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Anaphylaxis-Card-4-Paediatric-Refractory-Management-2022.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "PG69-Perioperative-hypersensitivity-reactions-2025.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 286263,
+          "mtime": "2026-09-24T07:11:59Z",
+          "name": "2017_Scolaro_AIC_Australian-and-New-Zealand-Anaesthetic-Allergy-Group.pdf"
+        },
+        {
+          "bytes": 501591,
+          "mtime": "2026-09-24T06:05:27Z",
+          "name": "2018_Harper_BJA_Anaesthesia-surgery-and-life-threatening-allergic-reactions.pdf"
+        },
+        {
+          "bytes": 493932,
+          "mtime": "2026-09-24T07:12:54Z",
+          "name": "2019_Dewachter_BJA_Anaesthetic-management-of-patients-with-pre-existing.pdf"
+        },
+        {
+          "bytes": 694924,
+          "mtime": "2026-09-24T07:13:59Z",
+          "name": "2019_Dewachter_BJAEd_Perioperative-anaphylaxis-pathophysiology-clinical.pdf"
+        },
+        {
+          "bytes": 478446,
+          "mtime": "2026-09-24T08:10:27Z",
+          "name": "2021_Gouel-Cheron_EJA_Clinical-reasoning-in-anaphylactic-shock-addressing-the.pdf"
+        },
+        {
+          "bytes": 938299,
+          "mtime": "2026-09-24T08:08:28Z",
+          "name": "2021_van_BPRCA_Perioperative-approach-of-allergic-patients.pdf"
+        },
+        {
+          "bytes": 574209,
+          "mtime": "2026-09-24T07:16:46Z",
+          "name": "2023_Bright_AIC_Adult-perioperative-cardiac-arrest-An-overview-of-684-cases.pdf"
+        },
+        {
+          "bytes": 597442,
+          "mtime": "2026-09-24T08:12:00Z",
+          "name": "2023_Tacquard_Anesthesiology_Perioperative-Anaphylaxis.pdf"
+        },
+        {
+          "bytes": 1769038,
+          "mtime": "2026-09-24T07:17:11Z",
+          "name": "2024_Murphy_JCA_Examining-cefazolin-utilization-and-perioperative.pdf"
+        },
+        {
+          "bytes": 2339251,
+          "mtime": "2026-09-24T07:17:29Z",
+          "name": "2024_Tran_AIC_Australian-and-New-Zealand-Anaesthetic-Allergy-Group.pdf"
+        },
+        {
+          "bytes": 366438,
+          "mtime": "2026-10-22T22:58:03Z",
+          "name": "2025_Crimmins_BJA_Sugammadex-hypersensitivity-a-multicentre-retrospective.pdf"
+        },
+        {
+          "bytes": 1569058,
+          "mtime": "2026-09-24T06:08:59Z",
+          "name": "2025_Ma_CJA_Perioperative-anaphylaxis-an-update-on-pathophysiology.pdf"
+        },
+        {
+          "bytes": 1996560,
+          "mtime": "2026-07-11T05:24:19Z",
+          "name": "Acute-Anaphylaxis-Clinical-Care-Standard-2022.pdf"
+        },
+        {
+          "bytes": 230208,
+          "mtime": "2026-07-11T05:11:25Z",
+          "name": "Anaphylaxis-Card-1-Adult-Immediate-Management-2022.pdf"
+        },
+        {
+          "bytes": 232018,
+          "mtime": "2026-07-11T05:11:24Z",
+          "name": "Anaphylaxis-Card-2-Paediatric-Immediate-Management-2022.pdf"
+        },
+        {
+          "bytes": 240211,
+          "mtime": "2026-07-11T05:11:24Z",
+          "name": "Anaphylaxis-Card-3-Adult-Refractory-Management-2022.pdf"
+        },
+        {
+          "bytes": 230909,
+          "mtime": "2026-07-11T05:11:25Z",
+          "name": "Anaphylaxis-Card-4-Paediatric-Refractory-Management-2022.pdf"
+        },
+        {
+          "bytes": 227283,
+          "mtime": "2026-07-11T05:11:24Z",
+          "name": "Anaphylaxis-Card-5-Differential-Diagnosis-2022.pdf"
+        },
+        {
+          "bytes": 225709,
+          "mtime": "2026-07-11T05:11:24Z",
+          "name": "Anaphylaxis-Card-6-Post-Crisis-Management-2022.pdf"
+        },
+        {
+          "bytes": 140808,
+          "mtime": "2026-07-11T05:11:25Z",
+          "name": "Anaphylaxis-guideline-2022.pdf"
+        },
+        {
+          "bytes": 390728,
+          "mtime": "2026-07-11T05:11:25Z",
+          "name": "Anaphylaxis-guideline-BP-2022.pdf"
+        },
+        {
+          "bytes": 326729,
+          "mtime": "2026-07-11T05:11:14Z",
+          "name": "PG69-Perioperative-hypersensitivity-reactions-2025.pdf"
+        },
+        {
+          "bytes": 1347186,
+          "mtime": "2026-09-24T11:36:04Z",
+          "name": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf"
+        }
+      ]
+    },
+    "Medical Research/Complications/Drug & Allergy/Malignant Hyperthermia": {
+      "category": "Drug & Allergy",
+      "domain": "complications",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Malignant Hyperthermia",
+      "manifest": [
+        {
+          "filename": "2018_Riazi_Anesthesiology_Malignant-Hyperthermia-in-the-Post-Genomics-Era-New.pdf",
+          "pmid": "28902675",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2019_Thoben_EJA_Preparation-of-anaesthesia-workstation-for-trigger-free.pdf",
+          "pmid": "31580288",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2021_Hopkins_Anaesthesia_Malignant-hyperthermia-2020-Guideline-from-the-Association.pdf",
+          "pmid": "33399225",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Gupta_BJAEd_Anaesthetic-management-of-a-known-or-suspected-malignant.pdf",
+          "pmid": "34026275",
+          "source": "libkey:template",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_van_CJA_Mapping-the-current-evidence-on-the-anesthetic-management.pdf",
+          "pmid": "35322378",
+          "source": "search-time-oa",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Pinyavat_CCM_Malignant-Hyperthermia.pdf",
+          "pmid": "39171998",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        },
+        {
+          "filename": "Malignant-Hyperthermia-Resource-Kit-2025.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "PS55-Minimum-safe-facilities-2021-(Apdx-2-2026).pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 272105,
+          "mtime": "2026-09-24T08:13:34Z",
+          "name": "2018_Riazi_Anesthesiology_Malignant-Hyperthermia-in-the-Post-Genomics-Era-New.pdf"
+        },
+        {
+          "bytes": 391421,
+          "mtime": "2026-10-22T23:12:29Z",
+          "name": "2019_Thoben_EJA_Preparation-of-anaesthesia-workstation-for-trigger-free.pdf"
+        },
+        {
+          "bytes": 319785,
+          "mtime": "2026-09-24T07:21:30Z",
+          "name": "2021_Gupta_BJAEd_Anaesthetic-management-of-a-known-or-suspected-malignant.pdf"
+        },
+        {
+          "bytes": 106842,
+          "mtime": "2026-09-24T07:20:37Z",
+          "name": "2021_Hopkins_Anaesthesia_Malignant-hyperthermia-2020-Guideline-from-the-Association.pdf"
+        },
+        {
+          "bytes": 494008,
+          "mtime": "2026-09-24T22:53:32Z",
+          "name": "2022_van_CJA_Mapping-the-current-evidence-on-the-anesthetic-management.pdf"
+        },
+        {
+          "bytes": 1365476,
+          "mtime": "2026-09-24T07:21:56Z",
+          "name": "2024_Pinyavat_CCM_Malignant-Hyperthermia.pdf"
+        },
+        {
+          "bytes": 8598228,
+          "mtime": "2026-07-11T05:24:24Z",
+          "name": "Malignant-Hyperthermia-Resource-Kit-2025.pdf"
+        },
+        {
+          "bytes": 950395,
+          "mtime": "2026-07-11T05:11:19Z",
+          "name": "PS55-Minimum-safe-facilities-2021-(Apdx-2-2026).pdf"
+        }
+      ]
+    },
+    "Medical Research/Complications/Orthopaedics/Bone-cement Implantation Syndrome": {
+      "category": "Orthopaedics",
+      "domain": "complications",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Bone-cement Implantation Syndrome",
+      "manifest": [
+        {
+          "filename": "2009_Donaldson_BJA_Bone-cement-implantation-syndrome.pdf",
+          "pmid": "19059919",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2015_Membership_Anaesthesia_Safety-guideline-reducing-the-risk-from-cemented.pdf",
+          "pmid": "25866041",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Armstrong_Anaesthesia_Peri-operative-cardiac-arrest-management-and-outcomes-of.pdf",
+          "pmid": "37972480",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Brokke_BJA_Bone-cement-implantation-syndrome-a-scoping-review.pdf",
+          "pmid": "40634186",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "Management of hip fractures 2020 - 2021 - Association of Anaesthetists.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 393310,
+          "mtime": "2026-10-22T23:03:47Z",
+          "name": "2009_Donaldson_BJA_Bone-cement-implantation-syndrome.pdf"
+        },
+        {
+          "bytes": 64191,
+          "mtime": "2026-09-24T07:23:33Z",
+          "name": "2015_Membership_Anaesthesia_Safety-guideline-reducing-the-risk-from-cemented.pdf"
+        },
+        {
+          "bytes": 1553399,
+          "mtime": "2026-09-24T07:23:55Z",
+          "name": "2024_Armstrong_Anaesthesia_Peri-operative-cardiac-arrest-management-and-outcomes-of.pdf"
+        },
+        {
+          "bytes": 900077,
+          "mtime": "2026-09-24T07:24:29Z",
+          "name": "2025_Brokke_BJA_Bone-cement-implantation-syndrome-a-scoping-review.pdf"
+        },
+        {
+          "bytes": 1477145,
+          "mtime": "2026-09-24T11:34:12Z",
+          "name": "Management of hip fractures 2020 - 2021 - Association of Anaesthetists.pdf"
+        },
+        {
+          "bytes": 1347186,
+          "mtime": "2026-09-24T11:36:04Z",
+          "name": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf"
+        }
+      ]
+    },
+    "Medical Research/Complications/Paediatric/Severe Bronchospasm": {
+      "category": "Paediatric",
+      "domain": "complications",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Severe Bronchospasm",
+      "manifest": [
+        {
+          "filename": "2009_Woods_BJA_Perioperative-considerations-for-the-patient-with-asthma.pdf",
+          "pmid": "20007991",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2011_Dewachter_Anesthesiology_Case-scenario-bronchospasm-during-anesthetic-induction.pdf",
+          "pmid": "21460703",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2012_Lauer_BJA_Anaesthetic-management-of-the-child-with-co-existing.pdf",
+          "pmid": "23242751",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2018_de_AnesthAnalg_Laryngeal-Mask-Airway-Versus-Other-Airway-Devices-for.pdf",
+          "pmid": "30059398",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2020_Anderson_PaediatrAnaesth_Assessment-of-different-techniques-for-the-administration.pdf",
+          "pmid": "32997848",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Regli_PaediatrAnaesth_Anesthetic-considerations-in-children-with-asthma.pdf",
+          "pmid": "34890494",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Bonnet_JCA_New-set-of-indicators-with-consensus-definition-for.pdf",
+          "pmid": "39293147",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Stepanovic_BJA_Preoperative-preparation-of-children-with-upper-respiratory.pdf",
+          "pmid": "39358184",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2026_Evans_ACCPM_Performance-of-published-scoring-tools-for-predicting-the.pdf",
+          "pmid": "41713686",
+          "source": "library-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "PG69BP-Perioperative-hypersensitivity-reactions-BP-2025.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 117315,
+          "mtime": "2026-10-22T23:08:56Z",
+          "name": "2009_Woods_BJA_Perioperative-considerations-for-the-patient-with-asthma.pdf"
+        },
+        {
+          "bytes": 1128214,
+          "mtime": "2026-09-24T08:15:04Z",
+          "name": "2011_Dewachter_Anesthesiology_Case-scenario-bronchospasm-during-anesthetic-induction.pdf"
+        },
+        {
+          "bytes": 361004,
+          "mtime": "2026-10-22T23:09:10Z",
+          "name": "2012_Lauer_BJA_Anaesthetic-management-of-the-child-with-co-existing.pdf"
+        },
+        {
+          "bytes": 589315,
+          "mtime": "2026-10-22T23:18:12Z",
+          "name": "2018_de_AnesthAnalg_Laryngeal-Mask-Airway-Versus-Other-Airway-Devices-for.pdf"
+        },
+        {
+          "bytes": 1611041,
+          "mtime": "2026-10-22T23:25:13Z",
+          "name": "2020_Anderson_PaediatrAnaesth_Assessment-of-different-techniques-for-the-administration.pdf"
+        },
+        {
+          "bytes": 288559,
+          "mtime": "2026-10-22T23:22:02Z",
+          "name": "2022_Regli_PaediatrAnaesth_Anesthetic-considerations-in-children-with-asthma.pdf"
+        },
+        {
+          "bytes": 1304687,
+          "mtime": "2026-09-24T07:28:51Z",
+          "name": "2024_Bonnet_JCA_New-set-of-indicators-with-consensus-definition-for.pdf"
+        },
+        {
+          "bytes": 447867,
+          "mtime": "2026-10-22T22:58:16Z",
+          "name": "2024_Stepanovic_BJA_Preoperative-preparation-of-children-with-upper-respiratory.pdf"
+        },
+        {
+          "bytes": 849590,
+          "mtime": "2026-09-24T06:58:56Z",
+          "name": "2026_Evans_ACCPM_Performance-of-published-scoring-tools-for-predicting-the.pdf"
+        },
+        {
+          "bytes": 254864,
+          "mtime": "2026-07-11T05:11:14Z",
+          "name": "PG69BP-Perioperative-hypersensitivity-reactions-BP-2025.pdf"
+        },
+        {
+          "bytes": 1347186,
+          "mtime": "2026-09-24T11:36:04Z",
+          "name": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf"
+        }
+      ]
+    },
+    "Medical Research/Complications/Regional & Neuraxial/Local Anaesthetic Systemic Toxicity (LAST)": {
+      "category": "Regional & Neuraxial",
+      "domain": "complications",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Local Anaesthetic Systemic Toxicity (LAST)",
+      "manifest": [
+        {
+          "filename": "2018_Gitman_RAPM_Local-Anesthetic-Systemic-Toxicity-A-Review-of-Recent-Case.pdf",
+          "pmid": "29303925",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Neal_RAPM_The-Third-American-Society-of-Regional-Anesthesia-and-Pain.pdf",
+          "pmid": "29356773",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Neal_RAPM_American-Society-of-Regional-Anesthesia-and-Pain-Medicine.pdf",
+          "pmid": "33148630",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Macfarlane_Anaesthesia_Updates-in-our-understanding-of-local-anaesthetic-systemic.pdf",
+          "pmid": "33426662",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "PG03(A)-Guideline-for-the-management-of-major-regional-analgesia-2014.PDF",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 269075,
+          "mtime": "2026-09-24T07:29:42Z",
+          "name": "2018_Gitman_RAPM_Local-Anesthetic-Systemic-Toxicity-A-Review-of-Recent-Case.pdf"
+        },
+        {
+          "bytes": 407985,
+          "mtime": "2026-09-24T07:30:05Z",
+          "name": "2018_Neal_RAPM_The-Third-American-Society-of-Regional-Anesthesia-and-Pain.pdf"
+        },
+        {
+          "bytes": 854197,
+          "mtime": "2026-09-24T07:31:14Z",
+          "name": "2021_Macfarlane_Anaesthesia_Updates-in-our-understanding-of-local-anaesthetic-systemic.pdf"
+        },
+        {
+          "bytes": 456584,
+          "mtime": "2026-09-24T08:15:29Z",
+          "name": "2021_Neal_RAPM_American-Society-of-Regional-Anesthesia-and-Pain-Medicine.pdf"
+        },
+        {
+          "bytes": 141554,
+          "mtime": "2026-07-11T05:11:19Z",
+          "name": "PG03(A)-Guideline-for-the-management-of-major-regional-analgesia-2014.PDF"
+        },
+        {
+          "bytes": 1347186,
+          "mtime": "2026-09-24T11:36:04Z",
+          "name": "Quick Reference Handbook - 2023 - Association of Anaesthetists.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Acute Coronary Syndrome": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Acute Coronary Syndrome",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and-2.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 377674,
+          "mtime": "2026-07-13T05:48:30Z",
+          "name": "2018_Stawiarski_JCVA_Dual-antiplatelet-Therapy-Guidelines-and-Implications-for.pdf"
+        },
+        {
+          "bytes": 1006239,
+          "mtime": "2026-07-13T05:51:42Z",
+          "name": "2020_Smit_JCVA_The-Pathophysiology-of-Myocardial-Ischemia-and.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:16:02Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and-2.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:03:13Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 1793136,
+          "mtime": "2026-07-13T09:26:52Z",
+          "name": "2022_Kunkel_JCVA_2021-Update-for-the-Diagnosis-and-Management-of-Acute.pdf"
+        },
+        {
+          "bytes": 353515,
+          "mtime": "2026-07-13T05:20:01Z",
+          "name": "2023_Milne_BJAEd_Management-of-cardiogenic-shock-after-acute-coronary.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 1028290,
+          "mtime": "2026-07-13T09:35:14Z",
+          "name": "2026_Kothari_JCVA_Highlights-and-Perioperative-Implications-from-the-2025.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Adult Congenital Heart Disease": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Adult Congenital Heart Disease",
+      "manifest": [
+        {
+          "filename": "2011_Seal_PaediatrAnaesth_Adult-congenital-heart-disease.pdf",
+          "pmid": "21481082",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2019_Rychik_Circulation_Evaluation-and-Management-of-the-Child-and-Adult-With.pdf",
+          "pmid": "31256636",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2021_Lei_PaediatrAnaesth_Adult-congenital-heart-disease-and-anesthesia-An.pdf",
+          "pmid": "32738173",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 147730,
+          "mtime": "2026-07-19T06:21:20Z",
+          "name": "2011_Seal_PaediatrAnaesth_Adult-congenital-heart-disease.pdf"
+        },
+        {
+          "bytes": 880290,
+          "mtime": "2026-07-19T05:49:24Z",
+          "name": "2019_Rychik_Circulation_Evaluation-and-Management-of-the-Child-and-Adult-With.pdf"
+        },
+        {
+          "bytes": 440359,
+          "mtime": "2026-07-19T06:21:27Z",
+          "name": "2021_Lei_PaediatrAnaesth_Adult-congenital-heart-disease-and-anesthesia-An.pdf"
+        },
+        {
+          "bytes": 1905818,
+          "mtime": "2026-07-13T09:27:55Z",
+          "name": "2022_Shekhar_JCVA_Mortality-in-Adult-Congenital-Heart-Disease-Analysis-of.pdf"
+        },
+        {
+          "bytes": 1165444,
+          "mtime": "2026-07-13T09:28:25Z",
+          "name": "2022_Zaleski_JCVA_Perioperative-Anesthetic-Management-of-the-Pregnant-Patient.pdf"
+        },
+        {
+          "bytes": 3419667,
+          "mtime": "2026-07-13T05:18:02Z",
+          "name": "2025_Tafer_ACCPM_Guidelines-for-anaesthesia-of-adults-with-congenital-heart.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Aortic Regurgitation": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Aortic Regurgitation",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Martis_AIC_Intraoperative-pressure-field-haemodynamic-monitoring-in-a.pdf",
+          "pmid": "39415740",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:15:42Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 850827,
+          "mtime": "2026-07-19T06:22:13Z",
+          "name": "2024_Martis_AIC_Intraoperative-pressure-field-haemodynamic-monitoring-in-a.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Aortic Stenosis": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Aortic Stenosis",
+      "manifest": [
+        {
+          "filename": "2015_Samarendra_JAmCollCardiol_Aortic-stenosis-and-perioperative-risk-with-noncardiac.pdf",
+          "pmid": "25614427",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2020_Meers_JCVA_Aortic-Stenosis-and-Noncardiac-Surgery-in-the-Era-of.pdf",
+          "pmid": "31791856",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2021_Mondal_JCVA_Heyde-Syndrome-Pathophysiology-and-Perioperative.pdf",
+          "pmid": "33132021",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Tabrizi_JCVA_Neuraxial-Anesthesia-in-Patients-With-Aortic-Stenosis-A.pdf",
+          "pmid": "37880038",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2026_Ajello_BJA_Management-of-anaesthesia-for-transfemoral-transcatheter.pdf",
+          "pmid": "41483996",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 443791,
+          "mtime": "2026-07-13T05:46:27Z",
+          "name": "2015_Samarendra_JAmCollCardiol_Aortic-stenosis-and-perioperative-risk-with-noncardiac.pdf"
+        },
+        {
+          "bytes": 467001,
+          "mtime": "2026-07-13T09:26:18Z",
+          "name": "2020_Meers_JCVA_Aortic-Stenosis-and-Noncardiac-Surgery-in-the-Era-of.pdf"
+        },
+        {
+          "bytes": 1055952,
+          "mtime": "2026-07-13T09:26:28Z",
+          "name": "2021_Mondal_JCVA_Heyde-Syndrome-Pathophysiology-and-Perioperative.pdf"
+        },
+        {
+          "bytes": 1265613,
+          "mtime": "2026-07-13T09:28:42Z",
+          "name": "2024_Tabrizi_JCVA_Neuraxial-Anesthesia-in-Patients-With-Aortic-Stenosis-A.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 1141482,
+          "mtime": "2026-07-13T05:22:30Z",
+          "name": "2026_Ajello_BJA_Management-of-anaesthesia-for-transfemoral-transcatheter.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Atrial Fibrillation": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Atrial Fibrillation",
+      "manifest": [
+        {
+          "filename": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf",
+          "pmid": "27865641",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2017_Leitch_CJA_Managing-the-perioperative-patient-on-direct-oral-2.pdf",
+          "pmid": "28429198",
+          "source": "unpaywall",
+          "status": "filed"
+        },
+        {
+          "filename": "2020_Karamchandani_AnesthAnalg_Atrial-Fibrillation-Current-Evidence-and-Management.pdf",
+          "pmid": "31569164",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Nelson_JCVA_Analysis-of-the-ESC-EACTS-2020-Atrial-Fibrillation.pdf",
+          "pmid": "34130901",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Ford_JCVA_Anesthetic-Techniques-for-Ablation-in-Atrial-Fibrillation-A.pdf",
+          "pmid": "39164166",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Haysley_BJAEd_Perioperative-atrial-fibrillation.pdf",
+          "pmid": "40034815",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 437556,
+          "mtime": "2026-07-13T04:51:02Z",
+          "name": "2017_Leitch_CJA_Managing-the-perioperative-patient-on-direct-oral-2.pdf"
+        },
+        {
+          "bytes": 437556,
+          "mtime": "2026-07-12T06:15:54Z",
+          "name": "2017_Leitch_CJA_Managing-the-perioperative-patient-on-direct-oral.pdf"
+        },
+        {
+          "bytes": 517816,
+          "mtime": "2026-07-12T08:06:16Z",
+          "name": "2020_Karamchandani_AnesthAnalg_Atrial-Fibrillation-Current-Evidence-and-Management.pdf"
+        },
+        {
+          "bytes": 13177086,
+          "mtime": "2026-07-12T08:08:23Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 4029262,
+          "mtime": "2026-07-12T08:07:07Z",
+          "name": "2022_Nelson_JCVA_Analysis-of-the-ESC-EACTS-2020-Atrial-Fibrillation.pdf"
+        },
+        {
+          "bytes": 455888,
+          "mtime": "2026-07-12T08:05:20Z",
+          "name": "2024_Ford_JCVA_Anesthetic-Techniques-for-Ablation-in-Atrial-Fibrillation-A.pdf"
+        },
+        {
+          "bytes": 4554199,
+          "mtime": "2026-07-12T08:07:55Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 571372,
+          "mtime": "2026-07-12T07:55:04Z",
+          "name": "2025_Haysley_BJAEd_Perioperative-atrial-fibrillation.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Bradycardia and Heart Block": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": false,
+      "has_summary": false,
+      "item": "Bradycardia and Heart Block",
+      "manifest": [],
+      "pdfs": [
+        {
+          "bytes": 497012,
+          "mtime": "2026-07-13T09:27:17Z",
+          "name": "2022_Vanneman_JCVA_Perioperative-Implications-of-the-2020-American-Heart.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Cardiac Tamponade": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Cardiac Tamponade",
+      "manifest": [
+        {
+          "filename": "2011_Grocott_CJA_Anesthesia-and-the-patient-with-pericardial-disease.pdf",
+          "pmid": "21789738",
+          "source": "unpaywall",
+          "status": "filed"
+        },
+        {
+          "filename": "2019_Tuck_JCVA_Clinical-Update-in-Pericardial-Diseases.pdf",
+          "pmid": "29735219",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2020_Madhivathanan_BJAEd_Perioperative-implications-of-pericardial-effusions-and.pdf",
+          "pmid": "33456955",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 701814,
+          "mtime": "2026-07-13T04:56:38Z",
+          "name": "2011_Grocott_CJA_Anesthesia-and-the-patient-with-pericardial-disease.pdf"
+        },
+        {
+          "bytes": 2937410,
+          "mtime": "2026-07-13T05:51:12Z",
+          "name": "2019_Tuck_JCVA_Clinical-Update-in-Pericardial-Diseases.pdf"
+        },
+        {
+          "bytes": 1283014,
+          "mtime": "2026-07-13T05:18:45Z",
+          "name": "2020_Madhivathanan_BJAEd_Perioperative-implications-of-pericardial-effusions-and.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Cardiomyopathy": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Cardiomyopathy",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Schauer_SeminCardiothoracVascAne_A-Review-of-Pediatric-Cardiomyopathy.pdf",
+          "pmid": "38708810",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 1034312,
+          "mtime": "2026-07-13T04:53:50Z",
+          "name": "2016_Hessel_CJA_Takotsubo-cardiomyopathy-and-its-relevance-to.pdf"
+        },
+        {
+          "bytes": 294633,
+          "mtime": "2026-07-13T05:49:31Z",
+          "name": "2018_Roscoe_JCVA_Chagas-Cardiomyopathy-A-Comprehensive-Perioperative-Review.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:10:37Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 413549,
+          "mtime": "2026-07-13T05:20:37Z",
+          "name": "2023_Chapman_BJAEd_Anaesthesia-and-peripartum-cardiomyopathy.pdf"
+        },
+        {
+          "bytes": 1174246,
+          "mtime": "2026-07-19T06:22:20Z",
+          "name": "2024_Schauer_SeminCardiothoracVascAne_A-Review-of-Pediatric-Cardiomyopathy.pdf"
+        },
+        {
+          "bytes": 3467088,
+          "mtime": "2026-07-13T09:35:39Z",
+          "name": "2024_Smith_JCA_Perioperative-implications-of-amyloidosis-and-amyloid.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Dilated Cardiomyopathy": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Dilated Cardiomyopathy",
+      "manifest": [
+        {
+          "filename": "2017_Cook_AIC_A-retrospective-observational-study-of-patients-with.pdf",
+          "pmid": "28911292",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 249286,
+          "mtime": "2026-07-19T06:21:58Z",
+          "name": "2017_Cook_AIC_A-retrospective-observational-study-of-patients-with.pdf"
+        },
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 294633,
+          "mtime": "2026-07-13T05:49:31Z",
+          "name": "2018_Roscoe_JCVA_Chagas-Cardiomyopathy-A-Comprehensive-Perioperative-Review.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:09:55Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 875662,
+          "mtime": "2026-07-13T05:46:07Z",
+          "name": "2024_Meng_IJOA_Obstetric-anesthesia-management-of-dilated-cardiomyopathies.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 430239,
+          "mtime": "2026-07-13T09:32:43Z",
+          "name": "2025_Ma_JCVA_Perioperative-Management-and-Outcome-of-Catecholamine.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Hypertension": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Hypertension",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2026_McCormack_Anaesthesia_Measurement-and-management-of-adult-blood-pressure-in-the-2.pdf",
+          "pmid": "41532177",
+          "source": "openalex",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 433124,
+          "mtime": "2026-07-13T05:19:03Z",
+          "name": "2021_Tait_BJAEd_Preoperative-hypertension-perioperative-implications-and.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:13:31Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 733656,
+          "mtime": "2026-07-22T07:13:00Z",
+          "name": "2026_McCormack_Anaesthesia_Measurement-and-management-of-adult-blood-pressure-in-the-2.pdf"
+        },
+        {
+          "bytes": 865278,
+          "mtime": "2026-07-19T05:52:48Z",
+          "name": "2026_McCormack_Anaesthesia_Measurement-and-management-of-adult-blood-pressure-in-the.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Hypertrophic Cardiomyopathy": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Hypertrophic Cardiomyopathy",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 2865816,
+          "mtime": "2026-07-13T05:49:58Z",
+          "name": "2018_Jain_JCVA_Hypertrophic-Cardiomyopathy-and-Left-Ventricular-Outflow.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:10:17Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 341637,
+          "mtime": "2026-07-13T09:31:11Z",
+          "name": "2024_Addis_JCVA_Perioperative-Implications-of-the-2024-AHA-ACC-AMSSM-HRS.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Implantable Cardioverter Defibrillator": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Implantable Cardioverter Defibrillator",
+      "manifest": [
+        {
+          "filename": "2022_Thomas_Anaesthesia_Guidelines-for-the-peri-operative-management-of-people-with.pdf",
+          "pmid": "35429334",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 298981,
+          "mtime": "2026-07-19T06:20:50Z",
+          "name": "2022_Thomas_Anaesthesia_Guidelines-for-the-peri-operative-management-of-people-with.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Infective Endocarditis": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": false,
+      "has_summary": false,
+      "item": "Infective Endocarditis",
+      "manifest": [],
+      "pdfs": [
+        {
+          "bytes": 588253,
+          "mtime": "2026-07-13T04:50:24Z",
+          "name": "2022_Hermanns_Anesthesiology_Anesthesia-Considerations-in-Infective-Endocarditis.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Ischaemic Heart Disease": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": true,
+      "item": "Ischaemic Heart Disease",
+      "manifest": [
+        {
+          "filename": "2005_Priebe_BJA_Perioperative-myocardial-infarction-aetiology-and-prevention.pdf",
+          "pmid": "15665072",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf",
+          "pmid": "27865641",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2018_Valgimigli_EurHeartJ_2017-ESC-focused-update-on-dual-antiplatelet-therapy-in.pdf",
+          "pmid": "28886622",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Stawiarski_JCVA_Dual-antiplatelet-Therapy-Guidelines-and-Implications-for.pdf",
+          "pmid": "29398381",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2018_Fellahi_ACCPM_Perioperative-management-of-patients-with-coronary-artery.pdf",
+          "pmid": "29567130",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Wijeysundera_Lancet_Assessment-of-functional-capacity-before-major-non-cardiac.pdf",
+          "pmid": "30070222",
+          "source": "search-time-oa",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2020_Smit_JCVA_The-Pathophysiology-of-Myocardial-Ischemia-and.pdf",
+          "pmid": "31685419",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2020_Smilowitz_JAMA_Perioperative-Cardiovascular-Risk-Assessment-and-Management.pdf",
+          "pmid": "32692391",
+          "source": "manual",
+          "status": "unavailable"
+        },
+        {
+          "filename": "2021_de_Anaesthesia_Heart-disease-in-women-a-narrative-review.pdf",
+          "pmid": "33682102",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2021_Milder_AIC_Perioperative-implications-of-newer-generation-drug-eluting.pdf",
+          "pmid": "34134534",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Vanneman_JCVA_Anesthetic-Considerations-for-Percutaneous-Coronary.pdf",
+          "pmid": "34493436",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2021_Ruetzler_Circulation_Diagnosis-and-Management-of-Patients-With-Myocardial-Injury.pdf",
+          "pmid": "34601955",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "library-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Sahai_MayoClinProc_Preoperative-Management-of-Cardiovascular-Medications-A.pdf",
+          "pmid": "36058586",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Bello_JCA_Perioperative-strategies-to-reduce-risk-of-myocardial.pdf",
+          "pmid": "36931053",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Sharpe_IJOA_Obstetric-anesthesia-considerations-in-pregnancy-associated.pdf",
+          "pmid": "39227292",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Bodmer_JCVA_Updating-Optimal-Perioperative-Care-for-Stable-Angina.pdf",
+          "pmid": "39613693",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Pagel_JCVA_Advances-in-Cardiovascular-Pharmacotherapy-II-Ivabradine-an.pdf",
+          "pmid": "40199701",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Greco_Circulation_Effect-of-Remote-Ischemic-Preconditioning-on-Myocardial.pdf",
+          "pmid": "40511609",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "PBM-Guidelines-Module-2-Perioperative.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 167668,
+          "mtime": "2026-10-22T23:09:17Z",
+          "name": "2005_Priebe_BJA_Perioperative-myocardial-infarction-aetiology-and-prevention.pdf"
+        },
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 966923,
+          "mtime": "2026-09-24T07:33:47Z",
+          "name": "2018_Fellahi_ACCPM_Perioperative-management-of-patients-with-coronary-artery.pdf"
+        },
+        {
+          "bytes": 377674,
+          "mtime": "2026-07-13T05:48:30Z",
+          "name": "2018_Stawiarski_JCVA_Dual-antiplatelet-Therapy-Guidelines-and-Implications-for.pdf"
+        },
+        {
+          "bytes": 3928056,
+          "mtime": "2026-09-24T07:33:21Z",
+          "name": "2018_Valgimigli_EurHeartJ_2017-ESC-focused-update-on-dual-antiplatelet-therapy-in.pdf"
+        },
+        {
+          "bytes": 2728973,
+          "mtime": "2026-09-24T04:20:06Z",
+          "name": "2018_Wijeysundera_Lancet_Assessment-of-functional-capacity-before-major-non-cardiac.pdf"
+        },
+        {
+          "bytes": 1006239,
+          "mtime": "2026-07-13T05:51:42Z",
+          "name": "2020_Smit_JCVA_The-Pathophysiology-of-Myocardial-Ischemia-and.pdf"
+        },
+        {
+          "bytes": 3630482,
+          "mtime": "2026-07-19T05:39:44Z",
+          "name": "2021_de_Anaesthesia_Heart-disease-in-women-a-narrative-review.pdf"
+        },
+        {
+          "bytes": 303774,
+          "mtime": "2026-07-19T06:22:06Z",
+          "name": "2021_Milder_AIC_Perioperative-implications-of-newer-generation-drug-eluting.pdf"
+        },
+        {
+          "bytes": 822564,
+          "mtime": "2026-07-19T05:49:34Z",
+          "name": "2021_Ruetzler_Circulation_Diagnosis-and-Management-of-Patients-With-Myocardial-Injury.pdf"
+        },
+        {
+          "bytes": 922995,
+          "mtime": "2026-07-13T05:46:46Z",
+          "name": "2021_Sullivan_JAmCollCardiol_Bridging-Antiplatelet-Therapy-After-Percutaneous-Coronary.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:16:02Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 954253,
+          "mtime": "2026-09-24T07:35:13Z",
+          "name": "2022_Sahai_MayoClinProc_Preoperative-Management-of-Cardiovascular-Medications-A.pdf"
+        },
+        {
+          "bytes": 1540195,
+          "mtime": "2026-07-13T09:30:37Z",
+          "name": "2022_Vanneman_JCVA_Anesthetic-Considerations-for-Percutaneous-Coronary.pdf"
+        },
+        {
+          "bytes": 1897261,
+          "mtime": "2026-07-13T09:35:30Z",
+          "name": "2023_Bello_JCA_Perioperative-strategies-to-reduce-risk-of-myocardial.pdf"
+        },
+        {
+          "bytes": 786404,
+          "mtime": "2026-07-13T05:47:03Z",
+          "name": "2024_Kang_JAmCollCardiol_Aspirin-Monotherapy-vs-No-Antiplatelet-Therapy-in-Stable.pdf"
+        },
+        {
+          "bytes": 2205870,
+          "mtime": "2026-07-13T05:45:41Z",
+          "name": "2024_Sharpe_IJOA_Obstetric-anesthesia-considerations-in-pregnancy-associated.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 637723,
+          "mtime": "2026-07-13T09:32:14Z",
+          "name": "2025_Bodmer_JCVA_Updating-Optimal-Perioperative-Care-for-Stable-Angina.pdf"
+        },
+        {
+          "bytes": 504351,
+          "mtime": "2026-07-19T05:50:12Z",
+          "name": "2025_Greco_Circulation_Effect-of-Remote-Ischemic-Preconditioning-on-Myocardial.pdf"
+        },
+        {
+          "bytes": 4328702,
+          "mtime": "2026-07-13T09:32:22Z",
+          "name": "2025_Pagel_JCVA_Advances-in-Cardiovascular-Pharmacotherapy-II-Ivabradine-an.pdf"
+        },
+        {
+          "bytes": 16483790,
+          "mtime": "2026-07-11T05:24:25Z",
+          "name": "PBM-Guidelines-Module-2-Perioperative.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Left Heart Failure": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Left Heart Failure",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Stewart_Anaesthesia_The-peri-operative-implications-of-sodium-glucose-co.pdf",
+          "pmid": "39506202",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:13:51Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 289686,
+          "mtime": "2026-07-13T05:22:17Z",
+          "name": "2025_Deniau_BJA_Accurate-diagnosis-of-heart-failure-and-improved.pdf"
+        },
+        {
+          "bytes": 142788,
+          "mtime": "2026-07-19T06:21:13Z",
+          "name": "2025_Stewart_Anaesthesia_The-peri-operative-implications-of-sodium-glucose-co.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Long QT Syndrome": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Long QT Syndrome",
+      "manifest": [
+        {
+          "filename": "2018_O-Hare_BJA_Perioperative-management-of-patients-with-congenital-or.pdf",
+          "pmid": "29576105",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2018_Levy_BJAEd_Anaesthesia-for-patients-with-hereditary-arrhythmias-part-2.pdf",
+          "pmid": "33456840",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 1707486,
+          "mtime": "2026-07-13T05:18:29Z",
+          "name": "2018_Levy_BJAEd_Anaesthesia-for-patients-with-hereditary-arrhythmias-part-2.pdf"
+        },
+        {
+          "bytes": 2065695,
+          "mtime": "2026-07-13T05:21:22Z",
+          "name": "2018_O-Hare_BJA_Perioperative-management-of-patients-with-congenital-or.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Mitral Regurgitation": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Mitral Regurgitation",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 1808435,
+          "mtime": "2026-07-13T05:48:03Z",
+          "name": "2017_Sanfilippo_JCVA_Mitral-Regurgitation-Grading-in-the-Operating-Room-A.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:15:07Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 917821,
+          "mtime": "2026-07-13T05:20:19Z",
+          "name": "2023_Dryden_BJAEd_Anaesthesia-for-transcatheter-mitral-valve-repair.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Mitral Stenosis": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Mitral Stenosis",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 96705,
+          "mtime": "2026-07-13T09:36:47Z",
+          "name": "2004_Pan_RAPM_Anesthetic-and-analgesic-management-of-mitral-stenosis.pdf"
+        },
+        {
+          "bytes": 632552,
+          "mtime": "2026-07-12T08:09:10Z",
+          "name": "2017_Duceppe_CanJCardiol_Canadian-Cardiovascular-Society-Guidelines-on-Perioperative.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:15:22Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Permanent Pacemaker": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Permanent Pacemaker",
+      "manifest": [
+        {
+          "filename": "2022_Thomas_Anaesthesia_Guidelines-for-the-peri-operative-management-of-people-with.pdf",
+          "pmid": "35429334",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 4198984,
+          "mtime": "2026-07-13T05:48:58Z",
+          "name": "2018_Cronin_JCVA_Update-on-Cardiovascular-Implantable-Electronic-Devices-for.pdf"
+        },
+        {
+          "bytes": 298981,
+          "mtime": "2026-07-19T06:20:50Z",
+          "name": "2022_Thomas_Anaesthesia_Guidelines-for-the-peri-operative-management-of-people-with.pdf"
+        },
+        {
+          "bytes": 600068,
+          "mtime": "2026-07-13T04:50:36Z",
+          "name": "2024_Guglietta_NZMedJ_Heart-Rhythm-New-Zealand-consensus-statement-on-the.pdf"
+        },
+        {
+          "bytes": 522599,
+          "mtime": "2026-07-13T09:32:31Z",
+          "name": "2025_Ramirez_JCVA_Anesthesia-and-EMI-Ensuring-Safe-CIED-Management-During.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Prosthetic Heart Valves": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": false,
+      "has_summary": false,
+      "item": "Prosthetic Heart Valves",
+      "manifest": [],
+      "pdfs": [
+        {
+          "bytes": 319185,
+          "mtime": "2026-07-13T05:19:40Z",
+          "name": "2022_Bhatia_BJAEd_Anaesthetic-considerations-and-anticoagulation-in-pregnant.pdf"
+        },
+        {
+          "bytes": 3747199,
+          "mtime": "2026-07-13T09:36:53Z",
+          "name": "2026_Batista_ThrombRes_Comparing-perioperative-heparin-bridging-strategies-in.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Pulmonary Hypertension": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": true,
+      "item": "Pulmonary Hypertension",
+      "manifest": [
+        {
+          "filename": "2009_Forrest_AIC_Anaesthesia-and-right-ventricular-failure.pdf",
+          "pmid": "19499856",
+          "source": "library-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "2021_Price_BJA_Perioperative-management-of-patients-with-pulmonary.pdf",
+          "pmid": "33612249",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_McGlothlin_JHeartLungTransplant_ISHLT-consensus-statement-Perioperative-management-of.pdf",
+          "pmid": "36123001",
+          "source": "libkey:template",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Rajagopal_Circulation_Evaluation-and-Management-of-Pulmonary-Hypertension-in.pdf",
+          "pmid": "36924225",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 343148,
+          "mtime": "2026-07-19T06:21:51Z",
+          "name": "2009_Forrest_AIC_Anaesthesia-and-right-ventricular-failure.pdf"
+        },
+        {
+          "bytes": 567542,
+          "mtime": "2026-07-13T05:21:40Z",
+          "name": "2021_Price_BJA_Perioperative-management-of-patients-with-pulmonary.pdf"
+        },
+        {
+          "bytes": 856064,
+          "mtime": "2026-07-13T09:27:47Z",
+          "name": "2022_Diaz-Rodriguez_JCVA_How-We-Would-Treat-Our-Own-Pulmonary-Hypertension-if-We.pdf"
+        },
+        {
+          "bytes": 1527182,
+          "mtime": "2026-07-13T09:27:34Z",
+          "name": "2022_Gelzinis_JCVA_Pulmonary-Hypertension-in-2021-Part-I-Definition.pdf"
+        },
+        {
+          "bytes": 4271042,
+          "mtime": "2026-09-24T07:36:16Z",
+          "name": "2022_McGlothlin_JHeartLungTransplant_ISHLT-consensus-statement-Perioperative-management-of.pdf"
+        },
+        {
+          "bytes": 942147,
+          "mtime": "2026-07-13T09:27:24Z",
+          "name": "2022_Wadia_JCVA_Update-on-Perioperative-Pediatric-Pulmonary-Hypertension.pdf"
+        },
+        {
+          "bytes": 482647,
+          "mtime": "2026-07-13T05:20:55Z",
+          "name": "2023_Kariyawasam_BJAEd_Pulmonary-arterial-hypertension-in-pregnancy.pdf"
+        },
+        {
+          "bytes": 985742,
+          "mtime": "2026-07-19T05:49:45Z",
+          "name": "2023_Rajagopal_Circulation_Evaluation-and-Management-of-Pulmonary-Hypertension-in.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Cardiac/Right Heart Failure": {
+      "category": "Cardiac",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Right Heart Failure",
+      "manifest": [
+        {
+          "filename": "2009_Forrest_AIC_Anaesthesia-and-right-ventricular-failure.pdf",
+          "pmid": "19499856",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Adamopoulos_EurJHeartFail_Right-heart-failure-with-left-ventricular-assist-devices.pdf",
+          "pmid": "38853659",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Lloyd-Donald_Anaesthesia_Measurement-and-interpretation-of-central-venous-pressure-a.pdf",
+          "pmid": "40457939",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 343148,
+          "mtime": "2026-07-19T06:21:51Z",
+          "name": "2009_Forrest_AIC_Anaesthesia-and-right-ventricular-failure.pdf"
+        },
+        {
+          "bytes": 1373130,
+          "mtime": "2026-07-19T05:52:54Z",
+          "name": "2024_Adamopoulos_EurJHeartFail_Right-heart-failure-with-left-ventricular-assist-devices.pdf"
+        },
+        {
+          "bytes": 1130410,
+          "mtime": "2026-07-13T09:35:47Z",
+          "name": "2024_R-ssler_JCA_Anesthetic-management-in-patients-having-catheter-based.pdf"
+        },
+        {
+          "bytes": 1248155,
+          "mtime": "2026-07-13T09:32:50Z",
+          "name": "2025_Ahmed_JCVA_Right-Ventricular-Function-and-Echocardiographic-Pressure.pdf"
+        },
+        {
+          "bytes": 1179064,
+          "mtime": "2026-07-13T09:32:56Z",
+          "name": "2025_Bottussi_JCVA_Identification-Evaluation-and-Management-of-Perioperative.pdf"
+        },
+        {
+          "bytes": 663767,
+          "mtime": "2026-07-19T05:52:42Z",
+          "name": "2025_Lloyd-Donald_Anaesthesia_Measurement-and-interpretation-of-central-venous-pressure-a.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Metabolic & Endocrine/Phaeochromocytoma": {
+      "category": "Metabolic & Endocrine",
+      "domain": "conditions",
+      "has_manifest": false,
+      "has_summary": false,
+      "item": "Phaeochromocytoma",
+      "manifest": [],
+      "pdfs": [
+        {
+          "bytes": 869308,
+          "mtime": "2026-07-08T01:16:25Z",
+          "name": "1-s2.0-S1053077017300733.pdf"
+        },
+        {
+          "bytes": 2208275,
+          "mtime": "2026-07-08T01:16:57Z",
+          "name": "1-s2.0-S2058534925001088.pdf"
+        },
+        {
+          "bytes": 3791386,
+          "mtime": "2026-07-08T01:17:44Z",
+          "name": "dgaa441.pdf"
+        },
+        {
+          "bytes": 905195,
+          "mtime": "2026-07-08T01:20:10Z",
+          "name": "Efficacy of α-Blockers on Hemodynamic Control during Pheochromocytoma Resection_ A Randomized Controlled Trial - PMC.pdf"
+        },
+        {
+          "bytes": 231362,
+          "mtime": "2026-07-08T01:18:58Z",
+          "name": "Pheochromocytoma and Paraganglioma and Choice of Perioperative α-Blockade.pdf"
+        },
+        {
+          "bytes": 115634,
+          "mtime": "2026-07-08T01:18:08Z",
+          "name": "World j  surg - 2020 - Kong - Risk Predictors of Prolonged Hypotension After Open Surgery for Pheochromocytomas and.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Metabolic & Endocrine/Type 2 Diabetes": {
+      "category": "Metabolic & Endocrine",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Type 2 Diabetes",
+      "manifest": [
+        {
+          "filename": "2006_Robertshaw_Anaesthesia_Diabetes-mellitus-anaesthetic-management.pdf",
+          "pmid": "17090240",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Cheisson_ACCPM_Perioperative-management-of-adult-diabetic-patients.pdf",
+          "pmid": "29555547",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_Drayton_BJA_Diabetes-mellitus-and-perioperative-outcomes-a-scoping.pdf",
+          "pmid": "35300865",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Crowley_BJA_Current-practice-in-the-perioperative-management-of.pdf",
+          "pmid": "37061429",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Hocking_AIC_2025-ADS-ANZCA-GESA-NACOS-clinical-practice-recommendations.pdf",
+          "pmid": "40814081",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "ADS-ANZCA-Perioperative-Diabetes-and-Hyperglycaemia-Guidelines-Adults-November-2022-v2-Final.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "ADS-ADEA-ANZCA-NZSSD_DKA_SGLT2i_Alert_Ver-May-2023.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Clinical-Practice-Recommendations-Periprocedural-GLP-1RA-use-Apr-2025.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 51419,
+          "mtime": "2026-09-24T07:36:40Z",
+          "name": "2006_Robertshaw_Anaesthesia_Diabetes-mellitus-anaesthetic-management.pdf"
+        },
+        {
+          "bytes": 818072,
+          "mtime": "2026-09-24T08:15:59Z",
+          "name": "2018_Cheisson_ACCPM_Perioperative-management-of-adult-diabetic-patients.pdf"
+        },
+        {
+          "bytes": 293728,
+          "mtime": "2026-09-24T08:17:36Z",
+          "name": "2022_Drayton_BJA_Diabetes-mellitus-and-perioperative-outcomes-a-scoping.pdf"
+        },
+        {
+          "bytes": 707462,
+          "mtime": "2026-09-24T08:19:53Z",
+          "name": "2023_Crowley_BJA_Current-practice-in-the-perioperative-management-of.pdf"
+        },
+        {
+          "bytes": 568962,
+          "mtime": "2026-09-24T08:20:14Z",
+          "name": "2025_Hocking_AIC_2025-ADS-ANZCA-GESA-NACOS-clinical-practice-recommendations.pdf"
+        },
+        {
+          "bytes": 228937,
+          "mtime": "2026-07-11T05:11:13Z",
+          "name": "ADS-ADEA-ANZCA-NZSSD_DKA_SGLT2i_Alert_Ver-May-2023.pdf"
+        },
+        {
+          "bytes": 2048369,
+          "mtime": "2026-07-11T05:11:13Z",
+          "name": "ADS-ANZCA-Perioperative-Diabetes-and-Hyperglycaemia-Guidelines-Adults-November-2022-v2-Final.pdf"
+        },
+        {
+          "bytes": 376946,
+          "mtime": "2026-07-11T05:11:09Z",
+          "name": "Clinical-Practice-Recommendations-Periprocedural-GLP-1RA-use-Apr-2025.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Obstetric/Pre-Eclampsia And Eclampsia": {
+      "category": "Obstetric",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Pre-Eclampsia And Eclampsia",
+      "manifest": [
+        {
+          "filename": "2017_Hofmeyr_BPRCA_Preeclampsia-in-2017-Obstetric-and-Anaesthesia-Management.pdf",
+          "pmid": "28625300",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_Overton_BPRCA_Preeclampsia-diagnosis-and-management.pdf",
+          "pmid": "35659948",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Shanmugalingam_MedJAust_A-summary-of-the-2023-Society-of-Obstetric-Medicine-of.pdf",
+          "pmid": "38763516",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Dennis_Anesthesiology_Perioperative-Management-of-Patients-with-Preeclampsia-A.pdf",
+          "pmid": "39807917",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 783225,
+          "mtime": "2026-09-24T08:21:24Z",
+          "name": "2017_Hofmeyr_BPRCA_Preeclampsia-in-2017-Obstetric-and-Anaesthesia-Management.pdf"
+        },
+        {
+          "bytes": 440773,
+          "mtime": "2026-09-24T08:22:55Z",
+          "name": "2022_Overton_BPRCA_Preeclampsia-diagnosis-and-management.pdf"
+        },
+        {
+          "bytes": 631929,
+          "mtime": "2026-09-24T08:23:20Z",
+          "name": "2024_Shanmugalingam_MedJAust_A-summary-of-the-2023-Society-of-Obstetric-Medicine-of.pdf"
+        },
+        {
+          "bytes": 811816,
+          "mtime": "2026-09-24T08:24:53Z",
+          "name": "2025_Dennis_Anesthesiology_Perioperative-Management-of-Patients-with-Preeclampsia-A.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Renal/Chronic Kidney Disease": {
+      "category": "Renal",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Chronic Kidney Disease",
+      "manifest": [
+        {
+          "filename": "2004_Palevsky_BPRCA_Perioperative-management-of-patients-with-chronic-kidney.pdf",
+          "pmid": "14760878",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2008_Craig_BJA_Recent-developments-in-the-perioperative-management-of.pdf",
+          "pmid": "18617576",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_Chowdhury_BJAEd_Chronic-kidney-disease-and-anaesthesia.pdf",
+          "pmid": "36097571",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Velioglu_NephrolDialTransplant_Management-of-antithrombotic-therapies-in-kidney.pdf",
+          "pmid": "41661128",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 194107,
+          "mtime": "2026-10-22T22:58:42Z",
+          "name": "2004_Palevsky_BPRCA_Perioperative-management-of-patients-with-chronic-kidney.pdf"
+        },
+        {
+          "bytes": 34856,
+          "mtime": "2026-09-24T08:28:11Z",
+          "name": "2008_Craig_BJA_Recent-developments-in-the-perioperative-management-of.pdf"
+        },
+        {
+          "bytes": 325548,
+          "mtime": "2026-09-24T08:29:23Z",
+          "name": "2022_Chowdhury_BJAEd_Chronic-kidney-disease-and-anaesthesia.pdf"
+        },
+        {
+          "bytes": 1198296,
+          "mtime": "2026-09-24T08:30:37Z",
+          "name": "2026_Velioglu_NephrolDialTransplant_Management-of-antithrombotic-therapies-in-kidney.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Respiratory/Asthma": {
+      "category": "Respiratory",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": true,
+      "item": "Asthma",
+      "manifest": [
+        {
+          "filename": "2009_Woods_BJA_Perioperative-considerations-for-the-patient-with-asthma.pdf",
+          "pmid": "20007991",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2013_Sellers_BJA_Inhaled-and-intravenous-treatment-in-acute-severe-and-life.pdf",
+          "pmid": "23234642",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Bali_BJAEd_Perioperative-management-of-the-child-with-asthma.pdf",
+          "pmid": "36132877",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Lo_CJA_Ambulatory-pediatric-adenotonsillectomy.pdf",
+          "pmid": "39681808",
+          "source": "unpaywall",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Cao_Circulation_Part-10-Adult-and-Pediatric-Special-Circumstances-of.pdf",
+          "pmid": "41122889",
+          "source": "browser",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 117315,
+          "mtime": "2026-10-22T23:08:56Z",
+          "name": "2009_Woods_BJA_Perioperative-considerations-for-the-patient-with-asthma.pdf"
+        },
+        {
+          "bytes": 152780,
+          "mtime": "2026-10-22T23:09:22Z",
+          "name": "2013_Sellers_BJA_Inhaled-and-intravenous-treatment-in-acute-severe-and-life.pdf"
+        },
+        {
+          "bytes": 422388,
+          "mtime": "2026-09-24T08:33:20Z",
+          "name": "2022_Bali_BJAEd_Perioperative-management-of-the-child-with-asthma.pdf"
+        },
+        {
+          "bytes": 8182132,
+          "mtime": "2026-10-22T23:25:00Z",
+          "name": "2025_Cao_Circulation_Part-10-Adult-and-Pediatric-Special-Circumstances-of.pdf"
+        },
+        {
+          "bytes": 1264873,
+          "mtime": "2026-07-22T07:06:11Z",
+          "name": "2025_Lo_CJA_Ambulatory-pediatric-adenotonsillectomy.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Respiratory/Interstitial Lung Disease": {
+      "category": "Respiratory",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Interstitial Lung Disease",
+      "manifest": [
+        {
+          "filename": "2021_McDowell_CJA_Perioperative-risk-factors-in-patients-with-idiopathic.pdf",
+          "pmid": "33029686",
+          "source": "unpaywall",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 457199,
+          "mtime": "2026-07-22T07:07:32Z",
+          "name": "2021_McDowell_CJA_Perioperative-risk-factors-in-patients-with-idiopathic.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Respiratory/Obstructive Sleep Apnoea": {
+      "category": "Respiratory",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Obstructive Sleep Apnoea",
+      "manifest": [
+        {
+          "filename": "2016_Chung_AnesthAnalg_Society-of-Anesthesia-and-Sleep-Medicine-Guidelines-on.pdf",
+          "pmid": "27442772",
+          "source": "unpaywall",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 686818,
+          "mtime": "2026-07-22T07:04:37Z",
+          "name": "2016_Chung_AnesthAnalg_Society-of-Anesthesia-and-Sleep-Medicine-Guidelines-on.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Respiratory/Respiratory Tract Infection": {
+      "category": "Respiratory",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Respiratory Tract Infection",
+      "manifest": [
+        {
+          "filename": "2025_Lo_CJA_Ambulatory-pediatric-adenotonsillectomy.pdf",
+          "pmid": "39681808",
+          "source": "unpaywall",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 1264873,
+          "mtime": "2026-07-22T07:04:50Z",
+          "name": "2025_Lo_CJA_Ambulatory-pediatric-adenotonsillectomy.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Vascular/Aortic Aneurysm and Dissection": {
+      "category": "Vascular",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Aortic Aneurysm and Dissection",
+      "manifest": [
+        {
+          "filename": "2023_Boucher_Anaesthesia_Anaesthesia-for-vascular-emergencies-a-state-of-the-art.pdf",
+          "pmid": "36308289",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 2652037,
+          "mtime": "2026-07-13T09:36:59Z",
+          "name": "2018_Chaikof_JVascSurg_The-Society-for-Vascular-Surgery-practice-guidelines-on-the.pdf"
+        },
+        {
+          "bytes": 667813,
+          "mtime": "2026-07-13T05:43:48Z",
+          "name": "2020_Hossack_EurJVascEndovascSurg_Endovascular-vs-Medical-Management-for-Uncomplicated-Acute.pdf"
+        },
+        {
+          "bytes": 1711622,
+          "mtime": "2026-07-13T09:26:38Z",
+          "name": "2021_Grewal_JCVA_Anesthetic-Considerations-in-Endovascular-Repair-of-the.pdf"
+        },
+        {
+          "bytes": 817337,
+          "mtime": "2026-07-13T09:37:07Z",
+          "name": "2022_McGinigle_JVascSurg_Perioperative-care-in-open-aortic-vascular-surgery-A.pdf"
+        },
+        {
+          "bytes": 1219084,
+          "mtime": "2026-07-13T09:28:33Z",
+          "name": "2022_Miller_JCVA_Spinal-Cord-Protection-for-Thoracoabdominal-Aortic-Surgery.pdf"
+        },
+        {
+          "bytes": 240842,
+          "mtime": "2026-07-19T06:21:05Z",
+          "name": "2023_Boucher_Anaesthesia_Anaesthesia-for-vascular-emergencies-a-state-of-the-art.pdf"
+        },
+        {
+          "bytes": 2748868,
+          "mtime": "2026-07-13T09:31:59Z",
+          "name": "2024_Berger_JCVA_How-Would-I-Treat-My-Own-Thoracoabdominal-Aortic-Aneurysm.pdf"
+        },
+        {
+          "bytes": 1893235,
+          "mtime": "2026-07-13T09:32:08Z",
+          "name": "2024_Sulzer_JCVA_How-We-Would-Treat-Our-Own-Thoracoabdominal-Aortic-Aneurysm.pdf"
+        },
+        {
+          "bytes": 2262399,
+          "mtime": "2026-07-13T09:35:14Z",
+          "name": "2025_Florencio_JCVA_A-Systematic-Review-and-Meta-Analysis-of-Local-Regional.pdf"
+        },
+        {
+          "bytes": 1061121,
+          "mtime": "2026-07-13T09:33:08Z",
+          "name": "2025_Yoshida_JCVA_Pain-Management-in-Open-Abdominal-Aortic-Aneurysm-Repair.pdf"
+        },
+        {
+          "bytes": 897011,
+          "mtime": "2026-07-13T09:35:21Z",
+          "name": "2026_Simpson_JCVA_2025-Update-on-Vascular-Anesthesia.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Vascular/Carotid Artery Stenosis": {
+      "category": "Vascular",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Carotid Artery Stenosis",
+      "manifest": [
+        {
+          "filename": "2023_Boucher_Anaesthesia_Anaesthesia-for-vascular-emergencies-a-state-of-the-art.pdf",
+          "pmid": "36308289",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Ghannam_Stroke_Transcarotid-Arterial-Revascularization-of-Symptomatic.pdf",
+          "pmid": "38299350",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Shu_Stroke_Perioperative-Stroke-Mechanisms-Risk-Stratification-and.pdf",
+          "pmid": "40444359",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 142730,
+          "mtime": "2026-07-13T05:47:35Z",
+          "name": "2012_Augoustides_JCVA_Advances-in-the-management-of-carotid-artery-disease-focus.pdf"
+        },
+        {
+          "bytes": 3657293,
+          "mtime": "2026-07-13T05:50:28Z",
+          "name": "2019_Rasulo_JCVA_Transcranial-Doppler-and-Optic-Nerve-Sonography.pdf"
+        },
+        {
+          "bytes": 1107459,
+          "mtime": "2026-07-13T09:37:03Z",
+          "name": "2022_AbuRahma_JVascSurg_Society-for-Vascular-Surgery-clinical-practice-guidelines.pdf"
+        },
+        {
+          "bytes": 240842,
+          "mtime": "2026-07-19T06:21:05Z",
+          "name": "2023_Boucher_Anaesthesia_Anaesthesia-for-vascular-emergencies-a-state-of-the-art.pdf"
+        },
+        {
+          "bytes": 1656137,
+          "mtime": "2026-07-19T05:50:23Z",
+          "name": "2024_Ghannam_Stroke_Transcarotid-Arterial-Revascularization-of-Symptomatic.pdf"
+        },
+        {
+          "bytes": 367372,
+          "mtime": "2026-07-13T09:31:03Z",
+          "name": "2024_Koleilat_JCVA_Locoregional-Versus-General-Anesthesia-for-Carotid-Artery.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 627008,
+          "mtime": "2026-07-19T05:50:32Z",
+          "name": "2025_Shu_Stroke_Perioperative-Stroke-Mechanisms-Risk-Stratification-and.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Vascular/Cerebrovascular Disease": {
+      "category": "Vascular",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Cerebrovascular Disease",
+      "manifest": [
+        {
+          "filename": "2022_Dinsmore_Anaesthesia_Anaesthesia-for-mechanical-thrombectomy-a-narrative-review.pdf",
+          "pmid": "35001387",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Shu_Stroke_Perioperative-Stroke-Mechanisms-Risk-Stratification-and.pdf",
+          "pmid": "40444359",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 314518,
+          "mtime": "2026-07-13T05:19:20Z",
+          "name": "2021_Lindberg_BJAEd_Perioperative-stroke-after-non-cardiac-non-neurological.pdf"
+        },
+        {
+          "bytes": 101206,
+          "mtime": "2026-07-19T06:20:57Z",
+          "name": "2022_Dinsmore_Anaesthesia_Anaesthesia-for-mechanical-thrombectomy-a-narrative-review.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:12:09Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 610945,
+          "mtime": "2026-07-13T05:17:01Z",
+          "name": "2023_Quintard_ACCPM_Anaesthetic-and-peri-operative-management-for-thrombectomy.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 627008,
+          "mtime": "2026-07-19T05:50:32Z",
+          "name": "2025_Shu_Stroke_Perioperative-Stroke-Mechanisms-Risk-Stratification-and.pdf"
+        }
+      ]
+    },
+    "Medical Research/Medical Conditions/Vascular/Peripheral Vascular Disease": {
+      "category": "Vascular",
+      "domain": "conditions",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Peripheral Vascular Disease",
+      "manifest": [
+        {
+          "filename": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf",
+          "pmid": "36017553",
+          "source": "s2",
+          "status": "filed"
+        },
+        {
+          "filename": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf",
+          "pmid": "39316661",
+          "source": "manual",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 4312542,
+          "mtime": "2026-07-13T05:42:01Z",
+          "name": "2020_Bj-rck_EurJVascEndovascSurg_Editor-s-Choice-European-Society-for-Vascular-Surgery-ESVS.pdf"
+        },
+        {
+          "bytes": 1947121,
+          "mtime": "2026-07-13T05:41:29Z",
+          "name": "2022_Anon_CanJCardiol_Canadian-Cardiovascular-Society-2022-Guidelines-for.pdf"
+        },
+        {
+          "bytes": 7290987,
+          "mtime": "2026-07-22T07:12:31Z",
+          "name": "2022_Halvorsen_EurHeartJ_2022-ESC-Guidelines-on-cardiovascular-assessment-and.pdf"
+        },
+        {
+          "bytes": 429557,
+          "mtime": "2026-07-13T09:30:55Z",
+          "name": "2024_Smeltz_JCVA_2023-Update-on-Vascular-Anesthesia.pdf"
+        },
+        {
+          "bytes": 4554188,
+          "mtime": "2026-07-19T05:50:00Z",
+          "name": "2024_Thompson_Circulation_2024-AHA-ACC-ACS-ASNC-HRS-SCA-SCCT-SCMR-SVM-Guideline-for.pdf"
+        },
+        {
+          "bytes": 429849,
+          "mtime": "2026-07-13T09:32:35Z",
+          "name": "2025_Smeltz_JCVA_2024-Update-on-Vascular-Anesthesia.pdf"
+        }
+      ]
+    },
+    "Medical Research/Surgical Procedures/General/Appendicectomy": {
+      "category": "General",
+      "domain": "procedures",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Appendicectomy",
+      "manifest": [
+        {
+          "filename": "2002_Steinbrook_BPRCA_Anaesthesia-minimally-invasive-surgery-and-pregnancy.pdf",
+          "pmid": "12491548",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2017_Hamill_SurgEndosc_Interventions-to-optimize-recovery-after-laparoscopic.pdf",
+          "pmid": "27752812",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Visoiu_JCA_The-addition-of-clonidine-to-ropivacaine-in-rectus-sheath.pdf",
+          "pmid": "33752119",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Moris_JAMA_Diagnosis-and-Management-of-Acute-Appendicitis-in-Adults-A.pdf",
+          "pmid": "34905026",
+          "source": "manual",
+          "status": "unavailable"
+        },
+        {
+          "filename": "2024_Freys_EJA_Perioperative-pain-management-for-appendicectomy-A.pdf",
+          "pmid": "38214556",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Bloy_EJA_Clinical-effectiveness-of-transversus-abdominis-plane-block.pdf",
+          "pmid": "41777031",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 163865,
+          "mtime": "2026-10-22T22:59:04Z",
+          "name": "2002_Steinbrook_BPRCA_Anaesthesia-minimally-invasive-surgery-and-pregnancy.pdf"
+        },
+        {
+          "bytes": 622095,
+          "mtime": "2026-09-24T08:35:01Z",
+          "name": "2017_Hamill_SurgEndosc_Interventions-to-optimize-recovery-after-laparoscopic.pdf"
+        },
+        {
+          "bytes": 1417468,
+          "mtime": "2026-09-24T08:35:26Z",
+          "name": "2021_Visoiu_JCA_The-addition-of-clonidine-to-ropivacaine-in-rectus-sheath.pdf"
+        },
+        {
+          "bytes": 1649294,
+          "mtime": "2026-09-24T08:38:24Z",
+          "name": "2024_Freys_EJA_Perioperative-pain-management-for-appendicectomy-A.pdf"
+        },
+        {
+          "bytes": 1314582,
+          "mtime": "2026-09-24T08:40:24Z",
+          "name": "2026_Bloy_EJA_Clinical-effectiveness-of-transversus-abdominis-plane-block.pdf"
+        }
+      ]
+    },
+    "Medical Research/Surgical Procedures/General/Biliary Surgery": {
+      "category": "General",
+      "domain": "procedures",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Biliary Surgery",
+      "manifest": [
+        {
+          "filename": "2002_Leonard_BPRCA_Anaesthetic-considerations-for-laparoscopic-cholecystectomy.pdf",
+          "pmid": "12491540",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2017_Longo_JCA_Laparoscopic-cholecystectomy-under-neuraxial-anesthesia.pdf",
+          "pmid": "28802605",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2018_Fuchs-Buder_MinervaAnestesiol_Neuromuscular-block-in-laparoscopic-surgery.pdf",
+          "pmid": "29239154",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Zhang_AIC_Ventilatory-performance-of-AMBU-AuraGain-and-LMA-Supreme-in.pdf",
+          "pmid": "34550812",
+          "source": "libkey:content-location",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Theodosopoulou_EJA_Preoperative-versus-intraoperative-antiemetic-strategies-in.pdf",
+          "pmid": "37466110",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Bourgeois_EJA_Pain-management-after-laparoscopic-cholecystectomy-A.pdf",
+          "pmid": "39129451",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 255870,
+          "mtime": "2026-10-22T22:59:48Z",
+          "name": "2002_Leonard_BPRCA_Anaesthetic-considerations-for-laparoscopic-cholecystectomy.pdf"
+        },
+        {
+          "bytes": 386138,
+          "mtime": "2026-09-24T08:42:34Z",
+          "name": "2017_Longo_JCA_Laparoscopic-cholecystectomy-under-neuraxial-anesthesia.pdf"
+        },
+        {
+          "bytes": 439212,
+          "mtime": "2026-09-24T08:43:07Z",
+          "name": "2018_Fuchs-Buder_MinervaAnestesiol_Neuromuscular-block-in-laparoscopic-surgery.pdf"
+        },
+        {
+          "bytes": 388053,
+          "mtime": "2026-09-24T08:43:47Z",
+          "name": "2021_Zhang_AIC_Ventilatory-performance-of-AMBU-AuraGain-and-LMA-Supreme-in.pdf"
+        },
+        {
+          "bytes": 1193971,
+          "mtime": "2026-09-24T08:44:15Z",
+          "name": "2023_Theodosopoulou_EJA_Preoperative-versus-intraoperative-antiemetic-strategies-in.pdf"
+        },
+        {
+          "bytes": 1732055,
+          "mtime": "2026-09-24T08:44:40Z",
+          "name": "2024_Bourgeois_EJA_Pain-management-after-laparoscopic-cholecystectomy-A.pdf"
+        }
+      ]
+    },
+    "Medical Research/Surgical Procedures/General/Emergency Laparotomy": {
+      "category": "General",
+      "domain": "procedures",
+      "has_manifest": true,
+      "has_summary": true,
+      "item": "Emergency Laparotomy",
+      "manifest": [
+        {
+          "filename": "2019_Hendra_WJS_Decision-Making-in-the-Emergency-Laparotomy-A-Mixed.pdf",
+          "pmid": "30456483",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2019_Poulton_Anaesthesia_Pre-optimisation-of-patients-undergoing-emergency.pdf",
+          "pmid": "30604422",
+          "source": "libkey:template",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2020_Foss_Anaesthesia_Challenges-in-optimising-recovery-after-emergency-laparotomy.pdf",
+          "pmid": "31903571",
+          "source": "libkey:template",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2020_Boyd-Carson_Anaesthesia_A-review-of-surgical-and-peri-operative-factors-to-consider.pdf",
+          "pmid": "31903572",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Tran_AIC_Utility-of-the-National-Emergency-Laparotomy-Audit.pdf",
+          "pmid": "36475889",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Scott_WJS_Consensus-Guidelines-for-Perioperative-Care-for-Emergency.pdf",
+          "pmid": "37277507",
+          "source": "search-time-oa",
+          "status": "downloaded"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 208033,
+          "mtime": "2026-09-24T08:45:02Z",
+          "name": "2019_Hendra_WJS_Decision-Making-in-the-Emergency-Laparotomy-A-Mixed.pdf"
+        },
+        {
+          "bytes": 87031,
+          "mtime": "2026-09-24T08:46:53Z",
+          "name": "2019_Poulton_Anaesthesia_Pre-optimisation-of-patients-undergoing-emergency.pdf"
+        },
+        {
+          "bytes": 1194378,
+          "mtime": "2026-09-24T08:50:42Z",
+          "name": "2020_Boyd-Carson_Anaesthesia_A-review-of-surgical-and-peri-operative-factors-to-consider.pdf"
+        },
+        {
+          "bytes": 294748,
+          "mtime": "2026-09-24T08:48:46Z",
+          "name": "2020_Foss_Anaesthesia_Challenges-in-optimising-recovery-after-emergency-laparotomy.pdf"
+        },
+        {
+          "bytes": 611635,
+          "mtime": "2026-09-24T04:24:12Z",
+          "name": "2023_Scott_WJS_Consensus-Guidelines-for-Perioperative-Care-for-Emergency.pdf"
+        },
+        {
+          "bytes": 575873,
+          "mtime": "2026-09-24T08:51:01Z",
+          "name": "2023_Tran_AIC_Utility-of-the-National-Emergency-Laparotomy-Audit.pdf"
+        }
+      ]
+    },
+    "Medical Research/Surgical Procedures/Head, Neck, ENT & Dental/Thyroidectomy": {
+      "category": "Head, Neck, ENT & Dental",
+      "domain": "procedures",
+      "has_manifest": true,
+      "has_summary": true,
+      "item": "Thyroidectomy",
+      "manifest": [
+        {
+          "filename": "2011_Cook_Anaesthesia_Equal-and-opposite-expert-opinion-Airway-obstruction-caused.pdf",
+          "pmid": "21486272",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2017_Maniakas_HeadNeck_Perioperative-practices-in-thyroid-surgery-An-international.pdf",
+          "pmid": "28493562",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_de_BJA_Risk-of-perioperative-thyroid-storm-in-hyperthyroid.pdf",
+          "pmid": "34389171",
+          "source": "openalex",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_Iliff_Anaesthesia_Management-of-haematoma-after-thyroid-surgery-systematic.pdf",
+          "pmid": "34545943",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Sanabria_HeadNeck_Locoregional-strategies-to-decrease-postoperative-pain-and.pdf",
+          "pmid": "37163465",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Jegarl_Anesthesiology_Superficial-Cervical-Plexus-Block-and-Quality-of-Recovery.pdf",
+          "pmid": "42268604",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Hyman_AnesthAnalg_Expert-Consensus-Statement-on-the-Perioperative-Management.pdf",
+          "pmid": "42268745",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 280771,
+          "mtime": "2026-09-24T08:51:22Z",
+          "name": "2011_Cook_Anaesthesia_Equal-and-opposite-expert-opinion-Airway-obstruction-caused.pdf"
+        },
+        {
+          "bytes": 290702,
+          "mtime": "2026-09-24T08:51:44Z",
+          "name": "2017_Maniakas_HeadNeck_Perioperative-practices-in-thyroid-surgery-An-international.pdf"
+        },
+        {
+          "bytes": 432904,
+          "mtime": "2026-09-24T04:30:03Z",
+          "name": "2021_de_BJA_Risk-of-perioperative-thyroid-storm-in-hyperthyroid.pdf"
+        },
+        {
+          "bytes": 1368609,
+          "mtime": "2026-09-24T08:52:05Z",
+          "name": "2022_Iliff_Anaesthesia_Management-of-haematoma-after-thyroid-surgery-systematic.pdf"
+        },
+        {
+          "bytes": 1371273,
+          "mtime": "2026-09-24T08:52:28Z",
+          "name": "2023_Sanabria_HeadNeck_Locoregional-strategies-to-decrease-postoperative-pain-and.pdf"
+        },
+        {
+          "bytes": 750114,
+          "mtime": "2026-09-24T08:54:10Z",
+          "name": "2026_Hyman_AnesthAnalg_Expert-Consensus-Statement-on-the-Perioperative-Management.pdf"
+        },
+        {
+          "bytes": 965351,
+          "mtime": "2026-09-24T08:53:42Z",
+          "name": "2026_Jegarl_Anesthesiology_Superficial-Cervical-Plexus-Block-and-Quality-of-Recovery.pdf"
+        }
+      ]
+    },
+    "Medical Research/Surgical Procedures/Obstetrics/Caesarean Section (elective and Emergency)": {
+      "category": "Obstetrics",
+      "domain": "procedures",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Caesarean Section (elective and Emergency)",
+      "manifest": [
+        {
+          "filename": "2021_Bollag_AnesthAnalg_Society-for-Obstetric-Anesthesia-and-Perinatology-Consensus.pdf",
+          "pmid": "33177330",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_Reale_BJAEd_Management-of-patients-with-suspected-placenta-accreta.pdf",
+          "pmid": "35035992",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_Patel_Anaesthesia_Inadequate-neuraxial-anaesthesia-in-patients-undergoing.pdf",
+          "pmid": "35064923",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_Watson_BPRCA_Neuraxial-and-general-anaesthesia-for-caesarean-section.pdf",
+          "pmid": "35659960",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2022_O-Carroll_BPRCA_Enhancing-recovery-after-cesarean-delivery-A-narrative.pdf",
+          "pmid": "35659963",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Pirenne_BPRCA_Spinal-anaesthesia-in-obstetrics.pdf",
+          "pmid": "37321759",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Ragbourne_IJOA_Anaesthetic-considerations-for-impacted-fetal-head-at.pdf",
+          "pmid": "39342879",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Lawson_BJA_Gastric-emptying-in-pregnancy-and-its-clinical-implications.pdf",
+          "pmid": "39443186",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2025_Ferrea_JCA_Comparative-efficacy-of-intravenous-treatments-for.pdf",
+          "pmid": "39608094",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Lee_BPRCA_Cesarean-delivery-Clinical-updates.pdf",
+          "pmid": "39764809",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Ollosu_RAPM_Efficacy-and-safety-of-intrathecal-adjuvants-for.pdf",
+          "pmid": "40147822",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Wilson_AmJObstetGynecol_Guidelines-for-antenatal-and-preoperative-care-in-cesarean.pdf",
+          "pmid": "40335350",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Sultan_AmJObstetGynecol_Guidelines-for-postoperative-care-in-cesarean-delivery.pdf",
+          "pmid": "40335351",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Caughey_AmJObstetGynecol_Guidelines-for-intraoperative-care-in-cesarean-delivery.pdf",
+          "pmid": "40335352",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Landau_AmJObstetGynecol_Neuraxial-anesthesia-and-pain-management-for-cesarean.pdf",
+          "pmid": "40888444",
+          "source": "clinicalkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Crowe_Anaesthesia_Pain-management-after-elective-caesarean-section-under.pdf",
+          "pmid": "41693258",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2026_Singh_Anaesthesia_Efficacy-and-safety-of-different-vasopressor-infusions-on.pdf",
+          "pmid": "41854017",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "Joint-RANZCOG-ANZCA-Position-Statement-on-the-provision-of-Obstetric-Anaesthesia-and-Analgesia-Services.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "PBM-Guidelines-Module-5-Obstetrics-and-Maternity.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 560460,
+          "mtime": "2026-09-24T08:54:46Z",
+          "name": "2021_Bollag_AnesthAnalg_Society-for-Obstetric-Anesthesia-and-Perinatology-Consensus.pdf"
+        },
+        {
+          "bytes": 371649,
+          "mtime": "2026-09-24T08:59:37Z",
+          "name": "2022_O-Carroll_BPRCA_Enhancing-recovery-after-cesarean-delivery-A-narrative.pdf"
+        },
+        {
+          "bytes": 419372,
+          "mtime": "2026-09-24T08:56:30Z",
+          "name": "2022_Patel_Anaesthesia_Inadequate-neuraxial-anaesthesia-in-patients-undergoing.pdf"
+        },
+        {
+          "bytes": 627218,
+          "mtime": "2026-09-24T08:56:08Z",
+          "name": "2022_Reale_BJAEd_Management-of-patients-with-suspected-placenta-accreta.pdf"
+        },
+        {
+          "bytes": 1984951,
+          "mtime": "2026-09-24T08:58:03Z",
+          "name": "2022_Watson_BPRCA_Neuraxial-and-general-anaesthesia-for-caesarean-section.pdf"
+        },
+        {
+          "bytes": 312096,
+          "mtime": "2026-09-24T09:01:02Z",
+          "name": "2023_Pirenne_BPRCA_Spinal-anaesthesia-in-obstetrics.pdf"
+        },
+        {
+          "bytes": 596553,
+          "mtime": "2026-09-24T09:04:33Z",
+          "name": "2024_Lee_BPRCA_Cesarean-delivery-Clinical-updates.pdf"
+        },
+        {
+          "bytes": 954159,
+          "mtime": "2026-09-24T09:03:23Z",
+          "name": "2025_Ferrea_JCA_Comparative-efficacy-of-intravenous-treatments-for.pdf"
+        },
+        {
+          "bytes": 934173,
+          "mtime": "2026-10-22T23:00:03Z",
+          "name": "2025_Lawson_BJA_Gastric-emptying-in-pregnancy-and-its-clinical-implications.pdf"
+        },
+        {
+          "bytes": 483741,
+          "mtime": "2026-09-24T09:01:27Z",
+          "name": "2025_Ragbourne_IJOA_Anaesthetic-considerations-for-impacted-fetal-head-at.pdf"
+        },
+        {
+          "bytes": 5639584,
+          "mtime": "2026-09-24T09:08:29Z",
+          "name": "2026_Caughey_AmJObstetGynecol_Guidelines-for-intraoperative-care-in-cesarean-delivery.pdf"
+        },
+        {
+          "bytes": 432850,
+          "mtime": "2026-09-24T09:09:55Z",
+          "name": "2026_Crowe_Anaesthesia_Pain-management-after-elective-caesarean-section-under.pdf"
+        },
+        {
+          "bytes": 2870534,
+          "mtime": "2026-09-24T09:09:35Z",
+          "name": "2026_Landau_AmJObstetGynecol_Neuraxial-anesthesia-and-pain-management-for-cesarean.pdf"
+        },
+        {
+          "bytes": 6338394,
+          "mtime": "2026-09-24T09:04:56Z",
+          "name": "2026_Ollosu_RAPM_Efficacy-and-safety-of-intrathecal-adjuvants-for.pdf"
+        },
+        {
+          "bytes": 1966710,
+          "mtime": "2026-09-24T09:10:21Z",
+          "name": "2026_Singh_Anaesthesia_Efficacy-and-safety-of-different-vasopressor-infusions-on.pdf"
+        },
+        {
+          "bytes": 3925866,
+          "mtime": "2026-09-24T09:07:27Z",
+          "name": "2026_Sultan_AmJObstetGynecol_Guidelines-for-postoperative-care-in-cesarean-delivery.pdf"
+        },
+        {
+          "bytes": 3925866,
+          "mtime": "2026-09-24T09:06:18Z",
+          "name": "2026_Wilson_AmJObstetGynecol_Guidelines-for-antenatal-and-preoperative-care-in-cesarean.pdf"
+        },
+        {
+          "bytes": 239780,
+          "mtime": "2026-07-11T05:11:10Z",
+          "name": "Joint-RANZCOG-ANZCA-Position-Statement-on-the-provision-of-Obstetric-Anaesthesia-and-Analgesia-Services.pdf"
+        },
+        {
+          "bytes": 1204407,
+          "mtime": "2026-07-11T05:24:27Z",
+          "name": "PBM-Guidelines-Module-5-Obstetrics-and-Maternity.pdf"
+        }
+      ]
+    },
+    "Medical Research/Surgical Procedures/Orthopaedics/Hip Fracture Surgery": {
+      "category": "Orthopaedics",
+      "domain": "procedures",
+      "has_manifest": true,
+      "has_summary": false,
+      "item": "Hip Fracture Surgery",
+      "manifest": [
+        {
+          "filename": "2011_Sciard_MinervaAnestesiol_Perioperative-management-of-proximal-hip-fractures-in-the.pdf",
+          "pmid": "21283071",
+          "source": "manual",
+          "status": "filed"
+        },
+        {
+          "filename": "2014_Stoneham_Anaesthesia_Emergency-surgery-the-big-three-abdominal-aortic-aneurysm.pdf",
+          "pmid": "24303863",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2014_Boddaert_Anesthesiology_Perioperative-management-of-elderly-patients-with-hip.pdf",
+          "pmid": "25299743",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2015_Membership_Anaesthesia_Safety-guideline-reducing-the-risk-from-cemented.pdf",
+          "pmid": "25866041",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2019_Soffin_AnesthAnalg_Evidence-Review-Conducted-for-the-Agency-for-Healthcare.pdf",
+          "pmid": "31094775",
+          "source": "libkey:viewer",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Griffiths_Anaesthesia_Guideline-for-the-management-of-hip-fractures-2020.pdf",
+          "pmid": "33289066",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2021_Lin_RAPM_Pericapsular-nerve-group-PENG-block-provides-improved-short.pdf",
+          "pmid": "33637625",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2023_Lewis_Cochrane_Interventions-for-reducing-red-blood-cell-transfusion-in.pdf",
+          "pmid": "37294864",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Vail_Anesthesiology_Long-term-Outcomes-with-Spinal-versus-General-Anesthesia.pdf",
+          "pmid": "37831596",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2024_Mitchell_Anaesthesia_Principles-for-management-of-hip-fracture-for-older-adults.pdf",
+          "pmid": "38319797",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Cassinello_RevEspAnestesiolReanim_Perioperative-management-of-the-patients-with-hip-fracture.pdf",
+          "pmid": "39638241",
+          "source": "manual",
+          "status": "unavailable"
+        },
+        {
+          "filename": "2025_Tanios_AIC_The-effect-of-type-of-anaesthetic-on-delirium-after-surgery.pdf",
+          "pmid": "39757848",
+          "source": "libkey:full-text-file",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Geng_JCA_Preoperative-low-dose-dexmedetomidine-reduces-postoperative.pdf",
+          "pmid": "40513143",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "2025_Edwards_BJA_Perioperative-Quality-Initiative-consensus-statement-on.pdf",
+          "pmid": "40640043",
+          "source": "browser",
+          "status": "filed"
+        },
+        {
+          "filename": "2026_Huang_AnesthAnalg_Effect-of-Goal-Directed-Intraoperative-Blood-Pressure.pdf",
+          "pmid": "41405684",
+          "source": "libkey:page-link",
+          "status": "downloaded"
+        },
+        {
+          "filename": "PBM-Guidelines-Module-2-Perioperative.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        },
+        {
+          "filename": "Delirium-Clinical-Care-Standard-2021.pdf",
+          "pmid": "",
+          "source": "anzca-copy",
+          "status": "filed"
+        }
+      ],
+      "pdfs": [
+        {
+          "bytes": 149941,
+          "mtime": "2026-10-22T23:24:40Z",
+          "name": "2011_Sciard_MinervaAnestesiol_Perioperative-management-of-proximal-hip-fractures-in-the.pdf"
+        },
+        {
+          "bytes": 479069,
+          "mtime": "2026-09-24T09:12:21Z",
+          "name": "2014_Boddaert_Anesthesiology_Perioperative-management-of-elderly-patients-with-hip.pdf"
+        },
+        {
+          "bytes": 136816,
+          "mtime": "2026-09-24T09:10:43Z",
+          "name": "2014_Stoneham_Anaesthesia_Emergency-surgery-the-big-three-abdominal-aortic-aneurysm.pdf"
+        },
+        {
+          "bytes": 64191,
+          "mtime": "2026-09-24T07:23:33Z",
+          "name": "2015_Membership_Anaesthesia_Safety-guideline-reducing-the-risk-from-cemented.pdf"
+        },
+        {
+          "bytes": 132352,
+          "mtime": "2026-09-24T09:12:52Z",
+          "name": "2019_Soffin_AnesthAnalg_Evidence-Review-Conducted-for-the-Agency-for-Healthcare.pdf"
+        },
+        {
+          "bytes": 131266,
+          "mtime": "2026-09-24T09:13:14Z",
+          "name": "2021_Griffiths_Anaesthesia_Guideline-for-the-management-of-hip-fractures-2020.pdf"
+        },
+        {
+          "bytes": 502359,
+          "mtime": "2026-09-24T09:13:36Z",
+          "name": "2021_Lin_RAPM_Pericapsular-nerve-group-PENG-block-provides-improved-short.pdf"
+        },
+        {
+          "bytes": 1034185,
+          "mtime": "2026-09-24T09:13:57Z",
+          "name": "2023_Lewis_Cochrane_Interventions-for-reducing-red-blood-cell-transfusion-in.pdf"
+        },
+        {
+          "bytes": 200696,
+          "mtime": "2026-09-24T09:15:54Z",
+          "name": "2024_Mitchell_Anaesthesia_Principles-for-management-of-hip-fracture-for-older-adults.pdf"
+        },
+        {
+          "bytes": 730268,
+          "mtime": "2026-09-24T09:15:31Z",
+          "name": "2024_Vail_Anesthesiology_Long-term-Outcomes-with-Spinal-versus-General-Anesthesia.pdf"
+        },
+        {
+          "bytes": 1450313,
+          "mtime": "2026-10-22T23:03:33Z",
+          "name": "2025_Edwards_BJA_Perioperative-Quality-Initiative-consensus-statement-on.pdf"
+        },
+        {
+          "bytes": 1439463,
+          "mtime": "2026-09-24T09:17:59Z",
+          "name": "2025_Geng_JCA_Preoperative-low-dose-dexmedetomidine-reduces-postoperative.pdf"
+        },
+        {
+          "bytes": 452155,
+          "mtime": "2026-09-24T09:17:34Z",
+          "name": "2025_Tanios_AIC_The-effect-of-type-of-anaesthetic-on-delirium-after-surgery.pdf"
+        },
+        {
+          "bytes": 2497977,
+          "mtime": "2026-09-24T09:22:06Z",
+          "name": "2026_Huang_AnesthAnalg_Effect-of-Goal-Directed-Intraoperative-Blood-Pressure.pdf"
+        },
+        {
+          "bytes": 1417958,
+          "mtime": "2026-07-11T05:24:20Z",
+          "name": "Delirium-Clinical-Care-Standard-2021.pdf"
+        },
+        {
+          "bytes": 16483790,
+          "mtime": "2026-07-11T05:24:25Z",
+          "name": "PBM-Guidelines-Module-2-Perioperative.pdf"
+        }
+      ]
+    }
+  },
+  "root": "Medical Research",
+  "schema": 1,
+  "taken_at": "2026-10-22T23:35:21Z",
+  "totals": {
+    "folders": 47,
+    "pdfs": 316,
+    "with_manifest": 43,
+    "with_pdfs": 47,
+    "with_summary": 5
+  }
+}

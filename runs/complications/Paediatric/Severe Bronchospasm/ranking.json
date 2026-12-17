@@ -1,0 +1,296 @@
+{
+ "run_id": "20260924T052740Z-complications-paediatric-severe-bronchospasm",
+ "tier_a_note": "Searched as 'bronchospasm' (adult and paediatric) with the perioperative filter kept because bronchospasm is setting-ambiguous, and crisis anchors 'bronchospasm' / 'intraoperative bronchospasm'. MeSH resolved to Bronchial Spasm (D001986), the correct heading. The workbook holds only the paediatric row 'Severe Bronchospasm' (no adult bronchospasm item), so this run covers both and is filed there. The default window held no whole-complication review — its Tier A yield is paediatric perioperative respiratory adverse-event epidemiology, ventilation trials and anaphylaxis — so the ladder was applied once (--widen-years 25 --append; 106 Tier A hits, all fetched), which added the two genuine overviews (Woods 2009 BJA; Dewachter 2011 Anesthesiology case scenario) and the Lauer 2012 near-overview. Sugammadex-desflurane bronchospasm reports (Eskander 2017, Baronos 2019, Cortese 2020) and the Ponsoye 2019 metered-dose-inhaler comparison are letters and appear only in the log. Older Tier A trials on prevention (Silvanus 2004 Anesthesiology corticosteroid + salbutamol; Groeben 2002 thoracic epidural) sit outside the focused window.",
+ "journals_nominated": [
+  {
+   "nlm": "Paediatr Anaesth",
+   "why": "Paediatric anaesthesia journal: the asthma/bronchospasm reviews, salbutamol delivery bench studies and respiratory adverse-event cohorts."
+  },
+  {
+   "nlm": "Chest",
+   "why": "Respiratory journal for acute severe asthma and bronchodilator pharmacology in ventilated patients."
+  },
+  {
+   "nlm": "Resuscitation",
+   "why": "Resuscitation-science journal for hypoxic cardiac arrest from airway obstruction."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'bronchospasm' -> Bronchial Spasm (D001986): exact.",
+  "term_substitutions": [
+   "Workbook item 'Severe Bronchospasm' (Paediatric) searched as 'bronchospasm' without an age restriction; the user's request was 'Bronchospasm Adult', which has no workbook row."
+  ],
+  "society_guidance": [
+   "Association of Anaesthetists Quick Reference Handbook — bronchospasm card; society document, consult directly.",
+   "Australian Asthma Handbook (National Asthma Council Australia) and BTS/SIGN asthma guideline — acute severe asthma management outside PubMed's guideline strand; consult directly.",
+   "[ANZAAG/ANZCA anaphylaxis guideline and cards, 2022] and [ANZCA PG69(BP), 2025] (Tier C, ranked)."
+  ],
+  "see_also": "Complications: anaphylaxis (the key differential); laryngospasm; perioperative cardiac arrest in children; difficult ventilation. Conditions: asthma; chronic obstructive pulmonary disease; upper respiratory tract infection in children. Procedures: adenotonsillectomy.",
+  "tierc_refreshed": "2026-09-24: Association of Anaesthetists collection added to Tier C; entries appended without re-ranking PubMed articles."
+ },
+ "entries": [
+  {
+   "pmid": "20007991",
+   "class": "overview",
+   "note": "Woods 2009 BJA review (widened pass): perioperative considerations for the patient with asthma and bronchospasm — risk assessment, pre-optimisation, choice of technique, recognition of intraoperative bronchospasm, its differential and stepwise treatment. The whole-complication overview; open access. Read first."
+  },
+  {
+   "pmid": "21460703",
+   "class": "overview",
+   "note": "Dewachter 2011 Anesthesiology 'Case scenario: bronchospasm during anesthetic induction' (widened pass): the teaching review — differential diagnosis (anaphylaxis, asthma, airway irritation, mechanical causes), immediate management and follow-up; open access."
+  },
+  {
+   "pmid": "34890494",
+   "class": "overview",
+   "note": "Regli 2022 Paediatr Anaesth review: anaesthetic considerations in children with asthma — pre-operative assessment, prevention and treatment of perioperative bronchospasm (near-overview: the asthmatic child rather than the crisis itself).",
+   "near": true
+  },
+  {
+   "pmid": "34862993",
+   "class": "overview",
+   "note": "Anderson 2022 Paediatr Anaesth review: aerosolised drug delivery in awake and anaesthetised children to treat bronchospasm — how to deliver salbutamol through tracheal tubes and supraglottic devices (near-overview: treatment delivery).",
+   "near": true
+  },
+  {
+   "pmid": "23242751",
+   "class": "overview",
+   "note": "Lauer 2012 BJA review (widened pass): anaesthetic management of the child with co-existing pulmonary disease, asthma and bronchopulmonary dysplasia (near-overview); open access.",
+   "near": true
+  },
+  {
+   "pmid": "32157356",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "ESA/ESICM (Europe)",
+   "note": "ESA/ESICM 2020 joint guideline on non-invasive respiratory support in the hypoxaemic perioperative patient — the post-bronchospasm hypoxaemic patient; open-access Intensive Care Med copy (twin in Eur J Anaesthesiol).",
+   "twin_pmid": "32132408"
+  },
+  {
+   "pmid": "39293147",
+   "class": "guideline",
+   "scope": "general",
+   "region": "eu",
+   "issuing_body": "French consensus (Bonnet et al.)",
+   "note": "Bonnet 2024 J Clin Anesth Delphi consensus: indicators of anaesthesia-related severe morbidity, including severe bronchospasm; open access."
+  },
+  {
+   "pmid": "32997848",
+   "class": "focused",
+   "group": "Acute treatment and bronchodilator delivery",
+   "note": "Anderson 2020 Paediatr Anaesth bench study: techniques for administering inhaled salbutamol to spontaneously breathing children via tracheal tubes, supraglottic airways and tracheostomies — most methods deliver little drug."
+  },
+  {
+   "pmid": "41205752",
+   "class": "focused",
+   "group": "Acute treatment and bronchodilator delivery",
+   "note": "Anderson 2026 Anaesth Crit Care Pain Med simulation study: inhaled nebulised adrenaline delivery in children and adults for bronchospasm, croup and airway oedema; open access."
+  },
+  {
+   "pmid": "28974069",
+   "class": "focused",
+   "group": "Prevention: premedication, airway device and technique",
+   "note": "Ramgolam 2017 BJA RCT (Perth): salbutamol premedication does not reduce perioperative respiratory adverse events in school-aged children; open access."
+  },
+  {
+   "pmid": "36727868",
+   "class": "focused",
+   "group": "Prevention: premedication, airway device and technique",
+   "note": "Kim 2023 Anesth Analg RCT: transdermal tulobuterol versus placebo and respiratory adverse events in paediatric tonsillectomy."
+  },
+  {
+   "pmid": "28108038",
+   "class": "focused",
+   "group": "Prevention: premedication, airway device and technique",
+   "note": "Drake-Brockman 2017 Lancet RCT (Perth): tracheal tubes versus laryngeal mask airways and perioperative respiratory adverse events in infants; open access."
+  },
+  {
+   "pmid": "30059398",
+   "class": "focused",
+   "group": "Prevention: premedication, airway device and technique",
+   "note": "de Carvalho 2018 Anesth Analg meta-analysis: laryngeal mask airway versus other devices in children with upper respiratory tract infection — fewer respiratory complications including bronchospasm."
+  },
+  {
+   "pmid": "41216993",
+   "class": "focused",
+   "group": "Prevention: premedication, airway device and technique",
+   "note": "Weba 2026 Paediatr Anaesth meta-analysis: topical lidocaine during airway manipulation in paediatric anaesthesia; open access."
+  },
+  {
+   "pmid": "42725682",
+   "class": "focused",
+   "group": "Prevention: premedication, airway device and technique",
+   "note": "Dikici 2026 Paediatr Anaesth RCT: thermal softening of tracheal tubes and perioperative respiratory adverse events in adenotonsillectomy; open access."
+  },
+  {
+   "pmid": "35226725",
+   "class": "focused",
+   "group": "Prevention: premedication, airway device and technique",
+   "note": "Yan 2022 Anesthesiology double-blind RCT: prophylactic inhaled penehyclidine (anticholinergic) to prevent postoperative pulmonary complications in high-risk patients; open access."
+  },
+  {
+   "pmid": "39358184",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Stepanovic 2024 BJA focussed narrative review: pre-operative preparation of children with upper respiratory tract infection including COVID-19; open access."
+  },
+  {
+   "pmid": "37659165",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Saynhalath 2023 J Clin Anesth: pre-operative respiratory symptoms and perioperative respiratory adverse events in children with positive viral testing."
+  },
+  {
+   "pmid": "32251574",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Zhang 2020 Minerva Anestesiol: anaesthesia timing after upper respiratory infection in children for cardiac catheterisation."
+  },
+  {
+   "pmid": "41713686",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Evans 2026 Anaesth Crit Care Pain Med: performance of published risk scores for perioperative respiratory adverse events in a large paediatric cohort; open access."
+  },
+  {
+   "pmid": "39107163",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Luedeke 2025 BJA: SPORC-C score for post-operative respiratory complications in infants and children; open access."
+  },
+  {
+   "pmid": "41719519",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "von Ungern-Sternberg 2026 Anesth Analg: obesity, respiratory symptoms and posture and perioperative respiratory adverse events and lung function in children."
+  },
+  {
+   "pmid": "40760863",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Elliott 2025 Paediatr Anaesth matched cohort: intraoperative bronchospasm and later asthma diagnosis in children; open access."
+  },
+  {
+   "pmid": "33484030",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Graber 2021 Paediatr Anaesth: perioperative respiratory adverse events and difficult intubation in children with trisomy 21."
+  },
+  {
+   "pmid": "40095416",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Shenoy 2025 Paediatr Anaesth PRAE-OPCD study: predictors of respiratory adverse events in cleft surgery; open access."
+  },
+  {
+   "pmid": "29750690",
+   "class": "focused",
+   "group": "Upper respiratory tract infection and risk prediction in children",
+   "note": "Tariq 2018 Anesth Analg: perioperative respiratory adverse events by ethnicity in children under general anaesthesia."
+  },
+  {
+   "pmid": "33104443",
+   "class": "focused",
+   "group": "Epidemiology and registries",
+   "note": "Endlich 2020 Anaesth Intensive Care: six-month audit of airway incidents, including bronchospasm, across twelve ANZ tertiary hospitals; open access."
+  },
+  {
+   "pmid": "30536369",
+   "class": "focused",
+   "group": "Epidemiology and registries",
+   "note": "Engelhardt 2019 Anaesthesia: severe critical events in UK paediatric anaesthesia — APRICOT secondary analysis."
+  },
+  {
+   "pmid": "30640246",
+   "class": "focused",
+   "group": "Epidemiology and registries",
+   "note": "Virag 2019 Eur J Anaesthesiol: severe respiratory critical events in paediatric ENT surgery across Europe; open access."
+  },
+  {
+   "pmid": "38205586",
+   "class": "focused",
+   "group": "Bronchospasm as a sign of anaphylaxis",
+   "note": "Cook 2024 Anaesthesia NAP7: perioperative cardiac arrest from suspected anaphylaxis — bronchospasm as presenting feature; open access."
+  },
+  {
+   "pmid": "29935567",
+   "class": "focused",
+   "group": "Bronchospasm as a sign of anaphylaxis",
+   "note": "Harper 2018 BJA NAP6: epidemiology and clinical features of perioperative anaphylaxis, including bronchospasm-predominant presentations; open access."
+  },
+  {
+   "pmid": "40244358",
+   "class": "focused",
+   "group": "Bronchospasm as a sign of anaphylaxis",
+   "note": "Ma 2025 Can J Anaesth CPD module: perioperative anaphylaxis — pathophysiology, diagnosis and management, including the bronchospasm differential."
+  },
+  {
+   "pmid": "30916022",
+   "class": "focused",
+   "group": "Bronchospasm as a sign of anaphylaxis",
+   "note": "Ebo 2019 BJA narrative review: molecular mechanisms and pathophysiology of perioperative hypersensitivity; open access."
+  },
+  {
+   "pmid": "41334859",
+   "class": "focused",
+   "group": "Ventilation strategy and postoperative pulmonary complications",
+   "note": "DESIGNATION 2026 JAMA RCT: driving-pressure-guided high PEEP versus low PEEP and postoperative pulmonary complications; open access."
+  },
+  {
+   "pmid": "32870298",
+   "class": "focused",
+   "group": "Ventilation strategy and postoperative pulmonary complications",
+   "note": "Karalapillai 2020 JAMA RCT (Melbourne): low versus conventional tidal volume and postoperative pulmonary complications in major surgery; open access."
+  },
+  {
+   "pmid": "31157366",
+   "class": "focused",
+   "group": "Ventilation strategy and postoperative pulmonary complications",
+   "note": "PROBESE 2019 JAMA RCT: high PEEP with recruitment versus low PEEP in obese patients; open access."
+  },
+  {
+   "pmid": "32711826",
+   "class": "focused",
+   "group": "Ventilation strategy and postoperative pulmonary complications",
+   "note": "Chandler 2020 Best Pract Res Clin Anaesthesiol review: perioperative strategies to reduce postoperative pulmonary complications."
+  },
+  {
+   "pmid": "38011027",
+   "class": "focused",
+   "group": "Ventilation strategy and postoperative pulmonary complications",
+   "note": "Elefterion 2024 Anesthesiology cohort: intraoperative mechanical power and postoperative pulmonary complications; open access."
+  },
+  {
+   "pmid": "37148836",
+   "class": "focused",
+   "group": "Ventilation strategy and postoperative pulmonary complications",
+   "note": "Schmidt 2023 J Clin Anesth cohort: postoperative oxygenation and respiratory complications after sugammadex versus neostigmine."
+  },
+  {
+   "pmid": "30852326",
+   "class": "focused",
+   "group": "Other",
+   "note": "Echeverria-Villalobos 2019 J Clin Anesth review: perioperative care of cannabis users — airway hyper-reactivity and bronchospasm risk; open access."
+  },
+  {
+   "cid": "anaphylaxis-card-5-differential-diagnosis-2022",
+   "class": "anzca",
+   "note": "ANZAAG/ANZCA 2022 anaphylaxis crisis card 5 — differential diagnosis: bronchospasm without hypotension or rash versus anaphylaxis."
+  },
+  {
+   "cid": "anaphylaxis-guideline-2022",
+   "class": "anzca",
+   "note": "ANZAAG/ANZCA 2022 perioperative anaphylaxis management guideline — bronchospasm-predominant anaphylaxis and its immediate management."
+  },
+  {
+   "cid": "pg69bp-perioperative-hypersensitivity-reactions-bp-2025",
+   "class": "anzca",
+   "note": "ANZCA PG69(BP) 2025 background paper on perioperative hypersensitivity reactions — investigation after a bronchospasm event of suspected allergic cause."
+  },
+  {
+   "cid": "quick-reference-handbook-2023-association-of-anaesthetists",
+   "class": "anzca",
+   "note": "Association of Anaesthetists Quick Reference Handbook 2023, card 3-4 Bronchospasm v.3 (p.17) — the crisis card: 100% oxygen, deepen volatile, salbutamol via circuit/IV, consider anaphylaxis (3-1) if hypotension or rash, magnesium and ketamine as second line, and the warning that absent wheeze may mean severe bronchospasm with no air movement."
+  }
+ ]
+}

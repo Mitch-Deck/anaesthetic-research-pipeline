@@ -1,0 +1,250 @@
+{
+ "run_id": "20260923T061403Z-conditions-obstetric-pre-eclampsia-and-eclampsia",
+ "tier_a_note": "Default 10-year window held four genuine whole-condition overviews (Dennis 2025 Anesthesiology; Hofmeyr 2017 and Overton 2022 Best Pract Res Clin Anaesthesiol; Siddiqui 2019 Int J Obstet Anesth) plus a labelled near-overview (Kovacheva 2024), so the ladder was not widened.",
+ "journals_nominated": [
+  {
+   "nlm": "Am J Obstet Gynecol",
+   "why": "Leading obstetrics journal: pre-eclampsia pathophysiology (blood-brain barrier, cardiac dysfunction) and the obstetric trial evidence behind delivery timing."
+  },
+  {
+   "nlm": "BJOG",
+   "why": "RCOG journal: UK/European obstetric outcome data (severe maternal morbidity surveillance) and NICE-aligned management studies."
+  },
+  {
+   "nlm": "Obstet Gynecol",
+   "why": "ACOG journal carrying Practice Bulletin 222 (gestational hypertension and pre-eclampsia) and the US obstetric management evidence."
+  }
+ ],
+ "notes": {
+  "mesh_check": "'Pre-Eclampsia' resolved to Pre-Eclampsia (D011225), the parent descriptor that includes eclampsia and HELLP syndrome as children — correct. All strands fully captured (Tier A 37, Tier B 1, nominated 3, guideline 1) under --max 200; the guideline strand's single hit (SFAR 2013 haemodynamic optimisation) is off-topic, so recall of society guidelines depends on the five explicit seeds, all found.",
+  "term_substitutions": [
+   "'Pre-Eclampsia And Eclampsia' (workbook item) -> 'Pre-Eclampsia' as the search term, so the MeSH resolver anchors on the single parent descriptor (eclampsia is a child term and is exploded); 'Eclampsia' passed as an alias.",
+   "Seeds: the workbook's Pre-Eclampsia row is a conditions entry, but config/seeds.csv holds the hypertensive-disorders guidelines under the complications topic, so --seeds was given the five PMIDs explicitly (ISSHP 35066406, SOMANZ 38763516, ACOG 32443079, CNGOF/SFAR 34602381, SOAP 33861047)."
+  ],
+  "society_guidance": [
+   "SOMANZ 2023 hypertension in pregnancy guideline — full document is a society publication (the Med J Aust summary is ranked); consult directly for the ANZ regimens.",
+   "Queensland Clinical Guideline 'Hypertension and pregnancy' (Queensland Health) and the RANZCOG statements on hypertensive disorders — Australian state and college guidance; consult directly.",
+   "NICE NG133 (2019) hypertension in pregnancy: diagnosis and management (UK) — not in this run; consult directly.",
+   "MBRRACE-UK 'Saving Lives, Improving Mothers' Care' reports — the confidential-enquiry lessons on hypertensive maternal deaths (stroke, pulmonary oedema, fluid restriction).",
+   "Association of Anaesthetists / OAA Quick Reference Handbook — the severe pre-eclampsia and eclampsia crisis cards — society document, consult directly."
+  ],
+  "see_also": "Conditions: HELLP Syndrome; Peripartum Cardiomyopathy (the Turnbull 2021 Minerva review returned here belongs there); Hypertension. Complications: Hypertensive Disorders of Pregnancy (the Complications sheet row that lists Pre-eclampsia as an alias — the crisis-side umbrella serving eclampsia and HELLP); maternal collapse; postpartum haemorrhage. Procedures: caesarean section (elective and emergency); epidural analgesia for labour."
+ },
+ "entries": [
+  {
+   "pmid": "39807917",
+   "class": "overview",
+   "note": "Dennis 2025 Anesthesiology comprehensive review (Melbourne): the anaesthetist's perioperative role in pre-eclampsia — assessment of end-organ involvement, blood pressure and magnesium management, neuraxial versus general anaesthesia, fluids, post-partum surveillance. Read first."
+  },
+  {
+   "pmid": "28625300",
+   "class": "overview",
+   "note": "Hofmeyr & Dyer 2017 Best Pract Res Clin Anaesthesiol 'Preeclampsia in 2017': obstetric and anaesthetic management including point-of-care ultrasound assessment of severity to guide anaesthetic choice."
+  },
+  {
+   "pmid": "35659948",
+   "class": "overview",
+   "note": "Overton 2022 Best Pract Res Clin Anaesthesiol: diagnosis and management of pre-eclampsia — maternal risks (haemorrhage, pulmonary oedema, AKI, HELLP, eclampsia), antihypertensives, magnesium and delivery planning."
+  },
+  {
+   "pmid": "31208869",
+   "class": "overview",
+   "note": "Siddiqui 2019 Int J Obstet Anesth: pre-eclampsia through the eyes of the obstetrician and anesthesiologist — intrapartum blood pressure and seizure prophylaxis, anaesthetic considerations and post-partum awareness."
+  },
+  {
+   "pmid": "39764814",
+   "class": "overview",
+   "note": "Kovacheva 2024 Best Pract Res Clin Anaesthesiol: enhanced detection and treatment for morbidity reduction — early anaesthetic evaluation in labour, risk prediction and severity mitigation (near-overview: detection-focused); open access.",
+   "near": true
+  },
+  {
+   "pmid": "38763516",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "anz",
+   "issuing_body": "SOMANZ (Australia and New Zealand)",
+   "note": "SOMANZ 2023 hypertension in pregnancy guideline summary (Med J Aust 2024), NHMRC-approved — the Australasian standard; supersedes SOMANZ 2014; full guideline is a society document; open access."
+  },
+  {
+   "pmid": "35066406",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "intl",
+   "issuing_body": "ISSHP (international)",
+   "note": "ISSHP 2021 classification, diagnosis and management recommendations for international practice — supersedes the 2018 statement; open access."
+  },
+  {
+   "pmid": "34602381",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "eu",
+   "issuing_body": "CNGOF/SFAR (France)",
+   "note": "CNGOF/SFAR 2021 guidelines for the management of women with severe pre-eclampsia — the guideline with the strongest peri-delivery anaesthetic and critical-care content (GRADE); Anaesth Crit Care Pain Med."
+  },
+  {
+   "pmid": "32443079",
+   "class": "guideline",
+   "scope": "topic",
+   "region": "us",
+   "issuing_body": "ACOG (USA)",
+   "note": "ACOG Practice Bulletin 222 (2020): gestational hypertension and pre-eclampsia — diagnosis, severe-feature criteria, magnesium and antihypertensive regimens."
+  },
+  {
+   "pmid": "33861047",
+   "class": "guideline",
+   "scope": "general",
+   "region": "us",
+   "issuing_body": "SOAP (USA)",
+   "note": "SOAP 2021 interdisciplinary consensus on neuraxial procedures in obstetric patients with thrombocytopenia — the platelet-threshold framework applied to pre-eclampsia and HELLP; open access."
+  },
+  {
+   "pmid": "41455259",
+   "class": "focused",
+   "group": "Neuraxial anaesthesia, thrombocytopenia and coagulation",
+   "note": "Malin 2026 Int J Obstet Anesth: rotational thromboelastometry and platelet aggregometry versus laboratory platelet count in pre-eclampsia — point-of-care testing to inform the neuraxial decision."
+  },
+  {
+   "pmid": "32062527",
+   "class": "focused",
+   "group": "Neuraxial anaesthesia, thrombocytopenia and coagulation",
+   "note": "Beilin 2020 J Clin Anesth: platelet counts in 984 women with pre-eclampsia — incidence of <100 000/mm3 and the trajectory over the 72 h before delivery."
+  },
+  {
+   "pmid": "36731022",
+   "class": "focused",
+   "group": "Neuraxial anaesthesia, thrombocytopenia and coagulation",
+   "note": "Seymour 2023 Anesth Analg (Obstetric Airway Management Registry, South Africa): general anaesthesia chosen for thrombocytopenia in hypertensive disorders — when platelet results are unavailable in emergencies."
+  },
+  {
+   "pmid": "38950931",
+   "class": "focused",
+   "group": "Neuraxial anaesthesia, thrombocytopenia and coagulation",
+   "note": "Park 2025 Reg Anesth Pain Med: epidural local anaesthetic volume and optic nerve sheath diameter (a surrogate for intracranial pressure) in pre-eclampsia."
+  },
+  {
+   "pmid": "29181841",
+   "class": "focused",
+   "group": "Neuraxial anaesthesia, thrombocytopenia and coagulation",
+   "note": "Cochrane 2017: epidural therapy as treatment for severe pre-eclampsia in non-labouring women — no trials meet inclusion; the evidence gap; open access."
+  },
+  {
+   "pmid": "29086911",
+   "class": "focused",
+   "group": "Spinal hypotension and vasopressor choice in pre-eclampsia",
+   "note": "Dyer 2018 Anaesthesia RCT (Cape Town): maternal cardiac output response to colloid preload and to phenylephrine versus ephedrine during spinal anaesthesia in severe early-onset pre-eclampsia."
+  },
+  {
+   "pmid": "35190176",
+   "class": "focused",
+   "group": "Spinal hypotension and vasopressor choice in pre-eclampsia",
+   "note": "Guo 2022 BJA RCT: prophylactic norepinephrine versus phenylephrine infusion — bradycardia and post-spinal hypotension in pre-eclampsia; open access."
+  },
+  {
+   "pmid": "34524157",
+   "class": "focused",
+   "group": "Spinal hypotension and vasopressor choice in pre-eclampsia",
+   "note": "Mohta 2021 Eur J Anaesthesiol RCT: bolus phenylephrine versus norepinephrine for post-spinal hypotension in pre-eclamptic patients — neonatal outcomes similar."
+  },
+  {
+   "pmid": "29520867",
+   "class": "focused",
+   "group": "Spinal hypotension and vasopressor choice in pre-eclampsia",
+   "note": "Mohta 2018 Anaesthesia RCT: bolus phenylephrine versus ephedrine in pre-eclamptic women — the vasopressor sensitivity question."
+  },
+  {
+   "pmid": "28953494",
+   "class": "focused",
+   "group": "Spinal hypotension and vasopressor choice in pre-eclampsia",
+   "note": "Higgins 2018 Anesth Analg RCT: prophylactic phenylephrine versus ephedrine infusions and umbilical artery pH in pre-eclampsia."
+  },
+  {
+   "pmid": "41529537",
+   "class": "focused",
+   "group": "Spinal hypotension and vasopressor choice in pre-eclampsia",
+   "note": "Mohta 2026 Int J Obstet Anesth RCT: three initial prophylactic phenylephrine infusion rates and physician interventions in pre-eclampsia — lower rates suffice."
+  },
+  {
+   "pmid": "37826881",
+   "class": "focused",
+   "group": "Spinal hypotension and vasopressor choice in pre-eclampsia",
+   "note": "Mohta 2023 Int J Obstet Anesth: effective phenylephrine bolus dose for post-spinal hypotension is smaller in pre-eclampsia than in normotension."
+  },
+  {
+   "pmid": "33349490",
+   "class": "focused",
+   "group": "General anaesthesia: airway and the pressor response to intubation",
+   "note": "Smit 2021 Int J Obstet Anesth (ObAMR): hypoxaemia during tracheal intubation is more frequent in hypertensive disorders of pregnancy — risk factors from a registry where airway complications drive anaesthetic maternal deaths; open access."
+  },
+  {
+   "pmid": "29432379",
+   "class": "focused",
+   "group": "General anaesthesia: airway and the pressor response to intubation",
+   "note": "Eskandr 2018 Eur J Anaesthesiol RCT: dexmedetomidine as part of general anaesthesia for caesarean delivery in pre-eclampsia — blunting the intubation response."
+  },
+  {
+   "pmid": "29516705",
+   "class": "focused",
+   "group": "General anaesthesia: airway and the pressor response to intubation",
+   "note": "El-Tahan 2018 Minerva Anestesiol RCT: low-dose dexmedetomidine versus remifentanil for maternal haemodynamic and neurohormonal responses in severe pre-eclampsia."
+  },
+  {
+   "pmid": "40646380",
+   "class": "focused",
+   "group": "Uterotonics and postpartum haemorrhage",
+   "note": "Tyagi 2025 Can J Anaesth: ED90 of carbetocin for preventing uterine atony at caesarean delivery in patients with and without pre-eclampsia."
+  },
+  {
+   "pmid": "34469334",
+   "class": "focused",
+   "group": "Uterotonics and postpartum haemorrhage",
+   "note": "Tyagi 2022 Anesth Analg: ED90 of prophylactic oxytocin infusion in non-labouring pre-eclamptic patients on magnesium versus normotensives — magnesium's tocolytic effect quantified."
+  },
+  {
+   "pmid": "27871550",
+   "class": "focused",
+   "group": "Uterotonics and postpartum haemorrhage",
+   "note": "Nucci 2016 J Clin Anesth: carbetocin versus oxytocin for post-caesarean haemorrhage prevention in severe pre-eclampsia — before-after cohort."
+  },
+  {
+   "pmid": "32469423",
+   "class": "focused",
+   "group": "Haemodynamic monitoring and maternal cardiac dysfunction",
+   "note": "Ling 2020 Anaesthesia: clinical validation of bioreactance (NICOM) against echocardiography for cardiac output in pregnancy — the non-invasive monitor used to guide antihypertensive and fluid therapy in pre-eclampsia."
+  },
+  {
+   "pmid": "35341661",
+   "class": "focused",
+   "group": "Haemodynamic monitoring and maternal cardiac dysfunction",
+   "note": "Tsen 2022 Int J Obstet Anesth: the venous system in pregnancy, part 2 — clinical implications for hypotension, hypertension and fluid management."
+  },
+  {
+   "pmid": "32739747",
+   "class": "focused",
+   "group": "Haemodynamic monitoring and maternal cardiac dysfunction",
+   "note": "Jayasooriya 2020 Int J Obstet Anesth: anaesthetic management of women with heart failure in pregnancy — aetiology (including pre-eclampsia) and management in a retrospective cohort."
+  },
+  {
+   "pmid": "34494224",
+   "class": "focused",
+   "group": "Other",
+   "note": "Baghirzada 2022 Can J Anaesth: population-based frequency and risk factors of anaesthesia-related adverse events in obstetric patients in Canada; open access."
+  },
+  {
+   "pmid": "31257034",
+   "class": "focused",
+   "group": "Other",
+   "note": "Einav 2019 Int J Obstet Anesth: epidemiology of obstetric critical illness — hypertensive disorders as a leading indication for ICU admission."
+  },
+  {
+   "pmid": "31229428",
+   "class": "focused",
+   "group": "Other",
+   "note": "Burwick 2019 Am J Obstet Gynecol: blood-brain barrier integrity and neuroinflammation in pre-eclampsia — the mechanism behind eclampsia and PRES."
+  },
+  {
+   "cid": "pbm-guidelines-module-5-obstetrics-and-maternity",
+   "class": "anzca",
+   "note": "NBA Patient Blood Management Module 5 (obstetrics and maternity): transfusion and platelet thresholds in pre-eclampsia and HELLP, and management of obstetric haemorrhage in the hypertensive patient."
+  }
+ ]
+}

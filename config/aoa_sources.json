@@ -1,0 +1,17 @@
+{
+  "_comment": "Association of Anaesthetists (UK) guidelines and the Quick Reference Handbook, for `aoa refresh`. The site (DNN) renders each guideline page from a JSON resource record: every page embeds the current guideline list in its navigation, each page carries its tab id, and GET `api` with a `TabId` header returns Title, tags (year, category, state) and custom fields (`DOI`, `DownloadLink1` = the full guideline PDF on the society's own server, `DownloadLink2+` = infographics/appendices). The QRH page has no record; its complete-handbook PDF is a plain link on the page. Verified 2026-09-24; re-check with `aoa refresh --dry-run` if a page changes shape. All documents are public.",
+  "seed_page": "https://anaesthetists.org/Home/Resources-publications/Safety-alerts/Anaesthesia-emergencies/Quick-Reference-Handbook",
+  "guideline_url_prefix": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/",
+  "skip_page_suffixes": ["/Archived-guidelines", "/Guidelines-under-review"],
+  "api": "https://anaesthetists.org/DesktopModules/CentralResourceCentre/API/Resource/GetResourceForPage",
+  "qrh": {
+    "page": "https://anaesthetists.org/Home/Resources-publications/Safety-alerts/Anaesthesia-emergencies/Quick-Reference-Handbook",
+    "pdf_href_pattern": "/Portals/0/PDFs/QRH/QRH[^\"']*\\.pdf[^\"']*",
+    "title": "Quick Reference Handbook",
+    "subdir": "Quick Reference Handbook"
+  },
+  "guidelines_subdir": "Guidelines",
+  "issuer": "Association of Anaesthetists",
+  "request_spacing_seconds": 0.75,
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+}

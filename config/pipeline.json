@@ -1,0 +1,111 @@
+{
+  "resources_root": "../Resources",
+  "workbook": "../Directory.xlsx",
+  "sheets": {
+    "conditions": "Medical Conditions",
+    "procedures": "Procedures",
+    "complications": "Complications"
+  },
+  "domain_folders": {
+    "conditions": "Medical Conditions",
+    "procedures": "Surgical Procedures",
+    "complications": "Complications"
+  },
+  "domain_nouns": {
+    "conditions": "condition",
+    "procedures": "procedure",
+    "complications": "complication"
+  },
+  "domain_priority": ["conditions", "complications", "procedures"],
+  "library_subdir": "Medical Research",
+  "email": "",
+  "libkey_library_id": "1231",
+  "library_access": {
+    "_comment": "download libkey: paywalled selections fetched through LibKey and the ANZCA EZproxy in a persistent Chromium profile (pipeline/download/libkey.py). The profile and saved session cookies live in profile_dir, outside the repo and iCloud. Credentials are never stored here; the user logs in once (--login) or keeps their own Keychain item named keychain_service. delay_seconds and batch_limit keep the proxy usage polite; a row that failed is not retried for retry_after_days unless --retry.",
+    "libkey_url": "https://libkey.io/libraries/{library_id}/{doi}",
+    "ezproxy_login": "https://login.ezproxy.anzca.edu.au/login",
+    "ezproxy_host_suffix": "ezproxy.anzca.edu.au",
+    "profile_dir": "~/Library/Application Support/AnaestheticResearch/browser",
+    "keychain_service": "anzca-library",
+    "delay_seconds": 10,
+    "batch_limit": 25,
+    "retry_after_days": 7,
+    "page_timeout_seconds": 45,
+    "login_wait_seconds": 300
+  },
+  "env": {
+    "ncbi_api_key": "NCBI_API_KEY",
+    "unpaywall_email": "UNPAYWALL_EMAIL"
+  },
+  "defaults": {
+    "years": 10,
+    "guideline_years": 25,
+    "max_per_strand": 50,
+    "guideline_max": 50,
+    "tierc_max": 8,
+    "retry_attempts": 2,
+    "retraction_recheck_days": 90
+  },
+  "preselect": {
+    "_comment": "Weighted pre-selection of the articles to download (see pipeline/preselect.py). Points are added; slots fill overviews first, then the guideline. No filler: fewer eligible articles means fewer picks (free_slots is 0). A guideline tagged scope=topic (about this topic itself) outscores a general one. Bands are [upper_limit, points]. focused_per_group caps each focused theme at the N best by the same score (pinned entries always stay; the rest move to the 'Other retrieved' list); 0 disables.",
+    "overview_slots": 3,
+    "guideline_slots": 1,
+    "free_slots": 0,
+    "guideline_scope_points": {"topic": 20, "general": 0},
+    "tier_points": {"A": 30, "B": 15, "other": 5},
+    "guideline_tier_points": {"A": 15, "B": 12, "other": 10},
+    "priority_journals": {"Anaesth Intensive Care": 10},
+    "recency_bands": [[1, 20], [3, 16], [5, 12], [10, 8], [15, 4]],
+    "citation_bands": [[0, 0], [9, 3], [49, 6], [199, 10], [499, 13]],
+    "citation_max_points": 15,
+    "class_points": {"overview": 10, "guideline": 0, "focused": 0},
+    "near_penalty": -8,
+    "region_points": {"anz": 10, "uk": 10, "us": 6, "intl": 6, "eu": 3, "ca": 0, "other": 0},
+    "order_points": [8, 4],
+    "focused_per_group": 3,
+    "region_keywords": [
+      ["anz", ["anzca", "anzaag", "anzcor", "australia", "australian", "australasian", "new zealand", "mhanz", "somanz", "csanz", "anz"]],
+      ["uk", ["uk", "british", "britain", "nice", "aagbi", "association of anaesthetists", "difficult airway society", "das", "royal college", "rcoa", "oaa", "bts"]],
+      ["ca", ["canadian", "canada", "ccs"]],
+      ["eu", ["esc", "esaic", "esa", "european", "eacts", "emhg", "eaaci", "ers"]],
+      ["intl", ["international", "ishlt", "wsph", "world health", "eras society", "isth", "wfsa"]],
+      ["us", ["aha", "acc", "american", "asra", "american society of anesthesiologists", "accp", "sccm", "aaaai", "acs", "u.s.", "united states"]]
+    ]
+  },
+  "anzca": {
+    "_comment": "The ANZCA website refresh (`anzca refresh`) and the catalogue it diffs against. Tier C ranking reads `tierc.collections` below.",
+    "extracted_subdir": "extracted/ANZCA Standards of Practice",
+    "source_subdir": "ANZCA Standards of Practice",
+    "catalogue": "catalogue/catalogue.yaml"
+  },
+  "tierc": {
+    "_comment": "Tier C = college and society documents already in Resources, ranked offline by phrase hits per page (pipeline/tierc.py). One entry per local collection: `label` is the issuer shown in reviews, manifests and citations; `cite_as` the short form for SUMMARY.md; `source_subdir`/`extracted_subdir` are Resources-relative; excludes drop forms, posters and non-clinical sub-folders. `aoa refresh` fills the Association of Anaesthetists collection from the society website.",
+    "collections": [
+      {
+        "key": "anzca",
+        "label": "ANZCA",
+        "cite_as": "ANZCA",
+        "source_subdir": "ANZCA Standards of Practice",
+        "extracted_subdir": "extracted/ANZCA Standards of Practice",
+        "exclude_subfolders": [
+          "Anaesthetic Incident Reporting",
+          "Standards for Pain Medicine",
+          "Supporting Professionalism and Performance",
+          "Neural Connector Changeover"
+        ],
+        "exclude_filename_patterns": ["form", "poster", "checklist-template"]
+      },
+      {
+        "key": "aoa",
+        "label": "Association of Anaesthetists",
+        "cite_as": "AoA",
+        "source_subdir": "Association of Anaesthetists",
+        "extracted_subdir": "extracted/Association of Anaesthetists",
+        "exclude_subfolders": [],
+        "exclude_filename_patterns": []
+      }
+    ]
+  },
+  "taxonomy_csv_export": "../anzca-taxonomy-concise.csv",
+  "moves_log": "../taxonomy_moves.log"
+}
